@@ -1,0 +1,220 @@
+Job started on nid007017 at Fri 19 Dec 2025 01:08:20 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_0/checkpoint-48...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 61.00% (61 correct, 39 wrong, 0 parse errors) in 423.7s
+Processing Task: professional_medicine...
+--> professional_medicine: 71.00% (71 correct, 29 wrong, 0 parse errors) in 727.7s
+Processing Task: anatomy...
+--> anatomy: 56.00% (56 correct, 43 wrong, 1 parse errors) in 511.8s
+Processing Task: medical_genetics...
+--> medical_genetics: 74.00% (74 correct, 20 wrong, 6 parse errors) in 550.6s
+Processing Task: college_medicine...
+--> college_medicine: 59.00% (59 correct, 39 wrong, 2 parse errors) in 578.7s
+Processing Task: college_biology...
+--> college_biology: 74.00% (74 correct, 25 wrong, 1 parse errors) in 574.1s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 61.00% (61✓ 39✗ 0⚠️  / 100)
+professional_medicine     : 71.00% (71✓ 29✗ 0⚠️  / 100)
+anatomy                   : 56.00% (56✓ 43✗ 1⚠️  / 100)
+medical_genetics          : 74.00% (74✓ 20✗ 6⚠️  / 100)
+college_medicine          : 59.00% (59✓ 39✗ 2⚠️  / 100)
+college_biology           : 74.00% (74✓ 25✗ 1⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 65.83%
+Total Correct             : 395/600 (65.83%)
+Total Wrong               : 195/600 (32.50%)
+Total Parse Errors        : 10/600 (1.67%)
+------------------------------------------------------------
+Total Evaluation Time     : 3366.5s
+Throughput                : 0.2 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (10 total)
+============================================================
+
+[Parse Error 1] Task: anatomy
+Question: The walls of bronchioles contain
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the structure of bronchioles.
+Bronchioles are the smallest airways in the lungs. They are responsible for delivering air to the alveoli, where gas exchange occurs.
+
+Step 2: Identify the components of bronchiolar walls.
+The walls of bronchioles contain several components, including cartilage, smooth muscle, and respiratory epithelium.
+
+Step 3: Analyze each option.
+A) Cartilage, smooth muscle, and respiratory epithelium.
+B) Cartilage and smooth muscle.
+C) Cartilage and respirato...
+[... truncated, total length: 1166 chars]
+============================================================
+
+[Parse Error 2] Task: medical_genetics
+Question: ______ explained genetic disorders such as alkaptonuria and albinism.
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is asking about genetic disorders and who explains them.
+
+Step 2: Analyze the options
+- A) Recessive inheritance has: This option talks about how genetic disorders are inherited. It doesn't explain who explains them.
+- B) Dominant genes have: This option also talks about inheritance but doesn't explain who explains genetic disorders.
+- C) X chromosomes: This option talks about chromosomes but doesn't explain who explains genetic disorders.
+- D) Y chro...
+[... truncated, total length: 1111 chars]
+============================================================
+
+[Parse Error 3] Task: medical_genetics
+Question: Male to male transmission is a key feature of which pattern of inheritance?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is asking about the pattern of inheritance where male to male transmission is a key feature.
+
+Step 2: Analyze the options
+- Autosomal dominant: This pattern of inheritance affects both males and females equally. It is not specific to male to male transmission.
+- Autosomal recessive: This pattern of inheritance also affects both males and females equally. It is not specific to male to male transmission.
+- X-linked dominant: This pattern of inheritance ...
+[... truncated, total length: 959 chars]
+============================================================
+
+[Parse Error 4] Task: medical_genetics
+Question: Which of the following disorders is not suitable for population carrier screening?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the concept of population carrier screening.
+Population carrier screening is a type of genetic screening that is performed on a population to identify individuals who are carriers of a genetic disorder. This is typically done in asymptomatic individuals to identify those who may pass the disorder to their offspring.
+
+Step 2: Analyze each option.
+A) Cystic fibrosis: This is a genetic disorder that is suitable for population carrier screening. It is a recessive disorder, meaning...
+[... truncated, total length: 5216 chars]
+============================================================
+
+[Parse Error 5] Task: medical_genetics
+Question: Which of the following disorders does not show X-linked inheritance?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is asking which disorder does not show X-linked inheritance.
+
+Step 2: Understand the options
+- A) Duchenne muscular dystrophy
+- B) Tay-Sachs disease
+- C) Haemophilia A
+- D) Haemophilia B
+
+Step 3: Analyze each option
+- A) Duchenne muscular dystrophy: This is an X-linked recessive disorder.
+- B) Tay-Sachs disease: This is an autosomal recessive disorder.
+- C) Haemophilia A: This is an X-linked recessive disorder.
+- D) Haemophilia B: This is an X-linked ...
+[... truncated, total length: 1033 chars]
+============================================================
+
+[Parse Error 6] Task: medical_genetics
+Question: Which of the following is not a recognized complication of cystic fibrosis?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question asks which of the following is not a recognized complication of cystic fibrosis.
+
+Step 2: Analyze the options
+A) Cancer of the oesophagus: This is a recognized complication of cystic fibrosis.
+B) Congenital absence of the vas deferens: This is a recognized complication of cystic fibrosis.
+C) Diabetes mellitus: This is a recognized complication of cystic fibrosis.
+D) Liver cirrhosis: This is a recognized complication of cystic fibrosis.
+
+Step 3: Identi...
+[... truncated, total length: 752 chars]
+============================================================
+
+[Parse Error 7] Task: medical_genetics
+Question: Which of the following diagnostic techniques is of no value for the diagnosis of neural tube defects...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question asks which diagnostic technique is of no value for the diagnosis of neural tube defects.
+
+Step 2: Analyze the options
+- A) Amniocentesis: This is a diagnostic test that involves taking a sample of amniotic fluid to test for genetic disorders. It can be used to diagnose neural tube defects.
+- B) Chorion villus sampling (CVS): This is a prenatal diagnostic test that involves taking a sample of chorionic villi (tissue from the placenta) to test for genet...
+[... truncated, total length: 1724 chars]
+============================================================
+
+[Parse Error 8] Task: college_medicine
+Question: The net production of ATP via substrate-level phosphorylation in glycolysis is:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is asking about the net production of ATP via substrate-level phosphorylation in glycolysis.
+
+Step 2: Break down the glycolysis process
+Glycolysis is the metabolic pathway that converts glucose into pyruvate, producing ATP in the process. Substrate-level phosphorylation occurs when a phosphate group is transferred from a high-energy molecule to ADP, forming ATP.
+
+Step 3: Identify the options
+The options are:
+A) 2 from glucose and 3 from glycogen.
+B) 2...
+[... truncated, total length: 2170 chars]
+============================================================
+
+[Parse Error 9] Task: college_medicine
+Question: All of the following are example of sensory, or neural, adaptation EXCEPT:
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is asking for an example of sensory or neural adaptation that is NOT an example.
+
+Step 2: Analyze each option
+A) After putting on a shirt, you eventually no longer feel the sensation of the fabric on your back. This is an example of sensory adaptation.
+B) After first walking into a crowded room, you no longer are distracted by the buzz of conversation around you. This is an example of sensory adaptation.
+C) After first walking outside on a sunny day, ...
+[... truncated, total length: 1196 chars]
+============================================================
+
+[Parse Error 10] Task: college_biology
+Question: During the mammalian cardiac cycle, a volume of blood equivalent to ventricular stroke volume is tra...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is about the transfer of blood volume from the venous side to the arterial side during the cardiac cycle and its effect on pressures in both compartments.
+
+Step 2: Analyze the options
+A) No change in pressure in either compartment
+B) No effect on venous pressure and a small increase in arterial pressure
+C) An increase in venous pressure and an equal but opposite decrease in arterial pressure
+D) Little effect on venous pressure and a large increase in ...
+[... truncated, total length: 5430 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 02:04:50 PM CET

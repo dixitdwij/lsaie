@@ -1,0 +1,122 @@
+Job started on nid007112 at Fri 19 Dec 2025 03:45:55 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_17/checkpoint-48...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 67.00% (67 correct, 32 wrong, 1 parse errors) in 518.5s
+Processing Task: professional_medicine...
+--> professional_medicine: 69.00% (69 correct, 31 wrong, 0 parse errors) in 762.7s
+Processing Task: anatomy...
+--> anatomy: 64.00% (64 correct, 36 wrong, 0 parse errors) in 510.9s
+Processing Task: medical_genetics...
+--> medical_genetics: 73.00% (73 correct, 27 wrong, 0 parse errors) in 513.0s
+Processing Task: college_medicine...
+--> college_medicine: 66.00% (66 correct, 33 wrong, 1 parse errors) in 586.4s
+Processing Task: college_biology...
+--> college_biology: 74.00% (74 correct, 24 wrong, 2 parse errors) in 649.1s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 67.00% (67✓ 32✗ 1⚠️  / 100)
+professional_medicine     : 69.00% (69✓ 31✗ 0⚠️  / 100)
+anatomy                   : 64.00% (64✓ 36✗ 0⚠️  / 100)
+medical_genetics          : 73.00% (73✓ 27✗ 0⚠️  / 100)
+college_medicine          : 66.00% (66✓ 33✗ 1⚠️  / 100)
+college_biology           : 74.00% (74✓ 24✗ 2⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 68.83%
+Total Correct             : 413/600 (68.83%)
+Total Wrong               : 183/600 (30.50%)
+Total Parse Errors        : 4/600 (0.67%)
+------------------------------------------------------------
+Total Evaluation Time     : 3540.6s
+Throughput                : 0.2 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (4 total)
+============================================================
+
+[Parse Error 1] Task: clinical_knowledge
+Question: Which of the following statements is false?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question asks us to identify which statement is false among the given options.
+
+Step 2: Analyze each option
+A) Phosphofructokinase is the rate limiting enzyme in glycolysis. 
+   - This is true. Phosphofructokinase is the rate-limiting enzyme in glycolysis.
+
+B) Phosphorylase activity is higher in Type II fibres than in Type I fibres.
+   - This is true. Type II fibres (fast-twitch) have higher phosphorylase activity compared to Type I fibres (slow-twitch).
+
+C) E...
+[... truncated, total length: 4786 chars]
+============================================================
+
+[Parse Error 2] Task: college_medicine
+Question: All of the following are example of sensory, or neural, adaptation EXCEPT:
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the concept of sensory or neural adaptation.
+Sensory or neural adaptation is a process where the nervous system reduces its response to a constant stimulus. This means that over time, the brain becomes less sensitive to a stimulus that is constant.
+
+Step 2: Analyze each option.
+A) After putting on a shirt, you eventually no longer feel the sensation of the fabric on your back. This is an example of sensory adaptation. The brain becomes less sensitive to the constant stimulus o...
+[... truncated, total length: 1444 chars]
+============================================================
+
+[Parse Error 3] Task: college_biology
+Question: Which of the following is NOT a characteristic of introns?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question. The question is asking which of the given options is NOT a characteristic of introns.
+
+Step 2: Analyze each option.
+
+A) They occur only in eukaryotes. - This is true. Introns are found in eukaryotes but not in prokaryotes.
+
+B) They represent noncoding regions. - This is true. Introns are non-coding regions of DNA.
+
+C) They are found interspersed with exons on a region of DNA that codes for a polypeptide chain. - This is true. Introns are interspersed with exons i...
+[... truncated, total length: 4974 chars]
+============================================================
+
+[Parse Error 4] Task: college_biology
+Question: A plant that grows along a trellis exhibits
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is asking about a plant that grows along a trellis. We need to determine which type of tropism this is.
+
+Step 2: Identify the key information
+The key information here is that the plant is growing along a trellis. This suggests that the plant is responding to a physical support.
+
+Step 3: Analyze the options
+A) Thigmotropism: This is the response of a plant to touch or contact. It is not directly related to a trellis.
+
+B) Phototropism: This is the respo...
+[... truncated, total length: 4469 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 04:45:21 PM CET

@@ -1,0 +1,96 @@
+Job started on nid006959 at Fri 19 Dec 2025 12:57:31 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_3/checkpoint-48...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 67.00% (67 correct, 33 wrong, 0 parse errors) in 326.0s
+Processing Task: professional_medicine...
+--> professional_medicine: 68.00% (68 correct, 30 wrong, 2 parse errors) in 763.2s
+Processing Task: anatomy...
+--> anatomy: 59.00% (59 correct, 41 wrong, 0 parse errors) in 379.6s
+Processing Task: medical_genetics...
+--> medical_genetics: 71.00% (71 correct, 29 wrong, 0 parse errors) in 405.4s
+Processing Task: college_medicine...
+--> college_medicine: 54.00% (54 correct, 46 wrong, 0 parse errors) in 480.3s
+Processing Task: college_biology...
+--> college_biology: 68.00% (68 correct, 32 wrong, 0 parse errors) in 404.2s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 67.00% (67✓ 33✗ 0⚠️  / 100)
+professional_medicine     : 68.00% (68✓ 30✗ 2⚠️  / 100)
+anatomy                   : 59.00% (59✓ 41✗ 0⚠️  / 100)
+medical_genetics          : 71.00% (71✓ 29✗ 0⚠️  / 100)
+college_medicine          : 54.00% (54✓ 46✗ 0⚠️  / 100)
+college_biology           : 68.00% (68✓ 32✗ 0⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 64.50%
+Total Correct             : 387/600 (64.50%)
+Total Wrong               : 211/600 (35.17%)
+Total Parse Errors        : 2/600 (0.33%)
+------------------------------------------------------------
+Total Evaluation Time     : 2758.7s
+Throughput                : 0.2 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (2 total)
+============================================================
+
+[Parse Error 1] Task: professional_medicine
+Question: A 67-year-old man with Parkinson disease is admitted to the hospital for treatment of pneumonia. The...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Step 1: Identify the patient's condition and symptoms
+The patient has Parkinson disease and pneumonia. He has increased lethargy, decreased ambulation, and increased tremors.
+
+Step 2: Identify the patient's risk factors
+The patient has hypertension, Parkinson disease, and pneumonia.
+
+Step 3: Identify the patient's medications
+The patient is taking hydrochlorothiazide, atenolol, levodopa, and carbidopa.
+
+Step 4: Identify the patient's vital signs
+The patient's vital signs are temperature 38.9°C (...
+[... truncated, total length: 4706 chars]
+============================================================
+
+[Parse Error 2] Task: professional_medicine
+Question: A 17-year-old girl is brought to the physician by her mother because she has not had a menstrual per...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Step 1: Analyze the patient's history
+- Menarche occurred at the age of 12 years
+- Menses had occurred at regular 28-day intervals until they became irregular 1 year ago
+- She is a member of her high school gymnastics team
+- She appears emaciated
+- She is 163 cm (5 ft 4 in) tall and weighs 40 kg (88 lb); BMI is 15 kg/m2
+
+Step 2: Analyze the patient's physical examination
+- Pulse is 54/min
+- Blood pressure is 80/50 mm Hg
+
+Step 3: Analyze the patient's laboratory results
+- No information provided
+...
+[... truncated, total length: 4346 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 01:43:54 PM CET

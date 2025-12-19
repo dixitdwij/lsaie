@@ -1,0 +1,227 @@
+Job started on nid007015 at Fri 19 Dec 2025 03:46:00 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_23/checkpoint-72...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 66.00% (66 correct, 33 wrong, 1 parse errors) in 508.9s
+Processing Task: professional_medicine...
+--> professional_medicine: 73.00% (73 correct, 27 wrong, 0 parse errors) in 753.1s
+Processing Task: anatomy...
+--> anatomy: 54.00% (54 correct, 46 wrong, 0 parse errors) in 525.2s
+Processing Task: medical_genetics...
+--> medical_genetics: 71.00% (71 correct, 25 wrong, 4 parse errors) in 547.6s
+Processing Task: college_medicine...
+--> college_medicine: 58.00% (58 correct, 38 wrong, 4 parse errors) in 663.1s
+Processing Task: college_biology...
+--> college_biology: 71.00% (71 correct, 28 wrong, 1 parse errors) in 532.1s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 66.00% (66✓ 33✗ 1⚠️  / 100)
+professional_medicine     : 73.00% (73✓ 27✗ 0⚠️  / 100)
+anatomy                   : 54.00% (54✓ 46✗ 0⚠️  / 100)
+medical_genetics          : 71.00% (71✓ 25✗ 4⚠️  / 100)
+college_medicine          : 58.00% (58✓ 38✗ 4⚠️  / 100)
+college_biology           : 71.00% (71✓ 28✗ 1⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 65.50%
+Total Correct             : 393/600 (65.50%)
+Total Wrong               : 197/600 (32.83%)
+Total Parse Errors        : 10/600 (1.67%)
+------------------------------------------------------------
+Total Evaluation Time     : 3530.0s
+Throughput                : 0.2 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (10 total)
+============================================================
+
+[Parse Error 1] Task: clinical_knowledge
+Question: Which of the following statements is false?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question asks us to identify the false statement among the given options.
+
+Step 2: Analyze each option
+A) Phosphofructokinase is the rate limiting enzyme in glycolysis. This is true. The rate limiting enzyme in glycolysis is phosphofructokinase.
+
+B) Phosphorylase activity is higher in Type II fibres than in Type I fibres. This is true. Type II fibres are fast-twitch fibres and have higher phosphorylase activity compared to Type I fibres which are slow-twitch.
+...
+[... truncated, total length: 4437 chars]
+============================================================
+
+[Parse Error 2] Task: medical_genetics
+Question: Which of the following is not a familial cancer syndrome
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Step 1: Familial cancer syndromes are genetic disorders that increase the risk of developing certain types of cancer. They are often caused by mutations in specific genes.
+
+Step 2: Familial adenomatous polyposis (FAP) is a condition where many polyps form in the colon and rectum. It is caused by a mutation in the APC gene.
+
+Step 3: Li-Fraumeni syndrome is a condition that increases the risk of developing several types of cancer, including breast, brain, bone, and soft tissue cancers. It is cause...
+[... truncated, total length: 1035 chars]
+============================================================
+
+[Parse Error 3] Task: medical_genetics
+Question: Which of the following is not a tumour suppressor gene?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question. The question is asking which of the given options is not a tumour suppressor gene.
+
+Step 2: Review the options. APC, NF1, RB1, and RET are all tumour suppressor genes.
+
+Step 3: Identify the option that is not a tumour suppressor gene. None of the options are not tumour suppressor genes.
+
+Step 4: Conclusion. Since all the options are tumour suppressor genes, there is no option that is not a tumour suppressor gene.
+
+Answer: None of the options are not tumour suppre...
+[... truncated, total length: 4711 chars]
+============================================================
+
+[Parse Error 4] Task: medical_genetics
+Question: Male to male transmission is a key feature of which pattern of inheritance?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is asking about the pattern of inheritance where male to male transmission is a key feature.
+
+Step 2: Analyze the options
+- Autosomal dominant: This pattern of inheritance affects both males and females equally. It is not specific to male to male transmission.
+- Autosomal recessive: This pattern of inheritance also affects both males and females equally. It is not specific to male to male transmission.
+- X-linked dominant: This pattern of inheritance ...
+[... truncated, total length: 832 chars]
+============================================================
+
+[Parse Error 5] Task: medical_genetics
+Question: Which of the following is not a recognized complication of cystic fibrosis?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question asks which of the given options is not a recognized complication of cystic fibrosis.
+
+Step 2: Analyze each option
+A) Cancer of the oesophagus: This is a recognized complication of cystic fibrosis.
+B) Congenital absence of the vas deferens: This is a recognized complication of cystic fibrosis.
+C) Diabetes mellitus: This is a recognized complication of cystic fibrosis.
+D) Liver cirrhosis: This is a recognized complication of cystic fibrosis.
+
+Step 3: Id...
+[... truncated, total length: 1456 chars]
+============================================================
+
+[Parse Error 6] Task: college_medicine
+Question: A race car attempting to jump a series of 8 buses is set up on a flat track with a ramp at the end. ...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the problem
+The car needs to reach a velocity of 130 km/h to jump the buses. The distance of the track is 50m.
+
+Step 2: Convert the velocity to m/s
+130 km/h = 130 * 1000 / 3600 m/s = 36.11 m/s (approximately)
+
+Step 3: Use the formula for acceleration
+a = (v^2 - u^2) / (2 * d)
+where a is acceleration, v is final velocity, u is initial velocity, and d is distance.
+
+Step 4: Plug in the values
+a = (36.11^2 - 0^2) / (2 * 50)
+a = (1303.61 - 0) / 100
+a = 13.0361 / 100
+a = 0.130361 m/...
+[... truncated, total length: 1003 chars]
+============================================================
+
+[Parse Error 7] Task: college_medicine
+Question: A scientist carrying out experiments on hearing aids fits 30 mice that were genetically modified to ...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is asking for the power level that corresponds to the absolute threshold for hearing the decibels produced by the bell.
+
+Step 2: Analyze the given data
+The data provided is the number of mice that pressed the lever at different power levels. 
+
+Step 3: Identify the absolute threshold
+The absolute threshold is the lowest power level at which the mice can hear the bell. This is the point at which 50% of the mice press the lever.
+
+Step 4: Calculate the ab...
+[... truncated, total length: 4512 chars]
+============================================================
+
+[Parse Error 8] Task: college_medicine
+Question: While working on a scene for an action movie, a sound technician is given the task of changing the f...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Step 1: Calculate the relative speed between the source (gunshot) and the receiver (camera).
+Relative speed = Source speed - Receiver speed
+Relative speed = 108 km/h - 72 km/h
+Relative speed = 36 km/h
+
+Step 2: Convert the relative speed from km/h to m/s.
+Relative speed = 36 km/h * (1000 m/km) / (3600 s/h)
+Relative speed = 10 m/s
+
+Step 3: Calculate the perceived frequency using the formula:
+Perceived frequency = Source frequency * (Relative speed / Speed of sound)
+Speed of sound = 343 m/s
+
+Percei...
+[... truncated, total length: 3154 chars]
+============================================================
+
+[Parse Error 9] Task: college_medicine
+Question: All of the following are example of sensory, or neural, adaptation EXCEPT:
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is asking for an example of sensory or neural adaptation that is NOT an example.
+
+Step 2: Analyze each option
+A) After putting on a shirt, you eventually no longer feel the sensation of the fabric on your back. This is an example of sensory adaptation.
+B) After first walking into a crowded room, you no longer are distracted by the buzz of conversation around you. This is an example of sensory adaptation.
+C) After first walking outside on a sunny day, ...
+[... truncated, total length: 1137 chars]
+============================================================
+
+[Parse Error 10] Task: college_biology
+Question: Both C4 and CAM plants employ physiological and biochemical strategies to reduce photorespiration. W...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is asking for a comparison between the physiological and biochemical strategies of C4 and CAM plants to reduce photorespiration.
+
+Step 2: Analyze the options
+A) C4 plants fix CO2 as the 4-carbon acid oxaloacetate, while CAM plants fix CO2 as the 5-carbon acid ribulose 1, 5-bisphosphate. This option is incorrect because both C4 and CAM plants fix CO2 as a 4-carbon acid (oxaloacetate in C4 and ribulose 1,5-bisphosphate in CAM), not as a 5-carbon acid.
+
+...
+[... truncated, total length: 1708 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 04:45:16 PM CET

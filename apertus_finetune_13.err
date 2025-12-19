@@ -1,0 +1,185 @@
+W1219 13:11:57.851000 290467 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] 
+W1219 13:11:57.851000 290467 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] *****************************************
+W1219 13:11:57.851000 290467 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1219 13:11:57.851000 290467 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] *****************************************
+W1219 13:11:58.415000 43627 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] 
+W1219 13:11:58.415000 43627 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] *****************************************
+W1219 13:11:58.415000 43627 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1219 13:11:58.415000 43627 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] *****************************************
+W1219 13:11:59.005000 106447 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] 
+W1219 13:11:59.005000 106447 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] *****************************************
+W1219 13:11:59.005000 106447 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1219 13:11:59.005000 106447 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] *****************************************
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.22s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.22s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.22s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.22s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.43s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.43s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.43s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.43s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:07<00:02,  2.51s/it]Loading checkpoint shards:Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.22s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.22s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.22s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.22s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.43s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.43s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.43s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.43s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:07<00:02,  2.51s/it]Loading checkpoint shards:Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.22s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.22s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.22s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.23s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.43s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.43s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.43s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:04,  2.44s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:07<00:02,  2.51s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:07<00:02,  2.51s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:07<00:02,  2.51s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:07<00:02,  2.51s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.66s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.66s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.94s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.66s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.94s/it]
+  75%|███████▌  | 3/4 [00:07<00:02,  2.51s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:07<00:02,  2.51s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:07<00:02,  2.51s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.66s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.66s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.66s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.94s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.94s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.94s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.94s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.66s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.94s/it]
+Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.66s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.94s/it]
+  75%|███████▌  | 3/4 [00:07<00:02,  2.51s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:07<00:02,  2.51s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:07<00:02,  2.52s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.66s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.66s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.66s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.94s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.94s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.94s/it]
+
+
+Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.66s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:07<00:00,  1.94s/it]
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'pad_token_id': 68}.
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'pad_token_id': 68}.
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'pad_token_id': 68}.
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'pad_token_id': 68}.
+Gradient accumulation steps mismatch: GradientAccumulationPlugin has 1, DeepSpeed config has 16. Using DeepSpeed's value.
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'pad_token_id': 68}.
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'pad_token_id': 68}.
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'pad_token_id': 68}.
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'pad_token_id': 68}.
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'pad_token_id': 68}.
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'pad_token_id': 68}.
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'pad_token_id': 68}.
+The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'pad_token_id': 68}.
+  0%|          | 0/48 [00:00<?, ?it/s]  2%|▏         | 1/48 [00:44<34:56, 44.60s/it]                                                2%|▏         | 1/48 [00:44<34:56, 44.60s/it]  4%|▍         | 2/48 [01:19<29:42, 38.75s/it]                                                4%|▍         | 2/48 [01:19<29:42, 38.75s/it]  6%|▋         | 3/48 [01:50<26:38, 35.52s/it]                                                6%|▋         | 3/48 [01:50<26:38, 35.52s/it]  8%|▊         | 4/48 [02:21<24:43, 33.71s/it]                                                8%|▊         | 4/48 [02:21<24:43, 33.71s/it] 10%|█         | 5/48 [02:54<23:56, 33.41s/it]                                               10%|█         | 5/48 [02:54<23:56, 33.41s/it] 12%|█▎        | 6/48 [03:26<22:54, 32.73s/it]                                               12%|█▎        | 6/48 [03:26<22:54, 32.73s/it] 15%|█▍        | 7/48 [03:58<22:20, 32.70s/it]                                               15%|█▍        | 7/48 [03:58<22:20, 32.70s/it] 17%|█▋        | 8/48 [04:32<21:55, 32.90s/it]                                               17%|█▋        | 8/48 [04:32<21:55, 32.90s/it] 19%|█▉        | 9/48 [05:07<21:53, 33.67s/it]                                               19%|█▉        | 9/48 [05:07<21:53, 33.67s/it] 21%|██        | 10/48 [05:42<21:30, 33.96s/it]                                                21%|██        | 10/48 [05:42<21:30, 33.96s/it] 23%|██▎       | 11/48 [06:17<21:18, 34.55s/it]                                                23%|██▎       | 11/48 [06:18<21:18, 34.55s/it] 25%|██▌       | 12/48 [06:51<20:34, 34.28s/it]                                                25%|██▌       | 12/48 [06:51<20:34, 34.28s/it] 27%|██▋       | 13/48 [07:24<19:40, 33.73s/it]                                                27%|██▋       | 13/48 [07:24<19:40, 33.73s/it] 29%|██▉       | 14/48 [07:58<19:11, 33.87s/it]                                                29%|██▉       | 14/48 [07:58<19:11, 33.87s/it] 31%|███▏      | 15/48 [08:29<18:15, 33.20s/it]                                                31%|███▏      | 15/48 [08:29<18:15, 33.20s/it]
+  0%|          | 0/42 [00:00<?, ?it/s][A
+  5%|▍         | 2/42 [00:00<00:13,  3.06it/s][A
+  7%|▋         | 3/42 [00:01<00:17,  2.25it/s][A
+ 10%|▉         | 4/42 [00:01<00:19,  1.97it/s][A
+ 12%|█▏        | 5/42 [00:02<00:20,  1.84it/s][A
+ 14%|█▍        | 6/42 [00:03<00:20,  1.77it/s][A
+ 17%|█▋        | 7/42 [00:03<00:21,  1.61it/s][A
+ 19%|█▉        | 8/42 [00:04<00:21,  1.62it/s][A
+ 21%|██▏       | 9/42 [00:05<00:20,  1.58it/s][A
+ 24%|██▍       | 10/42 [00:05<00:20,  1.60it/s][A
+ 26%|██▌       | 11/42 [00:06<00:19,  1.61it/s][A
+ 29%|██▊       | 12/42 [00:06<00:18,  1.62it/s][A
+ 31%|███       | 13/42 [00:07<00:17,  1.62it/s][A
+ 33%|███▎      | 14/42 [00:08<00:17,  1.59it/s][A
+ 36%|███▌      | 15/42 [00:08<00:17,  1.56it/s][A
+ 38%|███▊      | 16/42 [00:09<00:16,  1.55it/s][A
+ 40%|████      | 17/42 [00:10<00:15,  1.57it/s][A
+ 43%|████▎     | 18/42 [00:10<00:15,  1.57it/s][A
+ 45%|████▌     | 19/42 [00:11<00:14,  1.54it/s][A
+ 48%|████▊     | 20/42 [00:12<00:14,  1.57it/s][A
+ 50%|█████     | 21/42 [00:12<00:13,  1.55it/s][A
+ 52%|█████▏    | 22/42 [00:13<00:12,  1.54it/s][A
+ 55%|█████▍    | 23/42 [00:14<00:12,  1.50it/s][A
+ 57%|█████▋    | 24/42 [00:14<00:12,  1.49it/s][A
+ 60%|█████▉    | 25/42 [00:15<00:11,  1.50it/s][A
+ 62%|██████▏   | 26/42 [00:16<00:10,  1.53it/s][A
+ 64%|██████▍   | 27/42 [00:16<00:09,  1.56it/s][A
+ 67%|██████▋   | 28/42 [00:17<00:09,  1.54it/s][A
+ 69%|██████▉   | 29/42 [00:17<00:08,  1.57it/s][A
+ 71%|███████▏  | 30/42 [00:18<00:07,  1.55it/s][A
+ 74%|███████▍  | 31/42 [00:19<00:06,  1.57it/s][A
+ 76%|███████▌  | 32/42 [00:19<00:06,  1.53it/s][A
+ 79%|███████▊  | 33/42 [00:20<00:05,  1.52it/s][A
+ 81%|████████  | 34/42 [00:21<00:05,  1.55it/s][A
+ 83%|████████▎ | 35/42 [00:21<00:04,  1.57it/s][A
+ 86%|████████▌ | 36/42 [00:22<00:03,  1.51it/s][A
+ 88%|████████▊ | 37/42 [00:23<00:03,  1.54it/s][A
+ 90%|█████████ | 38/42 [00:23<00:02,  1.53it/s][A
+ 93%|█████████▎| 39/42 [00:24<00:01,  1.55it/s][A
+ 95%|█████████▌| 40/42 [00:25<00:01,  1.54it/s][A
+ 98%|█████████▊| 41/42 [00:25<00:00,  1.54it/s][A
+100%|██████████| 42/42 [00:26<00:00,  1.52it/s][A                                               
+                                               [A 31%|███▏      | 15/48 [08:57<18:15, 33.20s/it]
+100%|██████████| 42/42 [00:26<00:00,  1.52it/s][A
+                                               [A 33%|███▎      | 16/48 [10:31<31:51, 59.74s/it]                                                33%|███▎      | 16/48 [10:31<31:51, 59.74s/it] 35%|███▌      | 17/48 [11:04<26:43, 51.73s/it]                                                35%|███▌      | 17/48 [11:04<26:43, 51.73s/it] 38%|███▊      | 18/48 [11:36<22:52, 45.76s/it]                                                38%|███▊      | 18/48 [11:36<22:52, 45.76s/it] 40%|███▉      | 19/48 [12:08<20:06, 41.61s/it]                                                40%|███▉      | 19/48 [12:08<20:06, 41.61s/it] 42%|████▏     | 20/48 [12:40<18:06, 38.82s/it]                                                42%|████▏     | 20/48 [12:40<18:06, 38.82s/it] 44%|████▍     | 21/48 [13:12<16:29, 36.63s/it]                                                44%|████▍     | 21/48 [13:12<16:29, 36.63s/it] 46%|████▌     | 22/48 [13:44<15:16, 35.27s/it]                                                46%|████▌     | 22/48 [13:44<15:16, 35.27s/it] 48%|████▊     | 23/48 [14:18<14:31, 34.86s/it]                                                48%|████▊     | 23/48 [14:18<14:31, 34.86s/it] 50%|█████     | 24/48 [14:33<11:34, 28.95s/it]                                                50%|█████     | 24/48 [14:33<11:34, 28.95s/it] 52%|█████▏    | 25/48 [15:05<11:29, 29.96s/it]                                                52%|█████▏    | 25/48 [15:05<11:29, 29.96s/it] 54%|█████▍    | 26/48 [15:37<11:12, 30.57s/it]                                                54%|█████▍    | 26/48 [15:37<11:12, 30.57s/it] 56%|█████▋    | 27/48 [16:09<10:49, 30.95s/it]                                                56%|█████▋    | 27/48 [16:09<10:49, 30.95s/it] 58%|█████▊    | 28/48 [16:41<10:23, 31.16s/it]                                                58%|█████▊    | 28/48 [16:41<10:23, 31.16s/it] 60%|██████    | 29/48 [17:13<10:02, 31.69s/it]                                                60%|██████    | 29/48 [17:13<10:02, 31.69s/it] 62%|██████▎   | 30/48 [17:46<09:35, 31.96s/it]                                                62%|██████▎   | 30/48 [17:46<09:35, 31.96s/it]
+  0%|          | 0/42 [00:00<?, ?it/s][A
+  5%|▍         | 2/42 [00:00<00:12,  3.29it/s][A
+  7%|▋         | 3/42 [00:01<00:17,  2.20it/s][A
+ 10%|▉         | 4/42 [00:01<00:20,  1.89it/s][A
+ 12%|█▏        | 5/42 [00:02<00:20,  1.79it/s][A
+ 14%|█▍        | 6/42 [00:03<00:20,  1.73it/s][A
+ 17%|█▋        | 7/42 [00:03<00:22,  1.52it/s][A
+ 19%|█▉        | 8/42 [00:04<00:21,  1.56it/s][A
+ 21%|██▏       | 9/42 [00:05<00:20,  1.58it/s][A
+ 24%|██▍       | 10/42 [00:05<00:20,  1.56it/s][A
+ 26%|██▌       | 11/42 [00:06<00:19,  1.58it/s][A
+ 29%|██▊       | 12/42 [00:07<00:18,  1.60it/s][A
+ 31%|███       | 13/42 [00:07<00:19,  1.51it/s][A
+ 33%|███▎      | 14/42 [00:08<00:18,  1.52it/s][A
+ 36%|███▌      | 15/42 [00:09<00:17,  1.51it/s][A
+ 38%|███▊      | 16/42 [00:09<00:18,  1.44it/s][A
+ 40%|████      | 17/42 [00:10<00:17,  1.43it/s][A
+ 43%|████▎     | 18/42 [00:11<00:16,  1.45it/s][A
+ 45%|████▌     | 19/42 [00:11<00:15,  1.48it/s][A
+ 48%|████▊     | 20/42 [00:12<00:14,  1.49it/s][A
+ 50%|█████     | 21/42 [00:13<00:14,  1.46it/s][A
+ 52%|█████▏    | 22/42 [00:13<00:13,  1.48it/s][A
+ 55%|█████▍    | 23/42 [00:14<00:12,  1.49it/s][A
+ 57%|█████▋    | 24/42 [00:15<00:11,  1.53it/s][A
+ 60%|█████▉    | 25/42 [00:15<00:10,  1.56it/s][A
+ 62%|██████▏   | 26/42 [00:16<00:10,  1.58it/s][A
+ 64%|██████▍   | 27/42 [00:17<00:09,  1.60it/s][A
+ 67%|██████▋   | 28/42 [00:17<00:08,  1.58it/s][A
+ 69%|██████▉   | 29/42 [00:18<00:08,  1.55it/s][A
+ 71%|███████▏  | 30/42 [00:19<00:07,  1.53it/s][A
+ 74%|███████▍  | 31/42 [00:19<00:07,  1.52it/s][A
+ 76%|███████▌  | 32/42 [00:20<00:06,  1.44it/s][A
+ 79%|███████▊  | 33/42 [00:21<00:06,  1.45it/s][A
+ 81%|████████  | 34/42 [00:21<00:05,  1.50it/s][A
+ 83%|████████▎ | 35/42 [00:22<00:04,  1.53it/s][A
+ 86%|████████▌ | 36/42 [00:23<00:03,  1.52it/s][A
+ 88%|████████▊ | 37/42 [00:23<00:03,  1.41it/s][A
+ 90%|█████████ | 38/42 [00:24<00:02,  1.41it/s][A
+ 93%|█████████▎| 39/42 [00:25<00:02,  1.47it/s][A
+ 95%|█████████▌| 40/42 [00:26<00:01,  1.26it/s][A
+ 98%|█████████▊| 41/42 [00:26<00:00,  1.33it/s][A
+100%|██████████| 42/42 [00:27<00:00,  1.38it/s][A                                               
+                                               [A 62%|██████▎   | 30/48 [18:14<09:35, 31.96s/it]
+100%|██████████| 42/42 [00:27<00:00,  1.38it/s][A
+                                               [A 65%|██████▍   | 31/48 [19:47<16:36, 58.61s/it]                                                65%|██████▍   | 31/48 [19:47<16:36, 58.61s/it] 67%|██████▋   | 32/48 [20:19<13:29, 50.59s/it]                                                67%|██████▋   | 32/48 [20:19<13:29, 50.59s/it] 69%|██████▉   | 33/48 [20:52<11:21, 45.43s/it]                                                69%|██████▉   | 33/48 [20:52<11:21, 45.43s/it] 71%|███████   | 34/48 [21:25<09:44, 41.77s/it]                                                71%|███████   | 34/48 [21:25<09:44, 41.77s/it] 73%|███████▎  | 35/48 [21:57<08:24, 38.82s/it]                                                73%|███████▎  | 35/48 [21:57<08:24, 38.82s/it] 75%|███████▌  | 36/48 [22:30<07:23, 36.94s/it]                                                75%|███████▌  | 36/48 [22:30<07:23, 36.94s/it] 77%|███████▋  | 37/48 [23:02<06:30, 35.53s/it]                                                77%|███████▋  | 37/48 [23:02<06:30, 35.53s/it] 79%|███████▉  | 38/48 [23:35<05:47, 34.74s/it]                                                79%|███████▉  | 38/48 [23:35<05:47, 34.74s/it] 81%|████████▏ | 39/48 [24:08<05:08, 34.23s/it]                                                81%|████████▏ | 39/48 [24:08<05:08, 34.23s/it] 83%|████████▎ | 40/48 [24:43<04:35, 34.45s/it]                                                83%|████████▎ | 40/48 [24:43<04:35, 34.45s/it] 85%|████████▌ | 41/48 [25:16<03:58, 34.12s/it]                                                85%|████████▌ | 41/48 [25:16<03:58, 34.12s/it] 88%|████████▊ | 42/48 [25:50<03:23, 33.95s/it]                                                88%|████████▊ | 42/48 [25:50<03:23, 33.95s/it] 90%|████████▉ | 43/48 [26:23<02:48, 33.74s/it]                                                90%|████████▉ | 43/48 [26:23<02:48, 33.74s/it] 92%|█████████▏| 44/48 [26:56<02:13, 33.40s/it]                                                92%|█████████▏| 44/48 [26:56<02:13, 33.40s/it] 94%|█████████▍| 45/48 [27:28<01:39, 33.13s/it]                                                94%|█████████▍| 45/48 [27:28<01:39, 33.13s/it]
+  0%|          | 0/42 [00:00<?, ?it/s][A
+  5%|▍         | 2/42 [00:00<00:13,  2.99it/s][A
+  7%|▋         | 3/42 [00:01<00:17,  2.21it/s][A
+ 10%|▉         | 4/42 [00:01<00:19,  1.95it/s][A
+ 12%|█▏        | 5/42 [00:02<00:20,  1.83it/s][A
+ 14%|█▍        | 6/42 [00:03<00:21,  1.64it/s][A
+ 17%|█▋        | 7/42 [00:03<00:21,  1.64it/s][A
+ 19%|█▉        | 8/42 [00:04<00:20,  1.64it/s][A
+ 21%|██▏       | 9/42 [00:05<00:21,  1.51it/s][A
+ 24%|██▍       | 10/42 [00:05<00:20,  1.55it/s][A
+ 26%|██▌       | 11/42 [00:06<00:19,  1.57it/s][A
+ 29%|██▊       | 12/42 [00:07<00:18,  1.59it/s][A
+ 31%|███       | 13/42 [00:07<00:18,  1.58it/s][A
+ 33%|███▎      | 14/42 [00:08<00:17,  1.60it/s][A
+ 36%|███▌      | 15/42 [00:09<00:19,  1.40it/s][A
+ 38%|███▊      | 16/42 [00:10<00:19,  1.34it/s][A
+ 40%|████      | 17/42 [00:10<00:18,  1.36it/s][A
+ 43%|████▎     | 18/42 [00:11<00:17,  1.38it/s][A
+ 45%|████▌     | 19/42 [00:12<00:15,  1.45it/s][A
+ 48%|████▊     | 20/42 [00:12<00:15,  1.45it/s][A
+ 50%|█████     | 21/42 [00:13<00:14,  1.43it/s][A
+ 52%|█████▏    | 22/42 [00:14<00:14,  1.42it/s][A
+ 55%|█████▍    | 23/42 [00:14<00:12,  1.47it/s][A
+ 57%|█████▋    | 24/42 [00:15<00:12,  1.48it/s][A
+ 60%|█████▉    | 25/42 [00:16<00:11,  1.53it/s][A
+ 62%|██████▏   | 26/42 [00:16<00:10,  1.56it/s][A
+ 64%|██████▍   | 27/42 [00:17<00:09,  1.58it/s][A
+ 67%|██████▋   | 28/42 [00:17<00:08,  1.59it/s][A
+ 69%|██████▉   | 29/42 [00:18<00:08,  1.60it/s][A
+ 71%|███████▏  | 30/42 [00:19<00:07,  1.57it/s][A
+ 74%|███████▍  | 31/42 [00:19<00:06,  1.59it/s][A
+ 76%|███████▌  | 32/42 [00:20<00:06,  1.60it/s][A
+ 79%|███████▊  | 33/42 [00:21<00:05,  1.61it/s][A
+ 81%|████████  | 34/42 [00:21<00:04,  1.62it/s][A
+ 83%|████████▎ | 35/42 [00:22<00:04,  1.59it/s][A
+ 86%|████████▌ | 36/42 [00:23<00:03,  1.56it/s][A
+ 88%|████████▊ | 37/42 [00:23<00:03,  1.54it/s][A
+ 90%|█████████ | 38/42 [00:24<00:02,  1.57it/s][A
+ 93%|█████████▎| 39/42 [00:24<00:01,  1.55it/s][A
+ 95%|█████████▌| 40/42 [00:25<00:01,  1.55it/s][A
+ 98%|█████████▊| 41/42 [00:26<00:00,  1.57it/s][A
+100%|██████████| 42/42 [00:26<00:00,  1.56it/s][A                                               
+                                               [A 94%|█████████▍| 45/48 [27:56<01:39, 33.13s/it]
+100%|██████████| 42/42 [00:26<00:00,  1.56it/s][A
+                                               [A 96%|█████████▌| 46/48 [29:24<01:55, 57.93s/it]                                                96%|█████████▌| 46/48 [29:24<01:55, 57.93s/it] 98%|█████████▊| 47/48 [29:56<00:50, 50.00s/it]                                                98%|█████████▊| 47/48 [29:56<00:50, 50.00s/it]100%|██████████| 48/48 [30:10<00:00, 39.42s/it]                                               100%|██████████| 48/48 [30:10<00:00, 39.42s/it]                                               100%|██████████| 48/48 [31:05<00:00, 39.42s/it]100%|██████████| 48/48 [31:05<00:00, 38.87s/it]

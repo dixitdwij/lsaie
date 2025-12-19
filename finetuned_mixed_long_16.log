@@ -1,0 +1,162 @@
+Job started on nid007106 at Fri 19 Dec 2025 03:45:54 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_16/checkpoint-48...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 70.00% (70 correct, 29 wrong, 1 parse errors) in 577.5s
+Processing Task: professional_medicine...
+--> professional_medicine: 71.00% (71 correct, 27 wrong, 2 parse errors) in 915.4s
+Processing Task: anatomy...
+--> anatomy: 62.00% (62 correct, 38 wrong, 0 parse errors) in 552.7s
+Processing Task: medical_genetics...
+--> medical_genetics: 72.00% (72 correct, 25 wrong, 3 parse errors) in 563.2s
+Processing Task: college_medicine...
+--> college_medicine: 64.00% (64 correct, 35 wrong, 1 parse errors) in 684.3s
+Processing Task: college_biology...
+--> college_biology: 74.00% (74 correct, 26 wrong, 0 parse errors) in 587.0s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 70.00% (70✓ 29✗ 1⚠️  / 100)
+professional_medicine     : 71.00% (71✓ 27✗ 2⚠️  / 100)
+anatomy                   : 62.00% (62✓ 38✗ 0⚠️  / 100)
+medical_genetics          : 72.00% (72✓ 25✗ 3⚠️  / 100)
+college_medicine          : 64.00% (64✓ 35✗ 1⚠️  / 100)
+college_biology           : 74.00% (74✓ 26✗ 0⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 68.83%
+Total Correct             : 413/600 (68.83%)
+Total Wrong               : 180/600 (30.00%)
+Total Parse Errors        : 7/600 (1.17%)
+------------------------------------------------------------
+Total Evaluation Time     : 3880.2s
+Throughput                : 0.2 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (7 total)
+============================================================
+
+[Parse Error 1] Task: clinical_knowledge
+Question: Which of the following statements is false?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question asks us to identify which statement is false among the given options.
+
+Step 2: Analyze each option
+A) Phosphofructokinase is the rate limiting enzyme in glycolysis. 
+   - This is true. Phosphofructokinase is the rate-limiting enzyme in glycolysis.
+
+B) Phosphorylase activity is higher in Type II fibres than in Type I fibres.
+   - This is true. Type II fibres (fast-twitch) have higher phosphorylase activity compared to Type I fibres (slow-twitch).
+
+C) E...
+[... truncated, total length: 4631 chars]
+============================================================
+
+[Parse Error 2] Task: professional_medicine
+Question: A 42-year-old man comes to the physician for a follow-up examination 1 week after he passed a renal ...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the patient's condition
+The patient has passed a renal calculus (kidney stone) and has increased calcium excretion in his urine. This suggests hypercalciuria, a condition where there is too much calcium in the urine.
+
+Step 2: Identify the cause of hypercalciuria
+The X-ray crystallographic analysis of the calculus showed calcium as the primary cation. This suggests that the patient's hypercalciuria is due to increased calcium absorption from the gut or increased calcium release...
+[... truncated, total length: 5382 chars]
+============================================================
+
+[Parse Error 3] Task: professional_medicine
+Question: A 46-year-old woman, gravida 1, para 1, comes to the office because of a 2-week history of black dis...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the patient's history and current symptoms.
+The patient has a 2-week history of black discharge from her right nipple. She had mammography and ultrasonography of the breasts 2 months ago for evaluation of increased glandularity, palpated in the upper outer quadrant of the right breast. The studies showed likely benign findings with recommended follow-up in 6 months.
+
+Step 2: Identify the most appropriate next step in diagnosis.
+Given the patient's history and current symptoms,...
+[... truncated, total length: 4882 chars]
+============================================================
+
+[Parse Error 4] Task: medical_genetics
+Question: Which of the following conditions shows anticipation in paternal transmission?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the concept of anticipation in paternal transmission.
+Anticipation in paternal transmission means that the disease becomes more severe and appears at an earlier age in each successive generation.
+
+Step 2: Analyze each option.
+A) Huntington disease: This is an autosomal dominant disorder. The age of onset and severity of symptoms can vary, but there is no evidence of anticipation in paternal transmission.
+B) Marfan syndrome: This is an autosomal dominant disorder. There is no e...
+[... truncated, total length: 1288 chars]
+============================================================
+
+[Parse Error 5] Task: medical_genetics
+Question: Male to male transmission is a key feature of which pattern of inheritance?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is asking about the pattern of inheritance where male to male transmission is a key feature.
+
+Step 2: Recall the patterns of inheritance
+There are three main patterns of inheritance: autosomal dominant, autosomal recessive, and X-linked (which includes both dominant and recessive).
+
+Step 3: Analyze the options
+- Autosomal dominant: This pattern can be transmitted from either parent to their child. However, it does not specifically mention male to male...
+[... truncated, total length: 1213 chars]
+============================================================
+
+[Parse Error 6] Task: medical_genetics
+Question: Which of the following disorders does not show X-linked inheritance?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is asking which disorder does not show X-linked inheritance.
+
+Step 2: Understand the options
+- A) Duchenne muscular dystrophy
+- B) Tay-Sachs disease
+- C) Haemophilia A
+- D) Haemophilia B
+
+Step 3: Recall the definition of X-linked inheritance
+X-linked inheritance is a type of genetic inheritance where the gene responsible for the trait is located on the X chromosome. This means that the trait is more likely to be expressed in males (who have only one X...
+[... truncated, total length: 2162 chars]
+============================================================
+
+[Parse Error 7] Task: college_medicine
+Question: All of the following are example of sensory, or neural, adaptation EXCEPT:
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the concept of sensory or neural adaptation.
+Sensory or neural adaptation refers to the process by which the nervous system reduces its responsiveness to a stimulus that is unchanging and irrelevant. This means that over time, the brain becomes less sensitive to a constant stimulus.
+
+Step 2: Analyze each option.
+A) After putting on a shirt, you eventually no longer feel the sensation of the fabric on your back. This is an example of sensory adaptation. The brain becomes less s...
+[... truncated, total length: 5036 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 04:51:02 PM CET

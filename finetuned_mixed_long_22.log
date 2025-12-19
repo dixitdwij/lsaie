@@ -1,0 +1,158 @@
+Job started on nid007014 at Fri 19 Dec 2025 03:46:00 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_22/checkpoint-72...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 68.00% (68 correct, 32 wrong, 0 parse errors) in 426.4s
+Processing Task: professional_medicine...
+--> professional_medicine: 75.00% (75 correct, 25 wrong, 0 parse errors) in 723.9s
+Processing Task: anatomy...
+--> anatomy: 53.00% (53 correct, 47 wrong, 0 parse errors) in 534.7s
+Processing Task: medical_genetics...
+--> medical_genetics: 65.00% (65 correct, 32 wrong, 3 parse errors) in 574.5s
+Processing Task: college_medicine...
+--> college_medicine: 62.00% (62 correct, 37 wrong, 1 parse errors) in 558.8s
+Processing Task: college_biology...
+--> college_biology: 69.00% (69 correct, 29 wrong, 2 parse errors) in 521.8s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 68.00% (68✓ 32✗ 0⚠️  / 100)
+professional_medicine     : 75.00% (75✓ 25✗ 0⚠️  / 100)
+anatomy                   : 53.00% (53✓ 47✗ 0⚠️  / 100)
+medical_genetics          : 65.00% (65✓ 32✗ 3⚠️  / 100)
+college_medicine          : 62.00% (62✓ 37✗ 1⚠️  / 100)
+college_biology           : 69.00% (69✓ 29✗ 2⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 65.33%
+Total Correct             : 392/600 (65.33%)
+Total Wrong               : 202/600 (33.67%)
+Total Parse Errors        : 6/600 (1.00%)
+------------------------------------------------------------
+Total Evaluation Time     : 3340.2s
+Throughput                : 0.2 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (6 total)
+============================================================
+
+[Parse Error 1] Task: medical_genetics
+Question: Which of the following disorders does not show X-linked inheritance?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question asks which disorder does not show X-linked inheritance.
+
+Step 2: Understand the options
+- A) Duchenne muscular dystrophy
+- B) Tay-Sachs disease
+- C) Haemophilia A
+- D) Haemophilia B
+
+Step 3: Recall the definition of X-linked inheritance
+X-linked inheritance is a type of genetic inheritance where the gene responsible for the trait is located on the X chromosome. This type of inheritance affects males more severely than females because males have only o...
+[... truncated, total length: 1501 chars]
+============================================================
+
+[Parse Error 2] Task: medical_genetics
+Question: Which of the following is not a recognized complication of cystic fibrosis?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question asks which of the given options is not a recognized complication of cystic fibrosis.
+
+Step 2: Analyze each option
+A) Cancer of the oesophagus: This is a recognized complication of cystic fibrosis.
+B) Congenital absence of the vas deferens: This is a recognized complication of cystic fibrosis.
+C) Diabetes mellitus: This is a recognized complication of cystic fibrosis.
+D) Liver cirrhosis: This is a recognized complication of cystic fibrosis.
+
+Step 3: Id...
+[... truncated, total length: 5074 chars]
+============================================================
+
+[Parse Error 3] Task: medical_genetics
+Question: Which of the following diagnostic techniques is of no value for the diagnosis of neural tube defects...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is asking which diagnostic technique is of no value for the diagnosis of neural tube defects.
+
+Step 2: Understand the options
+A) Amniocentesis: This is a procedure where a needle is inserted into the amniotic sac to collect amniotic fluid. It can be used for genetic testing.
+B) Chorion villus sampling (CVS): This is a procedure where a small sample of cells is taken from the placenta. It can be used for genetic testing.
+C) Maternal serum screening: Th...
+[... truncated, total length: 4378 chars]
+============================================================
+
+[Parse Error 4] Task: college_medicine
+Question: All of the following are example of sensory, or neural, adaptation EXCEPT:
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is asking for an example of sensory, or neural, adaptation that is NOT an example.
+
+Step 2: Analyze each option
+A) After putting on a shirt, you eventually no longer feel the sensation of the fabric on your back. This is an example of sensory adaptation.
+B) After first walking into a crowded room, you no longer are distracted by the buzz of conversation around you. This is an example of sensory adaptation.
+C) After first walking outside on a sunny day...
+[... truncated, total length: 1190 chars]
+============================================================
+
+[Parse Error 5] Task: college_biology
+Question: A plant that grows along a trellis exhibits
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is asking about a plant that grows along a trellis. We need to identify the type of tropism exhibited by this plant.
+
+Step 2: Identify the options
+The options provided are:
+A) thigmotropism
+B) phototropism
+C) gravidotropism
+D) negative gravidotropism
+
+Step 3: Analyze the options
+- Thigmotropism: This is the growth or movement of a plant in response to touch or contact with an object.
+- Phototropism: This is the growth or movement of a plant in respons...
+[... truncated, total length: 1753 chars]
+============================================================
+
+[Parse Error 6] Task: college_biology
+Question: Both C4 and CAM plants employ physiological and biochemical strategies to reduce photorespiration. W...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is asking for a comparison between the physiological and biochemical strategies of C4 and CAM plants to reduce photorespiration.
+
+Step 2: Analyze the options
+A) C4 plants fix CO2 as the 4-carbon acid oxaloacetate, while CAM plants fix CO2 as the 5-carbon acid ribulose 1, 5-bisphosphate. This option is incorrect because both C4 and CAM plants fix CO2 as a 4-carbon acid (oxaloacetate in C4 and ribulose 1,5-bisphosphate in CAM), not as a 5-carbon acid.
+
+...
+[... truncated, total length: 1737 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 04:42:07 PM CET

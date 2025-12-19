@@ -1,0 +1,206 @@
+Clearing stale cache locks...
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...>>> DEBUG: Process started. Setting up...
+
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Tokenizer loaded.>>> DEBUG: Tokenizer loaded.
+
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+Cleaning up processes...

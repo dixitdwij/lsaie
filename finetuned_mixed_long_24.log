@@ -1,0 +1,198 @@
+Job started on nid007253 at Fri 19 Dec 2025 03:46:00 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_24/checkpoint-48...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 67.00% (67 correct, 33 wrong, 0 parse errors) in 268.0s
+Processing Task: professional_medicine...
+--> professional_medicine: 72.00% (72 correct, 23 wrong, 5 parse errors) in 670.5s
+Processing Task: anatomy...
+--> anatomy: 59.00% (59 correct, 38 wrong, 3 parse errors) in 395.8s
+Processing Task: medical_genetics...
+--> medical_genetics: 67.00% (67 correct, 28 wrong, 5 parse errors) in 367.7s
+Processing Task: college_medicine...
+--> college_medicine: 61.00% (61 correct, 37 wrong, 2 parse errors) in 521.4s
+Processing Task: college_biology...
+--> college_biology: 72.00% (72 correct, 28 wrong, 0 parse errors) in 287.0s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 67.00% (67✓ 33✗ 0⚠️  / 100)
+professional_medicine     : 72.00% (72✓ 23✗ 5⚠️  / 100)
+anatomy                   : 59.00% (59✓ 38✗ 3⚠️  / 100)
+medical_genetics          : 67.00% (67✓ 28✗ 5⚠️  / 100)
+college_medicine          : 61.00% (61✓ 37✗ 2⚠️  / 100)
+college_biology           : 72.00% (72✓ 28✗ 0⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 66.33%
+Total Correct             : 398/600 (66.33%)
+Total Wrong               : 187/600 (31.17%)
+Total Parse Errors        : 15/600 (2.50%)
+------------------------------------------------------------
+Total Evaluation Time     : 2510.3s
+Throughput                : 0.2 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (15 total)
+============================================================
+
+[Parse Error 1] Task: professional_medicine
+Question: A 72-year-old woman with advanced ovarian cancer metastatic to the liver is brought to the physician...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis:
+The patient has advanced ovarian cancer, metastatic to the liver, and major depressive disorder. She is receiving chemotherapy and has been on oxycodone for pain for 2 years. She is also taking fluoxetine for depression. She is currently experiencing depressive symptoms, including crying and not getting out of bed. Her pain is rated as a 1 to 2 on a 10-point scale. She has no suicidal ideation. She has no cognitive impairment. She has no medical conditions that would contraindicate the...
+[... truncated, total length: 4702 chars]
+============================================================
+
+[Parse Error 2] Task: professional_medicine
+Question: A 3-year-old white girl is brought to the office by her parents for a follow-up visit 48 hours after...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The child has a positive PPD skin test and a history of exposure to tuberculosis. The parents are shocked by this finding, but the child has no symptoms of tuberculosis. The child has a history of exposure to tuberculosis, and the parents are shocked by this finding, but the child has no symptoms of tuberculosis. The child has a history of exposure to tuberculosis, and the parents are shocked by this finding, but the child has no symptoms of tuberculosis. The child has a history of exp...
+[... truncated, total length: 5293 chars]
+============================================================
+
+[Parse Error 3] Task: professional_medicine
+Question: A 37-year-old woman with AIDS comes to the physician because of a 1-month history of progressive dia...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: AIDS patients are at high risk for opportunistic infections. Cryptosporidiosis is a common cause of diarrhea in AIDS patients. Cryptosporidium parvum is a protozoan that causes diarrhea in AIDS patients. It is transmitted by the fecal-oral route and is found in water and food contaminated with feces. Cryptosporidiosis is a common cause of diarrhea in AIDS patients. It is a common cause of diarrhea in AIDS patients. It is a common cause of diarrhea in AIDS patients. It is a common cause...
+[... truncated, total length: 4766 chars]
+============================================================
+
+[Parse Error 4] Task: professional_medicine
+Question: A 62-year-old man comes to the physician because of a 2-month history of progressive fatigue and ank...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of myocardial infarction, shortness of breath with mild exertion, and ankle swelling. He has a regular pulse, but a rapid pulse rate of 100/min suggests that he may have heart failure. The presence of an S3 gallop and jugular venous pulsations 5 cm above the sternal angle suggests that he has heart failure. The presence of crackles at both lung bases suggests that he has pulmonary congestion. The presence of bilateral edema from the midtibia to the ankle sugge...
+[... truncated, total length: 4885 chars]
+============================================================
+
+[Parse Error 5] Task: professional_medicine
+Question: A 47-year-old woman comes to the physician because of persistent nonproductive cough for 6 weeks. Sh...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a persistent nonproductive cough without fever or weight loss. She has hypertension treated with enalapril for the past 3 months. Enalapril is an angiotensin-converting enzyme (ACE) inhibitor. ACE inhibitors block the conversion of angiotensin I to angiotensin II. Angiotensin II is a potent vasoconstrictor that increases blood pressure. It also stimulates the release of aldosterone from the adrenal cortex, which increases sodium reabsorption in the renal tubules and inc...
+[... truncated, total length: 5536 chars]
+============================================================
+
+[Parse Error 6] Task: anatomy
+Question: In relation to the rib, the corresponding intercostal nerve lies
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The intercostal nerves are located in the intercostal spaces. The superior border of the rib is the superior edge of the rib. The inferior border of the rib is the inferior edge of the rib. The intercostal nerves are located in the intercostal spaces, which are between the ribs. The superior border of the rib is the superior edge of the rib, and the inferior border of the rib is the inferior edge of the rib. The intercostal nerves are located in the intercostal spaces, which are betwee...
+[... truncated, total length: 4844 chars]
+============================================================
+
+[Parse Error 7] Task: anatomy
+Question: A pulse may be felt on a patient's face where the
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The facial artery is a branch of the external carotid artery. It supplies the face and the oral cavity. It crosses the mandible and the maxilla. The superficial temporal artery is a branch of the external carotid artery. It supplies the scalp. It crosses the orbital rim. The facial artery is not a branch of the superficial temporal artery. The facial artery is not a branch of the superficial temporal artery. The facial artery is not a branch of the superficial temporal artery. The faci...
+[... truncated, total length: 5486 chars]
+============================================================
+
+[Parse Error 8] Task: anatomy
+Question: When you examine a patient who has suffered an unfavourable fracture of the body of the mandible, yo...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The mandible is a bicondylar bone. The condylar process of the mandible articulates with the mandibular fossa of the temporal bone. The mandible is attached to the temporal bone by the temporomandibular joint. The mandible is also attached to the skull by the fibrous temporomandibular ligament. The mandible is also attached to the skull by the fibrous temporomandibular ligament. The mandible is also attached to the skull by the fibrous temporomandibular ligament. The mandible is also a...
+[... truncated, total length: 4876 chars]
+============================================================
+
+[Parse Error 9] Task: medical_genetics
+Question: If the frequency of males affected with an X-linked recessive condition in a human population is .10...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: In X-linked recessive conditions, females are carriers and males are affected. The frequency of affected males is .10, which means that 10% of males are affected. Since females are carriers, the frequency of affected females is much lower. The expected frequency of affected females is the frequency of affected males multiplied by the frequency of females in the population. However, this is not a straightforward calculation because the frequency of females is not given. We can assume th...
+[... truncated, total length: 5108 chars]
+============================================================
+
+[Parse Error 10] Task: medical_genetics
+Question: What would be the frequency of AABBCC individuals from a mating of two AaBbCc individuals?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The genotypes of the parents are AaBbCc. The possible gametes are AB, Ab, aB, ab, Aa, AaB, AaBb, AaBbC, AaBbCc, aaB, aab, aabB, aabBb, aabBbC, aabBbCc, bbC, bbc, bbcC, bbcCc, bbcCcC, bbcCcCc. The possible zygotes are AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, A...
+[... truncated, total length: 1680 chars]
+============================================================
+
+[Parse Error 11] Task: medical_genetics
+Question: Which component of transcribed RNA in eukaryotes is present in the initial transcript but is removed...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: In eukaryotes, the initial transcript is called pre-mRNA. This pre-mRNA contains both exons (which are the parts that will be translated into protein) and introns (which are the parts that will be removed). The 3’ Poly A tail and the 5’ cap are added to the pre-mRNA after splicing. The ribosome binding site is a sequence of nucleotides that allows ribosomes to bind to the mRNA and start translation. Therefore, the answer is A) Intron.
+============================================================
+
+[Parse Error 12] Task: medical_genetics
+Question: Mutations that cause achondroplasia exert an effect which can be classified as:
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Achondroplasia is a type of dwarfism caused by a mutation in the FGFR3 gene. This gene encodes a protein called fibroblast growth factor receptor 3, which is involved in bone growth. Mutations in FGFR3 can lead to an overactive receptor, which in turn leads to excessive bone growth inhibition. This is an example of a gain-of-function mutation, as the mutated receptor is more active than the normal one. Therefore, the correct answer is B) gain-of-function.
+============================================================
+
+[Parse Error 13] Task: medical_genetics
+Question: Consanguinity shows a strong association with which pattern of inheritance?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Consanguinity is the practice of marrying within one's own ethnic group, clan, or family. It is a common practice in many societies, including some in the Middle East, Africa, and Asia. Consanguinity can lead to an increased risk of certain genetic disorders, such as sickle cell anemia, thalassemia, and cystic fibrosis. These disorders are inherited in an autosomal recessive manner, meaning that an individual must inherit two copies of the mutated gene (one from each parent) in order t...
+[... truncated, total length: 580 chars]
+============================================================
+
+[Parse Error 14] Task: college_medicine
+Question: David is a nationally ranked cellist who recently accepted a scholarship to a major college to perfo...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: David is a perfectionist, which means he is very hard on himself when he cannot master a section of one of his pieces. This suggests that he has low self-esteem. He also compares himself to better players, which suggests that he has high self-efficacy. He is also very hard on himself, which suggests that he has low self-esteem. He is also a perfectionist, which suggests that he has high self-efficacy. He is also a perfectionist, which suggests that he has high self-esteem. He is also a...
+[... truncated, total length: 4749 chars]
+============================================================
+
+[Parse Error 15] Task: college_medicine
+Question: Using this formula, if a reaction was provided with 84g of ethane and unlimited oxygen, how many gra...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis:
+1. Calculate the molar mass of ethane (C2H4): 2(12) + 4(1) = 30g/mol
+2. Calculate the molar mass of carbon dioxide (CO2): 12 + 2(16) = 44g/mol
+3. Calculate the molar mass of water (H2O): 2(1) + 16 = 18g/mol
+4. Calculate the molar mass of oxygen (O2): 2(16) = 32g/mol
+5. Calculate the molar mass of ethane: 30g/mol
+6. Calculate the molar mass of carbon dioxide: 44g/mol
+7. Calculate the molar mass of water: 18g/mol
+8. Calculate the molar mass of oxygen: 32g/mol
+9. Calculate the molar mass ...
+[... truncated, total length: 3011 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 04:28:16 PM CET

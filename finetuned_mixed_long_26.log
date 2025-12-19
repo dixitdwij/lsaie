@@ -1,0 +1,630 @@
+Job started on nid007267 at Fri 19 Dec 2025 03:45:59 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_26/checkpoint-48...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 56.00% (56 correct, 37 wrong, 7 parse errors) in 698.9s
+Processing Task: professional_medicine...
+--> professional_medicine: 57.00% (57 correct, 19 wrong, 24 parse errors) in 1378.7s
+Processing Task: anatomy...
+--> anatomy: 55.00% (55 correct, 33 wrong, 12 parse errors) in 650.7s
+Processing Task: medical_genetics...
+--> medical_genetics: 66.00% (66 correct, 25 wrong, 9 parse errors) in 668.1s
+Processing Task: college_medicine...
+--> college_medicine: 57.00% (57 correct, 36 wrong, 7 parse errors) in 682.6s
+Processing Task: college_biology...
+--> college_biology: 66.00% (66 correct, 30 wrong, 4 parse errors) in 460.6s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 56.00% (56✓ 37✗ 7⚠️  / 100)
+professional_medicine     : 57.00% (57✓ 19✗ 24⚠️  / 100)
+anatomy                   : 55.00% (55✓ 33✗ 12⚠️  / 100)
+medical_genetics          : 66.00% (66✓ 25✗ 9⚠️  / 100)
+college_medicine          : 57.00% (57✓ 36✗ 7⚠️  / 100)
+college_biology           : 66.00% (66✓ 30✗ 4⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 59.50%
+Total Correct             : 357/600 (59.50%)
+Total Wrong               : 180/600 (30.00%)
+Total Parse Errors        : 63/600 (10.50%)
+------------------------------------------------------------
+Total Evaluation Time     : 4539.5s
+Throughput                : 0.1 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (63 total)
+============================================================
+
+[Parse Error 1] Task: clinical_knowledge
+Question: Which of the following is true of a lower motor neurone lesion in the arm?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Lower motor neurone lesions are characterized by flaccid paralysis, loss of reflexes, and fasciculations. The muscles are weak and wasted. The reflexes are absent. The tone is reduced. The fasciculations are seen in the muscles supplied by the affected nerve. The fasciculations are involuntary twitchings of the muscle fibres. They are seen in the muscles supplied by the affected nerve. The fasciculations are not seen in the muscles supplied by the unaffected nerves. The fasciculations ...
+[... truncated, total length: 5001 chars]
+============================================================
+
+[Parse Error 2] Task: clinical_knowledge
+Question: Which of the following is true of hepatomegaly?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Hepatomegaly is an enlargement of the liver. It is a sign of liver disease. The liver is usually palpable in the right upper quadrant. The lower border of the liver is normally palpable 1-2 cm below the costal margin. The upper border of the liver is normally palpable 4-5 cm below the right nipple line. The liver is usually resonant to percussion. The liver is normally not palpable in the left upper quadrant. The liver is normally not palpable in the left lower quadrant. The liver is n...
+[... truncated, total length: 5353 chars]
+============================================================
+
+[Parse Error 3] Task: clinical_knowledge
+Question: If the mean rate of oxygen consumption of a male athlete during a training session is 2 l/min, then ...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The rate of energy expenditure is approximately 15 times the rate of oxygen consumption. Therefore, the rate of energy expenditure is approximately 15 x 2 = 30 l/min. Since 1 l = 36 kJ, the rate of energy expenditure is approximately 30 x 36 = 1080 kJ/min. Since 1 kJ = 0.24 kcal, the rate of energy expenditure is approximately 1080 x 0.24 = 260 kcal/min. Since 1 kcal = 4.184 kJ, the rate of energy expenditure is approximately 260 x 4.184 = 1088 kJ/min. Since 1 kJ = 0.24 kcal, the rate ...
+[... truncated, total length: 2610 chars]
+============================================================
+
+[Parse Error 4] Task: clinical_knowledge
+Question: What is the minimum time a stretch should be held for?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Stretching is a form of physical exercise in which a muscle (or tendon) is deliberately flexed or stretched in order to improve the muscle's felt elasticity and reaffirm muscle control, range of motion, and flexibility. Stretching is also used therapeutically to alleviate cramps. Stretching can be dangerous if it is taken too far, resulting in hypermobility, instability, or permanent damage to tendons, ligaments, and muscle tissue. Stretching can be dangerous when it exacerbates an uns...
+[... truncated, total length: 4700 chars]
+============================================================
+
+[Parse Error 5] Task: clinical_knowledge
+Question: Which one of the following manoeuvres is not a central painful stimulus?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Central painful stimuli are those that are not in the periphery. They are located in the central nervous system. They are not in the periphery. They are located in the central nervous system. They are not in the periphery. They are located in the central nervous system. They are not in the periphery. They are located in the central nervous system. They are not in the periphery. They are located in the central nervous system. They are not in the periphery. They are located in the centra...
+[... truncated, total length: 5060 chars]
+============================================================
+
+[Parse Error 6] Task: clinical_knowledge
+Question: Why can't a patient talk if the cuff is inflated?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The cuff is inflated to measure blood pressure. It is inflated to a pressure that is higher than the systolic pressure. This pressure is high enough to compress the brachial artery and prevent blood flow through it. The cuff is inflated until the radial pulse is no longer palpable. The cuff is then deflated slowly. The pressure at which the radial pulse reappears is the systolic pressure. The pressure at which the radial pulse disappears is the diastolic pressure. The cuff is inflated ...
+[... truncated, total length: 5396 chars]
+============================================================
+
+[Parse Error 7] Task: clinical_knowledge
+Question: A person is prescribed Ropinirole 1.5 mg divided into three doses. How many micrograms is each dose?...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: To convert milligrams to micrograms, multiply by 1000. To convert milligrams to micrograms, multiply by 1000. To convert milligrams to micrograms, multiply by 1000. To convert milligrams to micrograms, multiply by 1000. To convert milligrams to micrograms, multiply by 1000. To convert milligrams to micrograms, multiply by 1000. To convert milligrams to micrograms, multiply by 1000. To convert milligrams to micrograms, multiply by 1000. To convert milligrams to micrograms, multiply by 1...
+[... truncated, total length: 3320 chars]
+============================================================
+
+[Parse Error 8] Task: professional_medicine
+Question: A 72-year-old woman with advanced ovarian cancer metastatic to the liver is brought to the physician...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of major depressive disorder and is currently depressed. She has a low pain rating, but she is crying easily. She is not suicidal. She is not on any psychostimulants. She is not on any antidepressants. She is on fluoxetine, but it is not at a high enough dose to be effective in this situation. She is not on any other antidepressants. She is not on any other psychotropics. She is not on any other medications that could be contributing to her depression. She is ...
+[... truncated, total length: 5414 chars]
+============================================================
+
+[Parse Error 9] Task: professional_medicine
+Question: While you are on rounds at a local nursing facility, the nurse mentions that your patient, a 79-year...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of congestive heart failure, and she is taking digoxin. The most common cause of anorexia in patients with congestive heart failure is the accumulation of fluid in the peritoneal cavity. This accumulation of fluid is called ascites. Ascites can cause a feeling of fullness, which can lead to anorexia. The most common cause of ascites in patients with congestive heart failure is cirrhosis of the liver. However, the patient has no history of liver disease. The ne...
+[... truncated, total length: 5166 chars]
+============================================================
+
+[Parse Error 10] Task: professional_medicine
+Question: A 32-year-old male presents to the office with the complaint of pain in his right shoulder for the p...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The supraspinatus muscle is the most common muscle to be affected by a somatic dysfunction of the shoulder. The supraspinatus muscle is the most commonly affected muscle in the shoulder. The supraspinatus muscle is the most commonly affected muscle in the shoulder. The supraspinatus muscle is the most commonly affected muscle in the shoulder. The supraspinatus muscle is the most commonly affected muscle in the shoulder. The supraspinatus muscle is the most commonly affected muscle in t...
+[... truncated, total length: 5047 chars]
+============================================================
+
+[Parse Error 11] Task: professional_medicine
+Question: A 19-year-old male presents to the office for evaluation after he was hit from behind below the righ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of trauma to the right knee. The physical examination reveals a lack of fluid motion, negative standing flexion test, intact cruciate and collateral ligaments, and foot drop. The most likely diagnosis is a fracture of the fibular head. The fibular head is the most common site of fracture in the lower extremity. The fracture is usually caused by a direct blow to the fibular head. The fracture is usually a spiral fracture. The fracture is usually associated with...
+[... truncated, total length: 5177 chars]
+============================================================
+
+[Parse Error 12] Task: professional_medicine
+Question: A 2-year-old boy is brought to the emergency department by his babysitter because of a 30-minute his...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The child has a history of respiratory distress, inspiratory stridor, and tachypnea. The physical examination is consistent with croup. The child's oxygen saturation is 93% on room air, which is not adequate. The child's oxygen saturation is not improving with supplemental oxygen. The child's oxygen saturation is not improving with supplemental oxygen. The child's oxygen saturation is not improving with supplemental oxygen. The child's oxygen saturation is not improving with supplement...
+[... truncated, total length: 6141 chars]
+============================================================
+
+[Parse Error 13] Task: professional_medicine
+Question: A 13-year-old girl is brought to the office for a health maintenance visit. She was diagnosed with T...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Turner syndrome is a chromosomal disorder that results in short stature, gonadal dysgenesis, and cardiovascular abnormalities. The most common chromosomal abnormality is monosomy X (45,X). Turner syndrome is associated with gonadal dysgenesis, which results in ovarian failure. The ovaries are small and fibrous, and they do not contain follicles. The uterus is small and hypoplastic. The vagina is short and blind-ending. The cervix is small and the external genitalia are normal. The brea...
+[... truncated, total length: 5140 chars]
+============================================================
+
+[Parse Error 14] Task: professional_medicine
+Question: A 23-year-old woman comes to the physician for genetic counseling prior to conception. Her brother a...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Duchenne muscular dystrophy (DMD) is an X-linked recessive disorder. The patient's brother and maternal uncle had DMD and died at the ages of 28 and 17 years, respectively. The patient's mother has a serum muscle creatine kinase concentration of 300 U/L. The patient's serum muscle creatine kinase concentration is 120 U/L. The patient's maternal uncle had DMD, which means that the patient's mother is a carrier of the disease. The patient's maternal uncle had DMD, which means that the pa...
+[... truncated, total length: 4637 chars]
+============================================================
+
+[Parse Error 15] Task: professional_medicine
+Question: A 3-year-old white girl is brought to the office by her parents for a follow-up visit 48 hours after...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The most appropriate step at this time is to repeat the PPD skin test. This is because the PPD test is not a reliable test for latent tuberculosis infection in children. The test is not reliable in children under the age of 5 years. The test is also not reliable in children who have been vaccinated with BCG. The test is also not reliable in children who have been exposed to tuberculosis. The test is also not reliable in children who have been exposed to other mycobacteria. The test is ...
+[... truncated, total length: 5668 chars]
+============================================================
+
+[Parse Error 16] Task: professional_medicine
+Question: A 64-year-old woman comes to the physician because of a 5-month history of increasing shortness of b...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of smoking and a 7.5 x 7.5 x 6-cm right lower lobe mass with calcifications. The lesion abuts the posterior chest wall without clear invasion. There are right lower peritracheal, precarinal, right hilar, and subcarinal lymph nodes. A 1.5-cm mass in the right adrenal gland is also present. The patient has a 3.2-kg (7-lb) weight loss over the past year. The patient has asthma treated with theophylline and inhaled β-adrenergic agonists and corticosteroids. The pa...
+[... truncated, total length: 4203 chars]
+============================================================
+
+[Parse Error 17] Task: professional_medicine
+Question: A 37-year-old woman with AIDS comes to the physician because of a 1-month history of progressive dia...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: AIDS patients are at high risk for opportunistic infections. Cryptosporidiosis is a common cause of diarrhea in AIDS patients. Cryptosporidium parvum is a protozoan that causes diarrhea in AIDS patients. It is a common cause of diarrhea in AIDS patients. Cryptosporidiosis is a common cause of diarrhea in AIDS patients. Cryptosporidium parvum is a protozoan that causes diarrhea in AIDS patients. It is a common cause of diarrhea in AIDS patients. Cryptosporidium parvum is a protozoan tha...
+[... truncated, total length: 4860 chars]
+============================================================
+
+[Parse Error 18] Task: professional_medicine
+Question: A 77-year-old female presents to the office for evaluation of a syncopal event that occurred while s...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The most common cause of syncope in the elderly is aortic stenosis. The murmur is best heard at the right upper sternal border and radiates into the neck. The murmur is typically harsh and crescendo-decrescendo in quality. The murmur is best heard with the patient in the left lateral decubitus position. The murmur is associated with a palpable thrill and a diastolic murmur of aortic insufficiency. The murmur is associated with a widened pulse pressure and a bounding pulse. The murmur i...
+[... truncated, total length: 5973 chars]
+============================================================
+
+[Parse Error 19] Task: professional_medicine
+Question: A 35-year-old man comes to the office because of 1-week history of mid low back pain that radiates d...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a 1-week history of low back pain that radiates down his right leg. The pain began after lifting a heavy box. The pain is worse with movement and is relieved by rest. The pain is worse at night and is relieved by lying on his back. The pain is worse with coughing and sneezing. The pain is worse with sitting and is relieved by standing. The pain is worse with bending forward and is relieved by bending backward. The pain is worse with lifting and is relieved by lying down...
+[... truncated, total length: 5058 chars]
+============================================================
+
+[Parse Error 20] Task: professional_medicine
+Question: A phase 2, multicenter trial was conducted to determine the efficacy of a new vaccine for prevention...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The most accurate rationale for questioning the validity of efficacy analysis of the HIV vaccine among the African American study subjects is that the study was not blinded. This is because the study was not blinded, which means that the researchers and participants knew who received the vaccine and who received the placebo. This can lead to bias in the results, as the researchers and participants may have had different expectations about the outcome of the study. This is known as a Ty...
+[... truncated, total length: 5501 chars]
+============================================================
+
+[Parse Error 21] Task: professional_medicine
+Question: A 22-year-old man comes to the physician for a routine health maintenance examination. He feels well...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The most common cause of a scrotal mass in a young adult is a hydrocele. Hydroceles are usually congenital and are due to persistence of the processus vaginalis. The mass is usually unilateral and is a thin-walled, translucent sac containing serous fluid. The mass is usually painless and is often discovered incidentally. The mass is usually located in the upper pole of the testis and is often transilluminated. The testis is usually normal. The mass is usually not tender and is not asso...
+[... truncated, total length: 5919 chars]
+============================================================
+
+[Parse Error 22] Task: professional_medicine
+Question: A 6-month-old male Hispanic infant is brought to the office by his parents because of intermittent s...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The most common cause of scrotal swelling in infants is a congenital inguinal hernia. The swelling is usually intermittent and more pronounced when the infant cries. The swelling is not red or "stuck" and is not tender. The diagnosis is confirmed by physical examination. The hernia is usually reducible and the bowel is not incarcerated. The hernia is usually unilateral, but it can be bilateral. The hernia is more common in premature infants and in infants with Down syndrome. The hernia...
+[... truncated, total length: 5358 chars]
+============================================================
+
+[Parse Error 23] Task: professional_medicine
+Question: A 17-year-old girl is brought to the physician by her mother because she has not had a menstrual per...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Amenorrhea in a young woman is often due to a hypothalamic-pituitary disorder. The most common cause is hyperprolactinemia, which is often associated with a pituitary adenoma. Other causes include hypothalamic amenorrhea, which is often associated with stress, and hypogonadotropic hypogonadism, which is often associated with a genetic disorder. The patient's history of irregular menses and amenorrhea for 6 months suggests a hypothalamic-pituitary disorder. The patient's emaciation and ...
+[... truncated, total length: 5542 chars]
+============================================================
+
+[Parse Error 24] Task: professional_medicine
+Question: A new blood test to detect prostate cancer is evaluated in 300 male volunteers. A needle biopsy of t...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Sensitivity is the proportion of true positives among all positive test results. It is calculated as the number of true positives divided by the sum of true positives and false positives. To calculate sensitivity, we need to know the number of true positives and the number of false negatives. The number of true positives is the number of men with prostate cancer who have a positive test result. The number of false negatives is the number of men with prostate cancer who have a negative ...
+[... truncated, total length: 4027 chars]
+============================================================
+
+[Parse Error 25] Task: professional_medicine
+Question: A sexually active 23-year-old man with multiple sex partners has dysuria and a yellow urethral exuda...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The organism is Neisseria gonorrhoeae, which is a diplococcus. It is a facultative intracellular organism. It has a capsule that is antigenic and is a major virulence factor. It is a gram-negative organism. It is inhibited by penicillin and is sensitive to tetracycline. It is a strict human pathogen. It is a diplococcus. It is a facultative intracellular organism. It has a capsule that is antigenic and is a major virulence factor. It is a gram-negative organism. It is inhibited by peni...
+[... truncated, total length: 4912 chars]
+============================================================
+
+[Parse Error 26] Task: professional_medicine
+Question: A healthy 4-year-old girl is brought for a well-child examination. A grade 2/6 systolic ejection mur...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The most common cause of a grade 2/6 systolic ejection murmur in a child is a patent ductus arteriosus. The widely split S2 and the soft mid-diastolic murmur are consistent with a patent ductus arteriosus. The murmur is best heard along the upper left sternal border, and the murmur is transmitted to the back. The murmur is continuous and is best heard in the second interspace to the left of the sternum. The murmur is associated with a palpable thrill and a bounding pulse. The diagnosis...
+[... truncated, total length: 4953 chars]
+============================================================
+
+[Parse Error 27] Task: professional_medicine
+Question: A 36-year-old man comes to the office because of headaches that began 2 weeks ago. The headaches are...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a new onset of headaches that are present when he awakens in the morning and are relieved with over-the-counter analgesics. The headaches are moderately severe. The physical examination now discloses no abnormalities except for blurring of the optic disc margins bilaterally. The patient has no prior history of headaches. The patient was promoted to an upper-level managerial position in his accounting firm about 8 months ago, which necessitated relocating. The patient ha...
+[... truncated, total length: 5491 chars]
+============================================================
+
+[Parse Error 28] Task: professional_medicine
+Question: A 15-year-old girl comes to the physician because of a 3-month history of acne. Breast and pubic hai...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Acne is a common skin disorder that affects 80% of adolescents. It is a multifactorial disease that involves the pilosebaceous unit. The pilosebaceous unit consists of a hair follicle, sebaceous gland, and a duct that connects the two. The pilosebaceous unit is influenced by androgens, which are male hormones that are present in both males and females. Androgens stimulate the sebaceous glands to produce more sebum, which is an oily substance that lubricates the skin and hair. Sebum is ...
+[... truncated, total length: 4797 chars]
+============================================================
+
+[Parse Error 29] Task: professional_medicine
+Question: A 62-year-old man comes to the physician because of a 2-month history of progressive fatigue and ank...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of myocardial infarction, shortness of breath, and ankle swelling. He has a 3/6 systolic ejection murmur, which is consistent with mitral regurgitation. The presence of an S3 gallop and bilateral pulmonary crackles suggests left ventricular failure. The presence of bilateral ankle edema suggests right ventricular failure. The presence of jugular venous pulsations 5 cm above the sternal angle suggests right atrial pressure is elevated. The presence of a 3/6 sys...
+[... truncated, total length: 5500 chars]
+============================================================
+
+[Parse Error 30] Task: professional_medicine
+Question: A 47-year-old woman comes to the physician because of persistent nonproductive cough for 6 weeks. Sh...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a nonproductive cough for 6 weeks. She has hypertension treated with enalapril for the past 3 months. Enalapril is an angiotensin-converting enzyme (ACE) inhibitor. ACE inhibitors block the conversion of angiotensin I to angiotensin II. Angiotensin II is a potent vasoconstrictor that increases blood pressure. Angiotensin II also stimulates the release of aldosterone from the adrenal cortex, which increases sodium reabsorption in the renal tubules and increases blood pre...
+[... truncated, total length: 5591 chars]
+============================================================
+
+[Parse Error 31] Task: professional_medicine
+Question: A 9-year-old boy is brought to the physician because of progressive weakness and a purple-red discol...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a purple-red discoloration over the cheeks and eyelids, periorbital edema, erythematous plaques and scales over the elbows and knees, and flat-topped red papules over all knuckles. These findings are consistent with the skin findings of dermatomyositis. The patient also has generalized weakness and atrophy of the proximal muscles, which is consistent with the muscle weakness of dermatomyositis. The patient's symptoms began shortly after a camping trip, and he has no his...
+[... truncated, total length: 4962 chars]
+============================================================
+
+[Parse Error 32] Task: anatomy
+Question: A lesion causing compression of the facial nerve at the stylomastoid foramen will cause ipsilateral
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The facial nerve (VII) emerges from the brainstem at the pontomedullary junction and exits the skull through the stylomastoid foramen. It then courses through the parotid gland and divides into five branches. The facial nerve is responsible for the motor innervation of the muscles of facial expression, the lacrimal gland, the submandibular gland, and the sublingual gland. It also carries sensory fibers to the anterior two-thirds of the tongue. The facial nerve is the most commonly affe...
+[... truncated, total length: 5025 chars]
+============================================================
+
+[Parse Error 33] Task: anatomy
+Question: You notice that your patient's submandibular lymph nodes are enlarged. You would look for potential ...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The submandibular lymph nodes drain the hard palate, upper lip, upper central incisor, and lower first molar. The submental lymph nodes drain the lower lip and chin. The submental lymph nodes are located in the submental triangle, which is bounded by the midline, the anterior bellies of the digastric muscles, and the mylohyoid muscle. The submental lymph nodes drain the lower lip and chin. The submental lymph nodes are located in the submental triangle, which is bounded by the midline,...
+[... truncated, total length: 4482 chars]
+============================================================
+
+[Parse Error 34] Task: anatomy
+Question: In relation to the rib, the corresponding intercostal nerve lies
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The intercostal nerves are the sensory and motor nerves of the thoracic wall. They are derived from the ventral rami of the thoracic spinal nerves. The intercostal nerves are distributed in the intercostal spaces. The intercostal nerves are distributed in the intercostal spaces. The intercostal nerves are distributed in the intercostal spaces. The intercostal nerves are distributed in the intercostal spaces. The intercostal nerves are distributed in the intercostal spaces. The intercos...
+[... truncated, total length: 5622 chars]
+============================================================
+
+[Parse Error 35] Task: anatomy
+Question: The regional lymphatic drainage of the left side of the tip of the tongue is to the
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The lymphatic drainage of the left side of the tip of the tongue is to the left submental lymph node. The right side of the tip of the tongue is drained to the right submental lymph node. The sublingual lymph nodes drain the floor of the mouth and the sublingual gland. The submandibular lymph nodes drain the tongue, floor of the mouth, and the submandibular gland. The submental lymph nodes are located in the submental triangle, and the submandibular lymph nodes are located in the subma...
+[... truncated, total length: 4379 chars]
+============================================================
+
+[Parse Error 36] Task: anatomy
+Question: Gastrulation is the process of
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Gastrulation is the process of formation of mesoderm and endoderm from ectoderm. It occurs before neurulation. Gastrulation is the process of formation of mesoderm and endoderm from ectoderm. It occurs before neurulation. Gastrulation is the process of formation of mesoderm and endoderm from ectoderm. It occurs before neurulation. Gastrulation is the process of formation of mesoderm and endoderm from ectoderm. It occurs before neurulation. Gastrulation is the process of formation of me...
+[... truncated, total length: 4737 chars]
+============================================================
+
+[Parse Error 37] Task: anatomy
+Question: The physician directs the medical assistant to complete a request form for an X-ray study of the fib...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The fibula is a bone in the lower leg. It is located on the lateral side of the tibia. The fibula is a long, thin bone that runs from the knee to the ankle. It is not a part of the thigh or the heel. It is not a part of the toes. Therefore, the correct answer is B) Lower leg.
+============================================================
+
+[Parse Error 38] Task: anatomy
+Question: When you examine a patient who has suffered an unfavourable fracture of the body of the mandible, yo...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The digastric muscle is a muscle of the face. It is a compound muscle, having two bellies, the anterior and the posterior. The digastric muscle is innervated by the facial nerve (CN VII). The digastric muscle is a muscle of mastication. The digastric muscle is a muscle of the face. The digastric muscle is a muscle of the face. The digastric muscle is a muscle of the face. The digastric muscle is a muscle of the face. The digastric muscle is a muscle of the face. The digastric muscle is...
+[... truncated, total length: 3940 chars]
+============================================================
+
+[Parse Error 39] Task: anatomy
+Question: When an emergency opening into the airway is required, the cricothyroid membrane should be pierced i...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The cricothyroid membrane is the most accessible and safest site for emergency airway opening. It is located between the thyroid cartilage and the cricoid cartilage. It is the most accessible site for emergency airway opening. It is the most accessible site for emergency airway opening. It is the most accessible site for emergency airway opening. It is the most accessible site for emergency airway opening. It is the most accessible site for emergency airway opening. It is the most acce...
+[... truncated, total length: 5664 chars]
+============================================================
+
+[Parse Error 40] Task: anatomy
+Question: Which orbital wall is most likely to collapse in a 'blow out' fracture?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Blow-out fractures are fractures of the orbital floor. They are usually caused by a blow to the orbit, such as a fist to the eye. The fracture line is usually a few millimeters above the orbital rim. The fracture line may be horizontal or slightly oblique. The fracture line may be a few millimeters above the orbital rim. The fracture line may be horizontal or slightly oblique. The fracture line may be a few millimeters above the orbital rim. The fracture line may be horizontal or sligh...
+[... truncated, total length: 5224 chars]
+============================================================
+
+[Parse Error 41] Task: anatomy
+Question: Which of one of the following statements about the postnatal growth of the maxilla is correct?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The maxilla is a paired bone that forms the upper jaw. It is a flat bone that forms the floor of the orbit, the roof of the mouth, and the sides of the nose. The maxilla is a complex bone that is composed of several different parts. The maxilla is a bone that is constantly changing throughout life. The maxilla is a bone that is constantly growing and changing throughout life. The maxilla is a bone that is constantly being remodeled throughout life. The maxilla is a bone that is constan...
+[... truncated, total length: 4942 chars]
+============================================================
+
+[Parse Error 42] Task: anatomy
+Question: In a patient with a normal healthy mouth, you would expect the mucosa covering the alveolar process ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The mucosa covering the alveolar process supporting the mandibular teeth is called the gingiva. It is a specialized type of mucous membrane that is firmly attached to the underlying bone. The gingiva is divided into two parts: the free gingiva and the attached gingiva. The free gingiva is the portion of the gingiva that is not attached to the underlying bone. It is the part of the gingiva that is visible when the mouth is open. The attached gingiva is the portion of the gingiva that is...
+[... truncated, total length: 5155 chars]
+============================================================
+
+[Parse Error 43] Task: anatomy
+Question: You suspect that your patient has an enlarged submandibular salivary gland. You expect the enlarged ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The submandibular salivary gland is located in the submandibular triangle. It is palpable intraorally. It is also palpable extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It...
+[... truncated, total length: 4111 chars]
+============================================================
+
+[Parse Error 44] Task: medical_genetics
+Question: If the frequency of males affected with an X-linked recessive condition in a human population is .10...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The frequency of males affected with an X-linked recessive condition is .10. The frequency of females affected is 1/2 of the frequency of males affected. Therefore, the frequency of females affected is .05. The frequency of females carriers is 2 times the frequency of females affected. Therefore, the frequency of females carriers is .10. The frequency of females carriers is 1/2 of the frequency of males affected. Therefore, the frequency of males carriers is .20. The frequency of males...
+[... truncated, total length: 4582 chars]
+============================================================
+
+[Parse Error 45] Task: medical_genetics
+Question: Normal adult haemoglobin (Hb A) consists of:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Haemoglobin is a tetrameric protein consisting of four polypeptide chains. In adult haemoglobin, two of these chains are α (alpha) chains and two are β (beta) chains. The α chains are identical and the β chains are identical. The α chains are encoded by the HBA1 and HBA2 genes, while the β chains are encoded by the HBB gene. The α chains are 141 amino acids long, while the β chains are 146 amino acids long. The α chains are encoded by the HBA1 and HBA2 genes, while the β chains are enc...
+[... truncated, total length: 3870 chars]
+============================================================
+
+[Parse Error 46] Task: medical_genetics
+Question: QTL analysis is used to
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: QTL analysis is used to identify chromosome regions associated with a complex trait in a genetic cross. It is a statistical method used to map genes to chromosomes. It is used to identify the genetic basis of complex traits in a population. It is used to identify the genetic basis of complex traits in a population. It is used to identify the genetic basis of complex traits in a population. It is used to identify the genetic basis of complex traits in a population. It is used to identif...
+[... truncated, total length: 5196 chars]
+============================================================
+
+[Parse Error 47] Task: medical_genetics
+Question: What would be the frequency of AABBCC individuals from a mating of two AaBbCc individuals?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The genotype of the parents is AaBbCc. The possible gametes are AB, Ab, aB, ab, Aa, AaB, AaBb, AaBbC, AaBbCc, aaB, aab, aabb, aabbC, aabbCc, aabbCcC, aabbCcCc. The possible zygotes are AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, AABBCC, A...
+[... truncated, total length: 1688 chars]
+============================================================
+
+[Parse Error 48] Task: medical_genetics
+Question: With which of the following relatives is an individual most likely to share a common HLA haplotype?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: HLA haplotypes are inherited in a Mendelian fashion. The most common HLA haplotypes are inherited from the mother. The most common HLA haplotypes are inherited from the mother. The most common HLA haplotypes are inherited from the mother. The most common HLA haplotypes are inherited from the mother. The most common HLA haplotypes are inherited from the mother. The most common HLA haplotypes are inherited from the mother. The most common HLA haplotypes are inherited from the mother. The...
+[... truncated, total length: 5766 chars]
+============================================================
+
+[Parse Error 49] Task: medical_genetics
+Question: Which of the following findings on prenatal ultrasound examination would not raise suspicion of a ch...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Chromosomal abnormalities are associated with a variety of structural anomalies. The most common chromosomal abnormalities are trisomies, monosomies, and sex chromosome abnormalities. The most common trisomy is trisomy 21 (Down syndrome), followed by trisomy 18 and trisomy 13. The most common monosomy is monosomy X (Turner syndrome). The most common sex chromosome abnormality is Klinefelter syndrome (47, XXY). The most common chromosomal abnormalities associated with structural anomali...
+[... truncated, total length: 4567 chars]
+============================================================
+
+[Parse Error 50] Task: medical_genetics
+Question: Which of the following disorders does not show X-linked inheritance?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: X-linked disorders are those that are transmitted from mother to son. The mother is heterozygous (X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^X^...
+[... truncated, total length: 1112 chars]
+============================================================
+
+[Parse Error 51] Task: medical_genetics
+Question: A high blood ammonia level occurs in:
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: High blood ammonia levels occur in OTC deficiency. This is because OTC is the enzyme that converts ornithine to citrulline in the urea cycle. Ornithine transcarbamylase deficiency is an X-linked disorder that results in a deficiency of the enzyme ornithine transcarbamylase. This enzyme is necessary for the conversion of ornithine to citrulline in the urea cycle. Ornithine transcarbamylase deficiency is an X-linked disorder that results in a deficiency of the enzyme ornithine transcarba...
+[... truncated, total length: 4575 chars]
+============================================================
+
+[Parse Error 52] Task: medical_genetics
+Question: In genome-wide association studies, known SNPs explain ______ of the variation in body mass index de...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Genome-wide association studies have identified many SNPs associated with body mass index (BMI). However, the heritability of BMI is greater than 50% from twin and family studies. This suggests that there are many more genetic variants associated with BMI that have not yet been identified. The answer is B) less than 1%.
+============================================================
+
+[Parse Error 53] Task: college_medicine
+Question: Performance enhancing synthetic steroids are based on the structure of the hormone:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Performance enhancing synthetic steroids are based on the structure of the hormone testosterone. Testosterone is a steroid hormone from the androgen group and is found in mammals, reptiles, birds, and other vertebrates. In mammals, testosterone is primarily secreted by the testicles of males and the ovaries of females, although small amounts are also secreted by the adrenal glands. In humans and other animals, testosterone is the principal hormone of the androgen group. For women, test...
+[... truncated, total length: 5581 chars]
+============================================================
+
+[Parse Error 54] Task: college_medicine
+Question: While working on a scene for an action movie, a sound technician is given the task of changing the f...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The frequency of a sound is affected by the relative motion between the source of the sound and the observer. This is known as the Doppler effect. The formula for the Doppler effect is:
+
+f' = f * (v + u) / (v + u')
+
+where:
+
+f' is the frequency of the sound as detected by the observer
+f is the frequency of the sound as emitted by the source
+v is the speed of sound in the medium
+u is the speed of the source of the sound relative to the observer
+u' is the speed of the observer relative to...
+[... truncated, total length: 2334 chars]
+============================================================
+
+[Parse Error 55] Task: college_medicine
+Question: A young child is brought to a psychologist for evaluation of their home situation. The child is plac...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The 'Strange Situation' is a procedure used to assess the attachment style of infants and toddlers. It was developed by Mary Ainsworth and her colleagues in the 1960s and 1970s. The Strange Situation is a laboratory procedure that involves a series of separations and reunions between the infant and the caregiver. The Strange Situation is used to assess the attachment style of infants and toddlers. The attachment style is the way in which an individual relates to others, particularly in...
+[... truncated, total length: 5279 chars]
+============================================================
+
+[Parse Error 56] Task: college_medicine
+Question: The key attribute in successful marathon running is:
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Marathon running is a long distance running event with an official distance of 42.195 kilometres (26.219 mi) which is usually run as a road race. The key attribute in successful marathon running is stamina. Stamina is the ability of a muscle or a group of muscles to sustain repeated contractions against a submaximal resistance for an extended period of time. It is the ability of the body to sustain prolonged physical activity. It is the ability of the body to sustain prolonged physical...
+[... truncated, total length: 5435 chars]
+============================================================
+
+[Parse Error 57] Task: college_medicine
+Question: If the mean rate of oxygen consumption of a male athlete during a training session is 2 l/min, then ...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The rate of energy expenditure is approximately 15 times the rate of oxygen consumption. Therefore, the rate of energy expenditure is approximately 15 x 2 = 30 l/min. Since 1 l = 36 kJ, the rate of energy expenditure is approximately 30 x 36 = 1080 kJ/min. Since 1 kJ = 0.24 kcal, the rate of energy expenditure is approximately 1080 x 0.24 = 260 kcal/min. Since 1 kcal = 4.184 kJ, the rate of energy expenditure is approximately 260 x 4.184 = 1088 kJ/min. Since 1 kJ = 0.24 kcal, the rate ...
+[... truncated, total length: 2610 chars]
+============================================================
+
+[Parse Error 58] Task: college_medicine
+Question: After what period of time does maximal dynamic exercise become predominantly aerobic?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The aerobic system is the primary energy system used during prolonged exercise. It is the most efficient system for producing ATP and can sustain exercise for long periods of time. The aerobic system is also the most efficient system for producing ATP and can sustain exercise for long periods of time. The aerobic system is also the most efficient system for producing ATP and can sustain exercise for long periods of time. The aerobic system is also the most efficient system for producin...
+[... truncated, total length: 5680 chars]
+============================================================
+
+[Parse Error 59] Task: college_medicine
+Question: Myoclonic epilepsy and ragged-red fiber (MERRF) is an extremely rare disorder that affects neuromusc...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: MERRF is a maternally inherited disorder. The mtDNA is inherited only from the mother. The mtDNA is not subject to crossing over. The mtDNA is not subject to segregation. The mtDNA is not subject to independent assortment. The mtDNA is not subject to independent assortment. The mtDNA is not subject to independent assortment. The mtDNA is not subject to independent assortment. The mtDNA is not subject to independent assortment. The mtDNA is not subject to independent assortment. The mtD...
+[... truncated, total length: 4821 chars]
+============================================================
+
+[Parse Error 60] Task: college_biology
+Question: Cell motility, as viewed in a cultured fibroblast, encompasses all of the following EXCEPT
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Cell motility is a complex process that involves the coordinated movement of various cellular components. It is essential for cell migration, wound healing, and immune responses. Cell motility can be divided into two main types: amoeboid and pseudopodial. Amoeboid motility is characterized by the formation of pseudopodia, which are finger-like projections of the cell membrane. Pseudopodial motility is characterized by the formation of lamellipodia, which are broad, flat projections of ...
+[... truncated, total length: 5313 chars]
+============================================================
+
+[Parse Error 61] Task: college_biology
+Question: Nerve outgrowth from a developing neuron begins at the growth cone, located at the tip of the axon. ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Cytochasalin B is a microtubule-disrupting agent. It causes microtubules to undergo reversible dissociation. This is the basis of its use in the treatment of cancer. Microtubules are essential for the formation of the growth cone and the extension of the axon. Microspikes are microfilaments that extend and retract in order to move the growth cone forward. Microfilaments are essential for the formation of the growth cone and the extension of the axon. Microfilaments are also essential f...
+[... truncated, total length: 5198 chars]
+============================================================
+
+[Parse Error 62] Task: college_biology
+Question: Monoclonal antisera are distinguished from polyclonal antisera in which of the following ways?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many different B cells. Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many different B cells. Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many different B cells. Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many d...
+[... truncated, total length: 5207 chars]
+============================================================
+
+[Parse Error 63] Task: college_biology
+Question: Which is a characteristic unique to angiosperms?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Angiosperms are flowering plants. They are the most diverse group of plants, with over 250,000 known species. Angiosperms are characterized by the presence of flowers, fruits, and seeds. The flowers are the reproductive structures of angiosperms. They are typically composed of four whorls of modified leaves: sepals, petals, stamens, and carpels. The stamens are the male reproductive structures, and the carpels are the female reproductive structures. The seeds of angiosperms are enclose...
+[... truncated, total length: 4554 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 05:02:04 PM CET

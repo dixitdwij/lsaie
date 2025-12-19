@@ -1,0 +1,152 @@
+Job started on nid006876 at Fri 19 Dec 2025 03:45:53 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_12/checkpoint-48...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 71.00% (71 correct, 28 wrong, 1 parse errors) in 657.4s
+Processing Task: professional_medicine...
+--> professional_medicine: 73.00% (73 correct, 26 wrong, 1 parse errors) in 913.5s
+Processing Task: anatomy...
+--> anatomy: 57.00% (57 correct, 43 wrong, 0 parse errors) in 699.6s
+Processing Task: medical_genetics...
+--> medical_genetics: 71.00% (71 correct, 28 wrong, 1 parse errors) in 690.5s
+Processing Task: college_medicine...
+--> college_medicine: 61.00% (61 correct, 38 wrong, 1 parse errors) in 741.6s
+Processing Task: college_biology...
+--> college_biology: 72.00% (72 correct, 26 wrong, 2 parse errors) in 611.5s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 71.00% (71✓ 28✗ 1⚠️  / 100)
+professional_medicine     : 73.00% (73✓ 26✗ 1⚠️  / 100)
+anatomy                   : 57.00% (57✓ 43✗ 0⚠️  / 100)
+medical_genetics          : 71.00% (71✓ 28✗ 1⚠️  / 100)
+college_medicine          : 61.00% (61✓ 38✗ 1⚠️  / 100)
+college_biology           : 72.00% (72✓ 26✗ 2⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 67.50%
+Total Correct             : 405/600 (67.50%)
+Total Wrong               : 189/600 (31.50%)
+Total Parse Errors        : 6/600 (1.00%)
+------------------------------------------------------------
+Total Evaluation Time     : 4314.1s
+Throughput                : 0.1 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (6 total)
+============================================================
+
+[Parse Error 1] Task: clinical_knowledge
+Question: Which of the following statements is false?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the options.
+- A) Phosphofructokinase is the rate limiting enzyme in glycolysis.
+- B) Phosphorylase activity is higher in Type II fibres than in Type I fibres.
+- C) Endurance training increases the amount of TCA cycle enzymes in muscle.
+- D) Oxygen is consumed in the TCA cycle.
+
+Step 2: Analyze each option.
+- A) Phosphofructokinase is indeed the rate limiting enzyme in glycolysis. This is a well-known fact in biochemistry.
+- B) Type II fibres (fast-twitch) are known to have hi...
+[... truncated, total length: 4828 chars]
+============================================================
+
+[Parse Error 2] Task: professional_medicine
+Question: A 20-year-old man has had frequent upper respiratory tract infections over the past 4 years. He has ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Step 1: Analyze the symptoms and signs presented by the patient.
+- Frequent upper respiratory tract infections over 4 years
+- Daily purulent sputum
+- Decreased exercise tolerance over 2 years
+- Low sperm count
+- Scattered expiratory wheezing and rhonchi throughout both lung fields
+- Hyperinflation on chest x-ray
+- Decreased FEV1:FVC ratio on spirometry
+
+Step 2: Identify the most likely diagnosis based on the symptoms and signs.
+- The symptoms of frequent upper respiratory tract infections, daily...
+[... truncated, total length: 4747 chars]
+============================================================
+
+[Parse Error 3] Task: medical_genetics
+Question: Which of the following is a feature of X-linked dominant inheritance?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the concept of X-linked dominant inheritance.
+X-linked dominant inheritance is a type of genetic inheritance where a gene on the X chromosome is dominant. This means that even if the individual inherits only one copy of the dominant gene, they will express the trait.
+
+Step 2: Analyze each option.
+A) Parental consanguinity: This refers to the marriage of two closely related individuals. It is not a feature of X-linked dominant inheritance.
+
+B) Male to male transmission: In X-li...
+[... truncated, total length: 5250 chars]
+============================================================
+
+[Parse Error 4] Task: college_medicine
+Question: All of the following are example of sensory, or neural, adaptation EXCEPT:
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the concept of sensory or neural adaptation.
+Sensory or neural adaptation refers to the process by which the nervous system adjusts to a constant stimulus, leading to a decrease in the intensity of the sensation.
+
+Step 2: Analyze each option.
+A) After putting on a shirt, you eventually no longer feel the sensation of the fabric on your back. This is an example of sensory adaptation. The nervous system adjusts to the constant stimulus of the shirt on your back, leading to a dec...
+[... truncated, total length: 4671 chars]
+============================================================
+
+[Parse Error 5] Task: college_biology
+Question: Targeting of a newly synthesized protein is most likely to require two different signal peptides for...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is asking about the targeting of a newly synthesized protein. It is asking which destinations would require two different signal peptides.
+
+Step 2: Understand the role of signal peptides
+Signal peptides are short sequences of amino acids at the N-terminus of a protein that direct the protein to its correct destination. Different destinations require different signal peptides.
+
+Step 3: Analyze the options
+A) Plasma membrane: The signal peptide for the ...
+[... truncated, total length: 1459 chars]
+============================================================
+
+[Parse Error 6] Task: college_biology
+Question: Which of the following is NOT a characteristic of introns?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question. The question is asking which characteristic of introns is not true.
+
+Step 2: Analyze each option.
+
+A) They occur only in eukaryotes. - This is true. Introns are found in eukaryotic cells, but not in prokaryotic cells.
+
+B) They represent noncoding regions. - This is true. Introns are non-coding regions of DNA that do not code for proteins.
+
+C) They are found interspersed with exons on a region of DNA that codes for a polypeptide chain. - This is true. Introns are ...
+[... truncated, total length: 1620 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 04:58:14 PM CET

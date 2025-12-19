@@ -1,0 +1,338 @@
+Clearing stale cache locks...
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Process started. Setting up...
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Process started. Setting up...>>> DEBUG: Process started. Setting up...>>> DEBUG: Process started. Setting up...
+
+
+>>> DEBUG: Loading Tokenizer...>>> DEBUG: Loading Tokenizer...
+
+>>> DEBUG: Loading Tokenizer...
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Tokenizer loaded.
+>>> DEBUG: Loading Dataset target: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_train.jsonl...
+>>> DEBUG: Detected local file. Loading via 'json' loader...
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Found validation file: /users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/json_datasets/my_val.jsonl
+>>> DEBUG: Dataset loaded.
+>>> DEBUG: Dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Validation dataset already has 'messages' column. SKIPPING CONVERSION.
+>>> DEBUG: Format confirmed. Columns: ['messages']
+
+>>> DEBUG: First Training Example:
+[{'role': 'system', 'content': 'You are a medical expert. Analyze medical questions step-by-step and select the best option.'}, {'role': 'user', 'content': "Question: Renal involvement is usually absent in _________\n\nOptions:\nA) Drug-induced systemic lupus erythematosus (SLE)\nB) Adult SLE\nC) Pediatric SLE\nD) SLE during pregnancy\n\nProvide your step-by-step analysis, then state your answer as 'Answer: X' where X is the option letter."}]...
+--------------------------------------------------
+>>> DEBUG: Using separate validation file with 500 examples.
+>>> DEBUG: Training on 4500 examples.
+>>> DEBUG: Validating on 500 examples.
+>>> DEBUG: Starting Trainer...
+>>> DEBUG: Starting Trainer...
+>>> DEBUG: Starting Trainer...
+>>> DEBUG: Starting Trainer...
+>>> DEBUG: Starting Trainer...
+>>> DEBUG: Starting Trainer...
+>>> DEBUG: Starting Trainer...
+>>> DEBUG: Starting Trainer...
+>>> DEBUG: Starting Trainer...
+>>> DEBUG: Starting Trainer...
+>>> DEBUG: Starting Trainer...
+>>> DEBUG: Starting Trainer...
+Stage 3 initialize beginning
+MA 1.4 GB         Max_MA 4.17 GB         CA 3.18 GB         Max_CA 5 GB 
+CPU Virtual Memory:  used = 114.74 GB, percent = 13.4%
+DeepSpeedZeRoOffload initialize [begin]
+MA 1.4 GB         Max_MA 1.4 GB         CA 3.18 GB         Max_CA 3 GB 
+CPU Virtual Memory:  used = 114.8 GB, percent = 13.4%
+Parameter Offload - Persistent parameters statistics: param_count = 257, numel = 2371648
+DeepSpeedZeRoOffload initialize [end]
+MA 1.26 GB         Max_MA 1.4 GB         CA 3.18 GB         Max_CA 3 GB 
+CPU Virtual Memory:  used = 114.91 GB, percent = 13.4%
+Before creating fp16 partitions
+MA 1.26 GB         Max_MA 1.26 GB         CA 3.18 GB         Max_CA 3 GB 
+CPU Virtual Memory:  used = 114.91 GB, percent = 13.4%
+After creating fp16 partitions: 1
+MA 1.26 GB         Max_MA 1.26 GB         CA 3.06 GB         Max_CA 3 GB 
+CPU Virtual Memory:  used = 114.5 GB, percent = 13.4%
+Before creating fp32 partitions
+MA 1.26 GB         Max_MA 1.26 GB         CA 3.06 GB         Max_CA 3 GB 
+CPU Virtual Memory:  used = 114.5 GB, percent = 13.4%
+After creating fp32 partitions
+MA 1.29 GB         Max_MA 1.31 GB         CA 3.06 GB         Max_CA 3 GB 
+CPU Virtual Memory:  used = 114.5 GB, percent = 13.4%
+Before initializing optimizer states
+MA 1.29 GB         Max_MA 1.29 GB         CA 3.06 GB         Max_CA 3 GB 
+CPU Virtual Memory:  used = 114.5 GB, percent = 13.4%
+After initializing optimizer states
+MA 1.29 GB         Max_MA 1.31 GB         CA 3.06 GB         Max_CA 3 GB 
+CPU Virtual Memory:  used = 114.51 GB, percent = 13.4%
+After initializing ZeRO optimizer
+MA 2.23 GB         Max_MA 2.24 GB         CA 3.06 GB         Max_CA 3 GB 
+CPU Virtual Memory:  used = 114.53 GB, percent = 13.4%
+{'loss': 3.2875, 'grad_norm': 0.10058815661229453, 'learning_rate': 0.0, 'entropy': 1.5537109375, 'num_tokens': 46010.0, 'mean_token_accuracy': 0.47466435842216015, 'epoch': 0.04}
+{'loss': 3.3143, 'grad_norm': 0.10071315750486268, 'learning_rate': 1.25e-06, 'entropy': 1.5576171875, 'num_tokens': 92038.0, 'mean_token_accuracy': 0.4670089203864336, 'epoch': 0.09}
+{'loss': 3.2555, 'grad_norm': 0.09558250482239748, 'learning_rate': 2.5e-06, 'entropy': 1.5498046875, 'num_tokens': 139146.0, 'mean_token_accuracy': 0.470808083191514, 'epoch': 0.13}
+{'loss': 3.3062, 'grad_norm': 0.09885200297748696, 'learning_rate': 3.7500000000000005e-06, 'entropy': 1.55126953125, 'num_tokens': 184340.0, 'mean_token_accuracy': 0.469719460234046, 'epoch': 0.17}
+{'loss': 3.2881, 'grad_norm': 0.0948238619495289, 'learning_rate': 5e-06, 'entropy': 1.578125, 'num_tokens': 232069.0, 'mean_token_accuracy': 0.4686902202665806, 'epoch': 0.21}
+{'loss': 3.2894, 'grad_norm': 0.09749771284906147, 'learning_rate': 6.25e-06, 'entropy': 1.56396484375, 'num_tokens': 278461.0, 'mean_token_accuracy': 0.4672816973179579, 'epoch': 0.26}
+{'loss': 3.3001, 'grad_norm': 0.09527355290039635, 'learning_rate': 7.500000000000001e-06, 'entropy': 1.5712890625, 'num_tokens': 326153.0, 'mean_token_accuracy': 0.46740480698645115, 'epoch': 0.3}
+{'loss': 3.2813, 'grad_norm': 0.09579733355311669, 'learning_rate': 8.750000000000001e-06, 'entropy': 1.57861328125, 'num_tokens': 373084.0, 'mean_token_accuracy': 0.4683673083782196, 'epoch': 0.34}
+{'loss': 3.2382, 'grad_norm': 0.09127358963461818, 'learning_rate': 1e-05, 'entropy': 1.56689453125, 'num_tokens': 423072.0, 'mean_token_accuracy': 0.47096005268394947, 'epoch': 0.38}
+{'loss': 3.2638, 'grad_norm': 0.09696672403493453, 'learning_rate': 9.994579552923277e-06, 'entropy': 1.576171875, 'num_tokens': 469972.0, 'mean_token_accuracy': 0.46650005877017975, 'epoch': 0.43}
+{'loss': 3.2506, 'grad_norm': 0.09497938867791032, 'learning_rate': 9.978331270024887e-06, 'entropy': 1.60009765625, 'num_tokens': 517554.0, 'mean_token_accuracy': 0.46961822360754013, 'epoch': 0.47}
+{'loss': 3.2799, 'grad_norm': 0.09929284256902667, 'learning_rate': 9.951294294841516e-06, 'entropy': 1.5830078125, 'num_tokens': 562830.0, 'mean_token_accuracy': 0.4634820595383644, 'epoch': 0.51}
+{'loss': 3.1378, 'grad_norm': 0.0921695746395931, 'learning_rate': 9.913533761814537e-06, 'entropy': 1.568359375, 'num_tokens': 611240.0, 'mean_token_accuracy': 0.48067685402929783, 'epoch': 0.55}
+{'loss': 3.1961, 'grad_norm': 0.09115179156659356, 'learning_rate': 9.865140639375449e-06, 'entropy': 1.61376953125, 'num_tokens': 659123.0, 'mean_token_accuracy': 0.4702470600605011, 'epoch': 0.6}
+{'loss': 3.1629, 'grad_norm': 0.09403767551215315, 'learning_rate': 9.80623151079494e-06, 'entropy': 1.58935546875, 'num_tokens': 704873.0, 'mean_token_accuracy': 0.47539915703237057, 'epoch': 0.64}
+{'eval_loss': 3.119459390640259, 'eval_runtime': 30.4304, 'eval_samples_per_second': 16.431, 'eval_steps_per_second': 1.38, 'eval_entropy': 1.607514880952381, 'eval_num_tokens': 704873.0, 'eval_mean_token_accuracy': 0.4773497262171337, 'epoch': 0.64}
+{'loss': 3.0516, 'grad_norm': 0.08080032616129205, 'learning_rate': 9.736948293323594e-06, 'entropy': 1.63623046875, 'num_tokens': 758135.0, 'mean_token_accuracy': 0.48071640357375145, 'epoch': 0.68}
+{'loss': 3.0939, 'grad_norm': 0.08704581292373971, 'learning_rate': 9.65745789630079e-06, 'entropy': 1.63232421875, 'num_tokens': 805591.0, 'mean_token_accuracy': 0.47396510653197765, 'epoch': 0.73}
+{'loss': 3.1004, 'grad_norm': 0.08673642811319854, 'learning_rate': 9.567951819055496e-06, 'entropy': 1.63134765625, 'num_tokens': 852803.0, 'mean_token_accuracy': 0.4737019706517458, 'epoch': 0.77}
+{'loss': 3.0992, 'grad_norm': 0.09039862048526695, 'learning_rate': 9.468645689567599e-06, 'entropy': 1.63671875, 'num_tokens': 896351.0, 'mean_token_accuracy': 0.47305385023355484, 'epoch': 0.81}
+{'loss': 3.0608, 'grad_norm': 0.08276824256284837, 'learning_rate': 9.359778745001225e-06, 'entropy': 1.6806640625, 'num_tokens': 943611.0, 'mean_token_accuracy': 0.47301503457129, 'epoch': 0.85}
+{'loss': 3.0897, 'grad_norm': 0.08361977076800052, 'learning_rate': 9.241613255361455e-06, 'entropy': 1.70361328125, 'num_tokens': 989550.0, 'mean_token_accuracy': 0.46976406686007977, 'epoch': 0.9}
+{'loss': 2.9785, 'grad_norm': 0.08254403177485198, 'learning_rate': 9.114433891662902e-06, 'entropy': 1.6806640625, 'num_tokens': 1034405.0, 'mean_token_accuracy': 0.483708031475544, 'epoch': 0.94}
+{'loss': 2.9763, 'grad_norm': 0.07868092857012299, 'learning_rate': 8.978547040132317e-06, 'entropy': 1.70947265625, 'num_tokens': 1081863.0, 'mean_token_accuracy': 0.4797857590019703, 'epoch': 0.98}
+{'loss': 2.9399, 'grad_norm': 0.07550676050288337, 'learning_rate': 8.834280064097317e-06, 'entropy': 1.7377232142857142, 'num_tokens': 1102820.0, 'mean_token_accuracy': 0.48199967401368277, 'epoch': 1.0}
+{'loss': 2.9907, 'grad_norm': 0.08297397603717752, 'learning_rate': 8.681980515339464e-06, 'entropy': 1.74560546875, 'num_tokens': 1145282.0, 'mean_token_accuracy': 0.477115161716938, 'epoch': 1.04}
+{'loss': 2.9023, 'grad_norm': 0.07588305193912526, 'learning_rate': 8.522015296811583e-06, 'entropy': 1.74169921875, 'num_tokens': 1191935.0, 'mean_token_accuracy': 0.4882445614784956, 'epoch': 1.09}
+{'loss': 2.9235, 'grad_norm': 0.07195500480754854, 'learning_rate': 8.354769778736407e-06, 'entropy': 1.798828125, 'num_tokens': 1240712.0, 'mean_token_accuracy': 0.48304302245378494, 'epoch': 1.13}
+{'loss': 2.9104, 'grad_norm': 0.07494115784017996, 'learning_rate': 8.180646870215951e-06, 'entropy': 1.8056640625, 'num_tokens': 1286185.0, 'mean_token_accuracy': 0.48633651062846184, 'epoch': 1.17}
+{'loss': 2.8663, 'grad_norm': 0.07149604001890553, 'learning_rate': 8.00006604858821e-06, 'entropy': 1.828125, 'num_tokens': 1333109.0, 'mean_token_accuracy': 0.49054084345698357, 'epoch': 1.21}
+{'loss': 2.8567, 'grad_norm': 0.06827673145889009, 'learning_rate': 7.813462348869498e-06, 'entropy': 1.87255859375, 'num_tokens': 1381315.0, 'mean_token_accuracy': 0.4900741744786501, 'epoch': 1.26}
+{'eval_loss': 2.8041646480560303, 'eval_runtime': 31.1784, 'eval_samples_per_second': 16.037, 'eval_steps_per_second': 1.347, 'eval_entropy': 1.8472842261904763, 'eval_num_tokens': 1381315.0, 'eval_mean_token_accuracy': 0.4962703614007859, 'epoch': 1.26}
+{'loss': 2.765, 'grad_norm': 0.06868570301499356, 'learning_rate': 7.621285315716991e-06, 'entropy': 1.830078125, 'num_tokens': 1428372.0, 'mean_token_accuracy': 0.5018137972801924, 'epoch': 1.3}
+{'loss': 2.7893, 'grad_norm': 0.06645657351924648, 'learning_rate': 7.42399792043627e-06, 'entropy': 1.8623046875, 'num_tokens': 1476823.0, 'mean_token_accuracy': 0.49882179126143456, 'epoch': 1.34}
+{'loss': 2.8057, 'grad_norm': 0.06726193210383309, 'learning_rate': 7.222075445642904e-06, 'entropy': 1.9150390625, 'num_tokens': 1523086.0, 'mean_token_accuracy': 0.49488603323698044, 'epoch': 1.38}
+{'loss': 2.7338, 'grad_norm': 0.06275539026379041, 'learning_rate': 7.01600434026499e-06, 'entropy': 1.89501953125, 'num_tokens': 1572347.0, 'mean_token_accuracy': 0.5036372039467096, 'epoch': 1.43}
+{'loss': 2.72, 'grad_norm': 0.05914309026636379, 'learning_rate': 6.80628104764508e-06, 'entropy': 1.93017578125, 'num_tokens': 1623171.0, 'mean_token_accuracy': 0.4965168312191963, 'epoch': 1.47}
+{'loss': 2.7244, 'grad_norm': 0.06377214560220852, 'learning_rate': 6.593410809564689e-06, 'entropy': 1.94287109375, 'num_tokens': 1668983.0, 'mean_token_accuracy': 0.5023595374077559, 'epoch': 1.51}
+{'loss': 2.6538, 'grad_norm': 0.06045032780033746, 'learning_rate': 6.377906449072578e-06, 'entropy': 1.93212890625, 'num_tokens': 1716357.0, 'mean_token_accuracy': 0.5125927776098251, 'epoch': 1.55}
+{'loss': 2.6716, 'grad_norm': 0.059830974452451564, 'learning_rate': 6.160287135049128e-06, 'entropy': 1.9736328125, 'num_tokens': 1764053.0, 'mean_token_accuracy': 0.504934361204505, 'epoch': 1.6}
+{'loss': 2.6797, 'grad_norm': 0.06036914711297086, 'learning_rate': 5.9410771314830255e-06, 'entropy': 2.0087890625, 'num_tokens': 1809809.0, 'mean_token_accuracy': 0.5000586193054914, 'epoch': 1.64}
+{'loss': 2.6875, 'grad_norm': 0.0597766135917335, 'learning_rate': 5.720804534473382e-06, 'entropy': 2.0068359375, 'num_tokens': 1855843.0, 'mean_token_accuracy': 0.49940686114132404, 'epoch': 1.68}
+{'loss': 2.6469, 'grad_norm': 0.057083365791103874, 'learning_rate': 5.500000000000001e-06, 'entropy': 1.99072265625, 'num_tokens': 1904284.0, 'mean_token_accuracy': 0.5085250157862902, 'epoch': 1.73}
+{'loss': 2.6893, 'grad_norm': 0.060367533739221664, 'learning_rate': 5.27919546552662e-06, 'entropy': 2.03515625, 'num_tokens': 1949044.0, 'mean_token_accuracy': 0.5020966604351997, 'epoch': 1.77}
+{'loss': 2.6413, 'grad_norm': 0.05848153431094357, 'learning_rate': 5.0589228685169776e-06, 'entropy': 2.0380859375, 'num_tokens': 1994789.0, 'mean_token_accuracy': 0.503162557259202, 'epoch': 1.81}
+{'loss': 2.5784, 'grad_norm': 0.05232852079733077, 'learning_rate': 4.839712864950873e-06, 'entropy': 2.0302734375, 'num_tokens': 2046107.0, 'mean_token_accuracy': 0.5104362983256578, 'epoch': 1.85}
+{'loss': 2.6108, 'grad_norm': 0.0554859068502596, 'learning_rate': 4.622093550927423e-06, 'entropy': 2.04296875, 'num_tokens': 2093471.0, 'mean_token_accuracy': 0.5075044129043818, 'epoch': 1.9}
+{'eval_loss': 2.5744385719299316, 'eval_runtime': 30.4509, 'eval_samples_per_second': 16.42, 'eval_steps_per_second': 1.379, 'eval_entropy': 2.0204613095238093, 'eval_num_tokens': 2093471.0, 'eval_mean_token_accuracy': 0.510150378658658, 'epoch': 1.9}
+{'loss': 2.56, 'grad_norm': 0.056321414106733476, 'learning_rate': 4.406589190435313e-06, 'entropy': 2.01611328125, 'num_tokens': 2140349.0, 'mean_token_accuracy': 0.5107862148433924, 'epoch': 1.94}
+{'loss': 2.6032, 'grad_norm': 0.05745777047565518, 'learning_rate': 4.193718952354921e-06, 'entropy': 2.05859375, 'num_tokens': 2185674.0, 'mean_token_accuracy': 0.5049441643059254, 'epoch': 1.98}
+{'loss': 2.5779, 'grad_norm': 0.05749019017452539, 'learning_rate': 3.98399565973501e-06, 'entropy': 2.0479910714285716, 'num_tokens': 2205640.0, 'mean_token_accuracy': 0.5074904475893293, 'epoch': 2.0}
+{'loss': 2.6492, 'grad_norm': 0.056379410629191655, 'learning_rate': 3.777924554357096e-06, 'entropy': 2.111328125, 'num_tokens': 2252180.0, 'mean_token_accuracy': 0.4999518506228924, 'epoch': 2.04}
+{'loss': 2.5986, 'grad_norm': 0.05511576944874644, 'learning_rate': 3.576002079563732e-06, 'entropy': 2.0859375, 'num_tokens': 2299727.0, 'mean_token_accuracy': 0.5087940897792578, 'epoch': 2.09}
+{'loss': 2.5409, 'grad_norm': 0.05533246562360487, 'learning_rate': 3.378714684283011e-06, 'entropy': 2.06494140625, 'num_tokens': 2346684.0, 'mean_token_accuracy': 0.517820630222559, 'epoch': 2.13}
+{'loss': 2.4938, 'grad_norm': 0.05391389878644156, 'learning_rate': 3.186537651130503e-06, 'entropy': 2.05712890625, 'num_tokens': 2395108.0, 'mean_token_accuracy': 0.5199525486677885, 'epoch': 2.17}
+{'loss': 2.4842, 'grad_norm': 0.054576563064364265, 'learning_rate': 2.9999339514117913e-06, 'entropy': 2.03125, 'num_tokens': 2443190.0, 'mean_token_accuracy': 0.5236888881772757, 'epoch': 2.21}
+{'loss': 2.5244, 'grad_norm': 0.05693477025999431, 'learning_rate': 2.8193531297840503e-06, 'entropy': 2.06787109375, 'num_tokens': 2488885.0, 'mean_token_accuracy': 0.5180577039718628, 'epoch': 2.26}
+{'loss': 2.5013, 'grad_norm': 0.0555784438566721, 'learning_rate': 2.645230221263596e-06, 'entropy': 2.05712890625, 'num_tokens': 2535546.0, 'mean_token_accuracy': 0.525279700756073, 'epoch': 2.3}
+{'loss': 2.5402, 'grad_norm': 0.05604903791578672, 'learning_rate': 2.4779847031884173e-06, 'entropy': 2.07373046875, 'num_tokens': 2582207.0, 'mean_token_accuracy': 0.5207897759974003, 'epoch': 2.34}
+{'loss': 2.4974, 'grad_norm': 0.05791395455543299, 'learning_rate': 2.3180194846605367e-06, 'entropy': 2.07080078125, 'num_tokens': 2626789.0, 'mean_token_accuracy': 0.5280266646295786, 'epoch': 2.38}
+{'loss': 2.5055, 'grad_norm': 0.05340951796380703, 'learning_rate': 2.1657199359026854e-06, 'entropy': 2.0771484375, 'num_tokens': 2675285.0, 'mean_token_accuracy': 0.5252882689237595, 'epoch': 2.43}
+{'loss': 2.5108, 'grad_norm': 0.05662639460813006, 'learning_rate': 2.021452959867684e-06, 'entropy': 2.0869140625, 'num_tokens': 2721107.0, 'mean_token_accuracy': 0.524219898506999, 'epoch': 2.47}
+{'loss': 2.4694, 'grad_norm': 0.05621131423053035, 'learning_rate': 1.8855661083370984e-06, 'entropy': 2.07568359375, 'num_tokens': 2767340.0, 'mean_token_accuracy': 0.5322914756834507, 'epoch': 2.51}
+{'eval_loss': 2.4748315811157227, 'eval_runtime': 30.6006, 'eval_samples_per_second': 16.34, 'eval_steps_per_second': 1.373, 'eval_entropy': 2.060267857142857, 'eval_num_tokens': 2767340.0, 'eval_mean_token_accuracy': 0.5371464945021129, 'epoch': 2.51}
+{'loss': 2.4778, 'grad_norm': 0.05689249036226751, 'learning_rate': 1.7583867446385461e-06, 'entropy': 2.091796875, 'num_tokens': 2812913.0, 'mean_token_accuracy': 0.5336125753819942, 'epoch': 2.55}
+{'loss': 2.5097, 'grad_norm': 0.05378420884617102, 'learning_rate': 1.6402212549987761e-06, 'entropy': 2.09228515625, 'num_tokens': 2860950.0, 'mean_token_accuracy': 0.5300103295594454, 'epoch': 2.6}
+{'loss': 2.4691, 'grad_norm': 0.056697834483993605, 'learning_rate': 1.531354310432403e-06, 'entropy': 2.06591796875, 'num_tokens': 2906121.0, 'mean_token_accuracy': 0.5335809513926506, 'epoch': 2.64}
+{'loss': 2.4612, 'grad_norm': 0.05716089899344419, 'learning_rate': 1.4320481809445053e-06, 'entropy': 2.07568359375, 'num_tokens': 2950829.0, 'mean_token_accuracy': 0.5358485318720341, 'epoch': 2.68}
+{'loss': 2.4811, 'grad_norm': 0.05486760967437609, 'learning_rate': 1.3425421036992098e-06, 'entropy': 2.068359375, 'num_tokens': 2998280.0, 'mean_token_accuracy': 0.530577389523387, 'epoch': 2.73}
+{'loss': 2.45, 'grad_norm': 0.055660844662547844, 'learning_rate': 1.263051706676407e-06, 'entropy': 2.08056640625, 'num_tokens': 3044162.0, 'mean_token_accuracy': 0.5355302058160305, 'epoch': 2.77}
+{'loss': 2.4515, 'grad_norm': 0.05182664626028715, 'learning_rate': 1.1937684892050606e-06, 'entropy': 2.08056640625, 'num_tokens': 3093850.0, 'mean_token_accuracy': 0.5336686950176954, 'epoch': 2.81}
+{'loss': 2.4508, 'grad_norm': 0.056567639744105586, 'learning_rate': 1.1348593606245522e-06, 'entropy': 2.06103515625, 'num_tokens': 3139290.0, 'mean_token_accuracy': 0.5366015918552876, 'epoch': 2.85}
+{'loss': 2.4451, 'grad_norm': 0.053930864155914304, 'learning_rate': 1.0864662381854632e-06, 'entropy': 2.0849609375, 'num_tokens': 3186788.0, 'mean_token_accuracy': 0.5340066999197006, 'epoch': 2.9}
+{'loss': 2.4162, 'grad_norm': 0.05199439883749409, 'learning_rate': 1.0487057051584856e-06, 'entropy': 2.037109375, 'num_tokens': 3236041.0, 'mean_token_accuracy': 0.5421284884214401, 'epoch': 2.94}
+{'loss': 2.427, 'grad_norm': 0.05056683941422222, 'learning_rate': 1.0216687299751146e-06, 'entropy': 2.060546875, 'num_tokens': 3287608.0, 'mean_token_accuracy': 0.5364027284085751, 'epoch': 2.98}
+{'loss': 2.4373, 'grad_norm': 0.05358045930748401, 'learning_rate': 1.0054204470767243e-06, 'entropy': 2.0513392857142856, 'num_tokens': 3308460.0, 'mean_token_accuracy': 0.540082403591701, 'epoch': 3.0}
+{'train_runtime': 2718.304, 'train_samples_per_second': 4.966, 'train_steps_per_second': 0.026, 'train_loss': 2.8003272910912833, 'epoch': 3.0}
+>>> DEBUG: Model saved to /users/ddixit/scratch/apertus-project/output_22
+>>> DEBUG: Model saved to /users/ddixit/scratch/apertus-project/output_22
+>>> DEBUG: Model saved to /users/ddixit/scratch/apertus-project/output_22
+>>> DEBUG: Model saved to /users/ddixit/scratch/apertus-project/output_22
+>>> DEBUG: Model saved to /users/ddixit/scratch/apertus-project/output_22
+>>> DEBUG: Model saved to /users/ddixit/scratch/apertus-project/output_22
+>>> DEBUG: Model saved to /users/ddixit/scratch/apertus-project/output_22
+>>> DEBUG: Model saved to /users/ddixit/scratch/apertus-project/output_22
+>>> DEBUG: Model saved to /users/ddixit/scratch/apertus-project/output_22
+>>> DEBUG: Model saved to /users/ddixit/scratch/apertus-project/output_22
+>>> DEBUG: Model saved to /users/ddixit/scratch/apertus-project/output_22
+>>> DEBUG: Model saved to /users/ddixit/scratch/apertus-project/output_22
+Cleaning up processes...

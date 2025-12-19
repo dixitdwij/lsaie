@@ -1,0 +1,602 @@
+Job started on nid006864 at Fri 19 Dec 2025 01:02:12 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_10/checkpoint-72...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 56.00% (56 correct, 36 wrong, 8 parse errors) in 687.8s
+Processing Task: professional_medicine...
+--> professional_medicine: 57.00% (57 correct, 25 wrong, 18 parse errors) in 1040.8s
+Processing Task: anatomy...
+--> anatomy: 50.00% (50 correct, 36 wrong, 14 parse errors) in 910.8s
+Processing Task: medical_genetics...
+--> medical_genetics: 67.00% (67 correct, 25 wrong, 8 parse errors) in 714.8s
+Processing Task: college_medicine...
+--> college_medicine: 62.00% (62 correct, 31 wrong, 7 parse errors) in 766.7s
+Processing Task: college_biology...
+--> college_biology: 70.00% (70 correct, 24 wrong, 6 parse errors) in 578.8s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 56.00% (56✓ 36✗ 8⚠️  / 100)
+professional_medicine     : 57.00% (57✓ 25✗ 18⚠️  / 100)
+anatomy                   : 50.00% (50✓ 36✗ 14⚠️  / 100)
+medical_genetics          : 67.00% (67✓ 25✗ 8⚠️  / 100)
+college_medicine          : 62.00% (62✓ 31✗ 7⚠️  / 100)
+college_biology           : 70.00% (70✓ 24✗ 6⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 60.33%
+Total Correct             : 362/600 (60.33%)
+Total Wrong               : 177/600 (29.50%)
+Total Parse Errors        : 61/600 (10.17%)
+------------------------------------------------------------
+Total Evaluation Time     : 4699.7s
+Throughput                : 0.1 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (61 total)
+============================================================
+
+[Parse Error 1] Task: clinical_knowledge
+Question: Sodium bicarbonate ingestion improves middle distance running performance by:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The bicarbonate ion (HCO3-) is a weak base. It reacts with the strong acid, hydrogen ion (H+), to form carbonic acid (H2CO3), which then decomposes into water (H2O) and carbon dioxide (CO2). This reaction is reversible and is known as the bicarbonate buffer system. The bicarbonate buffer system is important in maintaining the pH of the blood. The bicarbonate buffer system is the most important buffer system in the blood. The bicarbonate buffer system is also important in the muscles. T...
+[... truncated, total length: 5505 chars]
+============================================================
+
+[Parse Error 2] Task: clinical_knowledge
+Question: Which of the following is true of a lower motor neurone lesion in the arm?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Lower motor neurone lesions are characterized by flaccid paralysis, loss of reflexes, fasciculations, and muscle wasting. The reflexes are absent. The tone is reduced. The fasciculations are seen in the affected muscles. The muscles are wasted. The fasciculations are seen in the affected muscles. The fasciculations are seen in the affected muscles. The fasciculations are seen in the affected muscles. The fasciculations are seen in the affected muscles. The fasciculations are seen in th...
+[... truncated, total length: 4922 chars]
+============================================================
+
+[Parse Error 3] Task: clinical_knowledge
+Question: Which one of the following represents a IIIrd cranial nerve palsy and is a neurosurgical emergency?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The third cranial nerve (oculomotor nerve) is a motor nerve that supplies most of the extraocular muscles, the levator palpebrae superioris, and the sphincter pupillae. It also supplies the parasympathetic fibers to the ciliary ganglion. The third nerve is the most commonly affected cranial nerve. The most common cause of oculomotor nerve palsy is a microvascular lesion, which is usually due to diabetes mellitus. The most common cause of oculomotor nerve palsy in children is a brain tu...
+[... truncated, total length: 4675 chars]
+============================================================
+
+[Parse Error 4] Task: clinical_knowledge
+Question: Which of the following is true about a thyroid swelling?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Thyroid swelling is a common clinical problem. It is important to know the clinical features of thyroid swelling, its causes, investigations and management. The thyroid gland is a bilobed structure situated in the anterior part of the neck. It is covered by the sternocleidomastoid muscle in front, the omohyoid muscle in the side and the prevertebral muscles behind. The thyroid gland is supplied by the superior thyroid artery and the inferior thyroid artery. The superior thyroid artery ...
+[... truncated, total length: 4852 chars]
+============================================================
+
+[Parse Error 5] Task: clinical_knowledge
+Question: Which of the following is true of hepatomegaly?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Hepatomegaly is an enlargement of the liver. It is a sign of liver disease. The liver is usually palpable in the right upper quadrant of the abdomen. The lower border of the liver is normally palpable 1-2 cm below the costal margin. The liver is usually resonant to percussion. The liver is usually not palpable in the left upper quadrant of the abdomen. The liver is usually not palpable in the midline of the abdomen. The liver is usually not palpable in the epigastric region of the abdo...
+[... truncated, total length: 5193 chars]
+============================================================
+
+[Parse Error 6] Task: clinical_knowledge
+Question: If the mean rate of oxygen consumption of a male athlete during a training session is 2 l/min, then ...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The rate of energy expenditure is approximately 15 times the rate of oxygen consumption. Therefore, the rate of energy expenditure is approximately 15 x 2 = 30 l/min. Since 1 l = 36 kJ, the rate of energy expenditure is approximately 30 x 36 = 1080 kJ/min. Since 1 kJ = 0.24 kcal, the rate of energy expenditure is approximately 1080 x 0.24 = 260 kcal/min. Since 1 kcal = 4.184 kJ, the rate of energy expenditure is approximately 260 x 4.184 = 1088 kJ/min. Since 1 kJ = 0.24 kcal, the rate ...
+[... truncated, total length: 2610 chars]
+============================================================
+
+[Parse Error 7] Task: clinical_knowledge
+Question: How often should a cannula be flushed?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The answer is B) Every 8 hours. This is because the cannula should be flushed every 8 hours to prevent clotting and ensure proper blood flow.
+============================================================
+
+[Parse Error 8] Task: clinical_knowledge
+Question: Which of the following is true about the rectal examination?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The rectal examination is a valuable part of the neurological examination. It is used to assess the tone of the anal sphincter and the integrity of the pudendal nerve. The patient should be in the left lateral decubitus position with the knees flexed. The doctor should wear gloves and use a lubricated finger. The patient should be asked to bear down as if defecating. The doctor should then palpate the anal sphincter and assess the tone of the anal sphincter. The rectal examination is a...
+[... truncated, total length: 5148 chars]
+============================================================
+
+[Parse Error 9] Task: professional_medicine
+Question: A 67-year-old woman comes to the physician for a follow-up examination. She had a pulmonary embolism...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The patient had a retroperitoneal hemorrhage and required anticoagulant therapy to be temporarily discontinued. She had an IVC filter placed. She had a hematoma that was resolving on discharge from the hospital 2 weeks ago. The patient has a persistent sensation of tingling and numbness of her left thigh that she did not report in the hospital because she thought it would go away; the sensation has improved somewhat during the past week. The patient's only medication is warfarin. The p...
+[... truncated, total length: 5616 chars]
+============================================================
+
+[Parse Error 10] Task: professional_medicine
+Question: A 9-year-old boy is brought to the office by his parents for a well-child examination. The patient a...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of pneumonia at age 3 years, which is a risk factor for rheumatic heart disease. The patient has a grade 3/6 systolic murmur, which is consistent with aortic stenosis. The patient has a radiofemoral delay, which is consistent with aortic stenosis. The patient has left ventricular hypertrophy on ECG, which is consistent with aortic stenosis. The patient has mild cardiomegaly and left ventricular prominence on chest xray, which is consistent with aortic stenosis...
+[... truncated, total length: 5465 chars]
+============================================================
+
+[Parse Error 11] Task: professional_medicine
+Question: Six healthy subjects participate in a study of muscle metabolism during which hyperglycemia and hype...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Malonyl-CoA is a potent inhibitor of carnitine palmitoyltransferase I (CPT I), the enzyme that catalyzes the transfer of a fatty acid from carnitine to coenzyme A (CoA) in the mitochondrial matrix. Inhibition of CPT I prevents the entry of long-chain fatty acids into the mitochondria, thereby inhibiting fatty acid oxidation. Malonyl-CoA is synthesized from acetyl-CoA and is a key regulatory molecule in the control of fatty acid oxidation. It is synthesized by acetyl-CoA carboxylase (AC...
+[... truncated, total length: 4267 chars]
+============================================================
+
+[Parse Error 12] Task: professional_medicine
+Question: A 65-year-old woman has a 6-month history of progressive irritability, palpitations, heat intoleranc...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a 6-month history of irritability, palpitations, heat intolerance, frequent bowel movements, and a 6.8-kg (15-lb) weight loss. These symptoms are consistent with hyperthyroidism. The patient has had a neck mass for more than 10 years. A 131I scan shows an enlarged thyroid gland with multiple areas of increased and decreased uptake. This pattern is consistent with a multinodular goiter. The patient's symptoms and the 131I scan findings are consistent with hyperthyroidism...
+[... truncated, total length: 4443 chars]
+============================================================
+
+[Parse Error 13] Task: professional_medicine
+Question: A 23-year-old woman comes to the physician for genetic counseling prior to conception. Her brother a...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Duchenne muscular dystrophy (DMD) is an X-linked recessive disorder. The patient's brother and maternal uncle had DMD and died at the ages of 28 and 17 years, respectively. The patient's mother has a serum muscle creatine kinase concentration of 300 U/L. The patient's serum muscle creatine kinase concentration is 120 U/L. The patient's maternal uncle had DMD, which means that the patient's mother is a carrier of the disease. The patient's maternal uncle had DMD, which means that the pa...
+[... truncated, total length: 4637 chars]
+============================================================
+
+[Parse Error 14] Task: professional_medicine
+Question: A 3-year-old white girl is brought to the office by her parents for a follow-up visit 48 hours after...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The most appropriate step at this time is to repeat the PPD skin test. The initial test was done as part of a routine screening for enrollment in a homeless shelter. The test was done 48 hours ago, and the results are not yet available. The parents tell you they are shocked by this finding since both of their skin tests were nonreactive. They say they were born in this country and tell you that their daughter has always been in good health. She has not had much medical care in the past...
+[... truncated, total length: 5257 chars]
+============================================================
+
+[Parse Error 15] Task: professional_medicine
+Question: A 22-year-old woman comes to the physician in October for a follow-up examination. She feels well. S...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient is a 22-year-old woman with a 2-year history of type 1 diabetes mellitus. She has a normal Pap smear 3 months ago and saw her ophthalmologist 6 months ago. She is 168 cm (5 ft 6 in) tall and weighs 57 kg (125 lb); BMI is 20 kg/m2 . Her hemoglobin A1c is 6.2%, and fingerstick blood glucose concentration is 118 mg/dL. She has a family history of breast cancer in her 67-year-old grandmother. The patient is at low risk for breast cancer because she has no personal history of br...
+[... truncated, total length: 5137 chars]
+============================================================
+
+[Parse Error 16] Task: professional_medicine
+Question: A 22-year-old man comes to the physician for a routine health maintenance examination. He feels well...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The most common cause of a scrotal mass in a young adult is a hydrocele. Hydroceles are usually congenital and are caused by persistence of the processus vaginalis. Hydroceles are usually unilateral and are often associated with a varicocele. The mass is usually painless and transilluminates. The testis is normal. The mass is usually located in the upper pole of the testis. The mass is usually not tender. The mass is usually not associated with bowel sounds. The mass is usually not ass...
+[... truncated, total length: 5589 chars]
+============================================================
+
+[Parse Error 17] Task: professional_medicine
+Question: A 6-month-old male Hispanic infant is brought to the office by his parents because of intermittent s...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The correct answer is C. Herniorrhaphy should be scheduled at the earliest convenient time. The majority of inguinal hernias in infants will close spontaneously by age 2 years. However, the risk of incarceration and strangulation increases with age. The risk of incarceration is 1% at age 1 year and 10% at age 5 years. The risk of strangulation is 0.5% at age 1 year and 10% at age 5 years. The risk of incarceration and strangulation is higher in the right side than in the left side. The...
+[... truncated, total length: 4760 chars]
+============================================================
+
+[Parse Error 18] Task: professional_medicine
+Question: A 67-year-old woman comes to the physician because of dizziness for 6 weeks. When she stands up sudd...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has orthostatic hypotension, which is defined as a fall in systolic blood pressure of at least 20 mm Hg or a fall in diastolic blood pressure of at least 10 mm Hg when a person stands up. Orthostatic hypotension is a common cause of syncope in older adults. The patient has a history of hypertension and is taking a β-adrenergic blocking agent, an ACE inhibitor, and a diuretic. The patient's pulse is 55/min, and her blood pressure is 110/70 mm Hg in the right arm and 70/50 mm...
+[... truncated, total length: 4808 chars]
+============================================================
+
+[Parse Error 19] Task: professional_medicine
+Question: A 17-year-old girl is brought to the physician by her mother because she has not had a menstrual per...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Amenorrhea in a young woman is often due to a hypothalamic-pituitary disorder. The most common cause is hyperprolactinemia, which is often associated with a pituitary adenoma. Other causes include hypothalamic-pituitary dysfunction, hyperthyroidism, and hypopituitarism. The patient's history of irregular menses and amenorrhea for 6 months suggests a hypothalamic-pituitary disorder. The patient's low BMI and low blood pressure suggest a hypothalamic-pituitary disorder. The patient's his...
+[... truncated, total length: 5206 chars]
+============================================================
+
+[Parse Error 20] Task: professional_medicine
+Question: A 2-year-old boy is brought to the physician for a well-child examination. He was delivered at term ...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a family history of learning difficulties and cognitive disabilities. He has a maternal uncle with cognitive disabilities. He has a history of maternal learning difficulties and cognitive disabilities. He has a history of maternal learning difficulties and cognitive disabilities. He has a history of maternal learning difficulties and cognitive disabilities. He has a history of maternal learning difficulties and cognitive disabilities. He has a history of maternal learni...
+[... truncated, total length: 6722 chars]
+============================================================
+
+[Parse Error 21] Task: professional_medicine
+Question: A 52-year-old man is admitted to the hospital because of severe dyspnea and cough productive of tena...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of sandblasting, which is a risk factor for silicosis. He has a 15-year history of smoking, which is a risk factor for chronic obstructive pulmonary disease (COPD). He has a history of dyspnea and cough productive of tenacious, brownish-yellow sputum for the past 3 weeks. He has a 15-year career history of sandblasting old buildings. He has smoked two packs of cigarettes daily for the past 30 years. He has a 15-year career history of sandblasting old buildings...
+[... truncated, total length: 4185 chars]
+============================================================
+
+[Parse Error 22] Task: professional_medicine
+Question: A 32-year-old woman, gravida 2, para 1, at 8 weeks' gestation comes to the physician for her first p...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient is at increased risk for preterm labor and delivery. The risk of preterm labor and delivery is increased in twin pregnancies, and the risk is higher in dichorionic-diamniotic twins than in monochorionic-diamniotic twins. The risk of preterm labor and delivery is also increased in twin pregnancies complicated by placental abruption, which is more common in dichorionic-diamniotic twins than in monochorionic-diamniotic twins. The risk of preterm labor and delivery is also incr...
+[... truncated, total length: 4899 chars]
+============================================================
+
+[Parse Error 23] Task: professional_medicine
+Question: A new blood test to detect prostate cancer is evaluated in 300 male volunteers. A needle biopsy of t...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Sensitivity is the proportion of true positives among all positive test results. It is calculated as the number of true positives divided by the sum of true positives and false positives. To calculate sensitivity, we need to know the number of true positives and the number of false negatives. The number of true positives is the number of men with prostate cancer who have a positive test result. The number of false negatives is the number of men with prostate cancer who have a negative ...
+[... truncated, total length: 4000 chars]
+============================================================
+
+[Parse Error 24] Task: professional_medicine
+Question: A sexually active 23-year-old man with multiple sex partners has dysuria and a yellow urethral exuda...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The organism is Neisseria gonorrhoeae, which is a diplococcus. It is a facultative intracellular organism. It has a capsule that is antigenic and is a major virulence factor. The organism is inhibited by penicillin and tetracycline. It is a common cause of sexually transmitted disease. It is a common cause of urethritis, cervicitis, and salpingitis. It is a common cause of neonatal conjunctivitis. It is a common cause of disseminated gonococcal infection. It is a common cause of gonoco...
+[... truncated, total length: 4425 chars]
+============================================================
+
+[Parse Error 25] Task: professional_medicine
+Question: A 15-year-old girl comes to the physician because of a 3-month history of acne. Breast and pubic hai...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Acne is a common skin disorder that affects 80% of adolescents. It is a multifactorial disease that involves the pilosebaceous unit. The pilosebaceous unit consists of a hair follicle, sebaceous gland, and a duct that connects the two. The pilosebaceous unit is influenced by androgens, which are male hormones that are present in both males and females. Androgens stimulate the sebaceous glands to produce sebum, which is an oily substance that lubricates the skin and hair. Sebum is compo...
+[... truncated, total length: 4677 chars]
+============================================================
+
+[Parse Error 26] Task: professional_medicine
+Question: A 64-year-old man with non-Hodgkin lymphoma comes to the physician because of a 3-week history of pr...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The most common cause of peripheral neuropathy in patients receiving chemotherapy is vincristine. Vincristine-induced neuropathy is dose-related and may be irreversible. The neuropathy is usually sensory, but motor involvement may occur. The neuropathy is usually symmetric and may be accompanied by muscle weakness. The neuropathy may be exacerbated by concurrent use of other neurotoxic agents, such as cisplatin, doxorubicin, or paclitaxel. The neuropathy may be exacerbated by concurren...
+[... truncated, total length: 5250 chars]
+============================================================
+
+[Parse Error 27] Task: anatomy
+Question: A lesion causing compression of the facial nerve at the stylomastoid foramen will cause ipsilateral
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The facial nerve (VII) emerges from the brainstem at the pontomedullary junction and exits the skull through the stylomastoid foramen. It then courses through the parotid gland and divides into five branches: temporal, zygomatic, buccal, mandibular and cervical. The facial nerve is responsible for the motor innervation of the muscles of facial expression, the stapedius muscle, and the lacrimal and submandibular glands. The facial nerve also carries sensory fibers to the anterior two-th...
+[... truncated, total length: 5192 chars]
+============================================================
+
+[Parse Error 28] Task: anatomy
+Question: A patient suffers damage to the orbit in a road traffic incident resulting in damage to the third cr...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The third cranial nerve (oculomotor nerve) supplies the levator palpebrae superioris, superior rectus, medial rectus, inferior rectus, and inferior oblique muscles. Damage to the third cranial nerve results in ptosis, ophthalmoplegia, and a dilated pupil. The pupil is dilated because the third cranial nerve supplies the sphincter pupillae muscle. The pupil is also fixed because the third cranial nerve supplies the ciliary ganglion, which contains the preganglionic parasympathetic fiber...
+[... truncated, total length: 4831 chars]
+============================================================
+
+[Parse Error 29] Task: anatomy
+Question: In relation to the rib, the corresponding intercostal nerve lies
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The intercostal nerves are the sensory nerves of the thoracic wall. They are derived from the ventral rami of the thoracic spinal nerves. The intercostal nerves are distributed to the intercostal spaces and the anterior and lateral walls of the thorax. The intercostal nerves are distributed to the intercostal spaces and the anterior and lateral walls of the thorax. The intercostal nerves are distributed to the intercostal spaces and the anterior and lateral walls of the thorax. The int...
+[... truncated, total length: 5349 chars]
+============================================================
+
+[Parse Error 30] Task: anatomy
+Question: The regional lymphatic drainage of the left side of the tip of the tongue is to the
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The lymphatic drainage of the left side of the tip of the tongue is to the left submental lymph node. The right side of the tip of the tongue is drained to the right submental lymph node. The sublingual lymph nodes drain the sublingual gland and the floor of the mouth. The submandibular lymph nodes drain the submandibular gland and the floor of the mouth. The submental lymph nodes drain the sublingual gland and the floor of the mouth. The submental lymph nodes are located in the submen...
+[... truncated, total length: 4641 chars]
+============================================================
+
+[Parse Error 31] Task: anatomy
+Question: A patient sustains severe blunt trauma to the left upper abdomen and requires surgery. Which one of ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Blunt trauma to the left upper abdomen is most likely to involve the spleen. The spleen is the most common organ to be injured in blunt trauma to the left upper abdomen. The spleen is a vascular organ and is prone to rupture. The spleen is also a common site of injury in blunt trauma to the left upper abdomen. The spleen is a common site of injury in blunt trauma to the left upper abdomen. The spleen is a common site of injury in blunt trauma to the left upper abdomen. The spleen is a ...
+[... truncated, total length: 4880 chars]
+============================================================
+
+[Parse Error 32] Task: anatomy
+Question: Food is prevented from entering the larynx during the pharyngeal phase of swallowing by
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The pharyngeal phase of swallowing is initiated by the voluntary act of swallowing. The food bolus is propelled posteriorly by the tongue and the soft palate. The soft palate elevates to close off the nasopharynx. The larynx is pulled upward and forward by the hyoid bone and the muscles of the larynx. The epiglottis is pulled upward and forward by the muscles of the larynx and the hyoid bone. The laryngeal entrance is constricted by the aryepiglottic folds. The larynx is pulled upward ...
+[... truncated, total length: 4268 chars]
+============================================================
+
+[Parse Error 33] Task: anatomy
+Question: A possible effect of damage to the third cranial nerve by trauma to the orbit is
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The third cranial nerve (oculomotor nerve) innervates the levator palpebrae superioris, superior rectus, medial rectus, inferior rectus, and inferior oblique muscles of the eye. It also supplies the sphincter pupillae and the ciliary muscle. Damage to the third cranial nerve by trauma to the orbit can cause ptosis, pupillary dilation, and loss of ocular movements. The third cranial nerve is the most commonly injured cranial nerve in orbital trauma. The most common cause of third crania...
+[... truncated, total length: 5201 chars]
+============================================================
+
+[Parse Error 34] Task: anatomy
+Question: Which of the following muscles are derived from the first brachial arch?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The first branchial arch gives rise to the muscles of mastication, the anterior belly of the digastric, the mylohyoid, the anterior belly of the digastric, the stylohyoid, the stapedius, the tensor tympani, the tensor veli palatini, the lateral pterygoid, the medial pterygoid, the buccinator, the masseter, the temporalis, the pterygoid muscles, the levator palati, the tensor veli palatini, the palatoglossus, the palatopharyngeus, the thyrohyoid, the stylohyoid, the digastric, the myloh...
+[... truncated, total length: 2755 chars]
+============================================================
+
+[Parse Error 35] Task: anatomy
+Question: Which of the following is a substance that aids the transmission of nerve impulses to the muscles?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Acetylcholine is a neurotransmitter that is released by the endings of motor nerve fibers of the somatic nervous system and by the endings of preganglionic and postganglionic fibers of the autonomic nervous system. It is the transmitter substance at the neuromuscular junction and at many autonomic ganglia. It is also the transmitter substance at the endings of preganglionic fibers of the autonomic nervous system and at the endings of postganglionic fibers of the parasympathetic nervous...
+[... truncated, total length: 5081 chars]
+============================================================
+
+[Parse Error 36] Task: anatomy
+Question: When you examine a patient who has suffered an unfavourable fracture of the body of the mandible, yo...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The mandible is a bicondylar bone. The condyles are attached to the mandible by the capsular ligament. The capsular ligament is attached to the mandible at the mandibular notch. The mandibular notch is a depression on the medial surface of the mandible. The mandibular notch is bounded laterally by the condylar process and medially by the coronoid process. The mandibular notch is a depression on the medial surface of the mandible. The mandibular notch is bounded laterally by the condyla...
+[... truncated, total length: 5106 chars]
+============================================================
+
+[Parse Error 37] Task: anatomy
+Question: Which orbital wall is most likely to collapse in a 'blow out' fracture?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Blow-out fractures are fractures of the orbital floor. They are usually caused by a blow to the face, such as a punch or a fall. The fracture line is usually vertical and runs from the medial wall of the orbit to the floor of the orbit. The fracture line may also extend into the maxillary sinus. The fracture line may be incomplete or complete. The fracture line may be horizontal or vertical. The fracture line may be single or multiple. The fracture line may be linear or irregular. The ...
+[... truncated, total length: 4812 chars]
+============================================================
+
+[Parse Error 38] Task: anatomy
+Question: Which of one of the following statements about the postnatal growth of the maxilla is correct?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The maxilla is a paired bone that forms the upper jaw. It is a flat bone that forms the anterior part of the face. The maxilla is a complex bone that has several processes and sutures. The maxilla is a bone that is constantly changing throughout life. The maxilla is a bone that is constantly growing and changing throughout life. The maxilla is a bone that is constantly being remodeled throughout life. The maxilla is a bone that is constantly being resorbed and replaced throughout life....
+[... truncated, total length: 4950 chars]
+============================================================
+
+[Parse Error 39] Task: anatomy
+Question: In a patient with a normal healthy mouth, you would expect the mucosa covering the alveolar process ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The mucosa covering the alveolar process supporting the mandibular teeth is called the gingiva. It is a specialized type of mucosa that is red in colour and is firmly attached to the underlying bone. The gingiva is divided into two parts: the free gingiva and the attached gingiva. The free gingiva is the part of the gingiva that is not attached to the underlying bone and is the part that is visible in the mouth. The attached gingiva is the part of the gingiva that is attached to the un...
+[... truncated, total length: 4400 chars]
+============================================================
+
+[Parse Error 40] Task: anatomy
+Question: You suspect that your patient has an enlarged submandibular salivary gland. You expect the enlarged ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The submandibular salivary gland is located in the submandibular triangle. It is palpable intraorally. The sublingual salivary gland is located in the floor of the mouth. It is palpable intraorally. The parotid salivary gland is located in the parotid region. It is palpable extraorally. The submandibular salivary gland is palpable intraorally. The sublingual salivary gland is palpable intraorally. The parotid salivary gland is palpable extraorally. The submandibular salivary gland is p...
+[... truncated, total length: 4687 chars]
+============================================================
+
+[Parse Error 41] Task: medical_genetics
+Question: Normal adult haemoglobin (Hb A) consists of:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Haemoglobin is a tetrameric protein composed of four polypeptide chains. In adult haemoglobin, two α (alpha) and two β (beta) chains are present. The α chain is 141 amino acids long and the β chain is 146 amino acids long. The α chain is encoded by the HBA1 and HBA2 genes, while the β chain is encoded by the HBB gene. The α and β chains are encoded by different genes, but they are transcribed from different promoters on the same gene. The α and β chains are synthesized in the cytoplasm...
+[... truncated, total length: 4816 chars]
+============================================================
+
+[Parse Error 42] Task: medical_genetics
+Question: QTL analysis is used to
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: QTL analysis is used to identify chromosome regions associated with a complex trait in a genetic cross. It is a statistical method used to map genes to chromosomes. It is used to identify the genetic basis of complex traits in a population. It is used to identify the genetic basis of complex traits in a population. It is used to identify the genetic basis of complex traits in a population. It is used to identify the genetic basis of complex traits in a population. It is used to identif...
+[... truncated, total length: 5196 chars]
+============================================================
+
+[Parse Error 43] Task: medical_genetics
+Question: Recombinant alpha-iduronidase is used for the treatment of which disease/syndrome?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Recombinant alpha-iduronidase is used for the treatment of Hurler syndrome. Hurler syndrome is a lysosomal storage disease caused by deficiency of alpha-L-iduronidase. It is characterized by corneal clouding, hepatosplenomegaly, and skeletal abnormalities. It is an autosomal recessive disorder. Recombinant alpha-iduronidase is used for the treatment of Hurler syndrome. It is a lysosomal enzyme replacement therapy. It is administered intravenously. It is a costly treatment. It is not ef...
+[... truncated, total length: 5383 chars]
+============================================================
+
+[Parse Error 44] Task: medical_genetics
+Question: The mutational mechanism in δβ-thalassaemia consists of:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The δ-globin gene is located on chromosome 11. The δ-globin gene is a single gene that codes for the δ-globin chain. The δ-globin gene is located in the same region as the β-globin gene. The δ-globin gene is located 3' to the β-globin gene. The δ-globin gene is located in the same region as the β-globin gene. The δ-globin gene is located 3' to the β-globin gene. The δ-globin gene is located in the same region as the β-globin gene. The δ-globin gene is located 3' to the β-globin gene. T...
+[... truncated, total length: 3277 chars]
+============================================================
+
+[Parse Error 45] Task: medical_genetics
+Question: Which of the following findings on prenatal ultrasound examination would not raise suspicion of a ch...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Chromosomal abnormalities are associated with a variety of malformations. The most common chromosomal abnormalities are trisomies, monosomies, and sex chromosome abnormalities. The most common trisomy is trisomy 21 (Down syndrome). The most common monosomy is monosomy X (Turner syndrome). The most common sex chromosome abnormality is Klinefelter syndrome (47, XXY). The most common autosomal trisomy is trisomy 18 (Edwards syndrome). The most common autosomal monosomy is monosomy 13 (Pat...
+[... truncated, total length: 4794 chars]
+============================================================
+
+[Parse Error 46] Task: medical_genetics
+Question: Which of the following karyotypes is not compatible with survival to birth?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The most common trisomies are trisomy 21 (Down syndrome), trisomy 18 (Edwards syndrome), and trisomy 13 (Patau syndrome). Trisomy 21 is the most common trisomy and is associated with a high incidence of congenital heart disease, gastrointestinal anomalies, and mental retardation. Trisomy 18 is associated with a high incidence of congenital heart disease, gastrointestinal anomalies, and mental retardation. Trisomy 13 is associated with a high incidence of congenital heart disease, gastr...
+[... truncated, total length: 5502 chars]
+============================================================
+
+[Parse Error 47] Task: medical_genetics
+Question: In genome-wide association studies, known SNPs explain ______ of the variation in body mass index de...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Genome-wide association studies have identified many SNPs associated with body mass index (BMI). However, the heritability of BMI is greater than 50% from twin and family studies. This suggests that there are many more genetic variants associated with BMI that have not yet been identified. The answer is B) less than 1%.
+============================================================
+
+[Parse Error 48] Task: medical_genetics
+Question: Differential distribution of substances in the egg most typically results in:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The answer is A. The differential distribution of substances in the egg is a key mechanism in the establishment of the body plan of the embryo. This is achieved by the differential distribution of substances in the egg, which is a result of the differential distribution of substances in the egg. The substances in the egg are distributed in a gradient, with the highest concentration at one end of the egg and the lowest concentration at the other end. This gradient is established by the ...
+[... truncated, total length: 5695 chars]
+============================================================
+
+[Parse Error 49] Task: college_medicine
+Question: A race car attempting to jump a series of 8 buses is set up on a flat track with a ramp at the end. ...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The car must reach a velocity of 130 km/h in 50 m. The acceleration can be calculated using the formula: a = (v^2 - u^2) / (2s), where a is acceleration, v is final velocity, u is initial velocity, and s is distance. The initial velocity is 0 km/h, and the final velocity is 130 km/h. The distance is 50 m, which is 0.05 km. The acceleration can be calculated as: a = (130^2 - 0^2) / (2 * 0.05) = 13000 / 0.1 = 130000 m/s^2 = 130000 / 9.81 m/s^2 = 13250 m/s^2 = 13250 / 9.81 m/s^2 = 1350 m/...
+[... truncated, total length: 1456 chars]
+============================================================
+
+[Parse Error 50] Task: college_medicine
+Question: A descript amount of 2-bromobutane is placed into a strong solution of ethanol and allowed to comple...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The major product of the reaction is 2-butene. The minor product is 1-butene. The reaction is an acid-catalyzed elimination reaction. The starting compound is 2-bromobutane. The mechanism of the reaction is E1. The major product is determined by the Zaitsev rule. The major product is the more substituted alkene. The more substituted alkene is the more stable alkene. The more stable alkene is the major product. The more stable alkene is the one with the most substituents on the double b...
+[... truncated, total length: 5081 chars]
+============================================================
+
+[Parse Error 51] Task: college_medicine
+Question: Most of the free fatty acids are transported in the blood:
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Free fatty acids are transported in the blood as lipoproteins. Lipoproteins are complexes of lipids and proteins. They are synthesized in the liver and intestines. Lipoproteins are classified into five types: chylomicrons, very low density lipoproteins (VLDL), low density lipoproteins (LDL), high density lipoproteins (HDL), and lipoprotein (a). Chylomicrons are the largest lipoproteins. They are synthesized in the intestinal cells and transported to the liver. They are composed of chol...
+[... truncated, total length: 5438 chars]
+============================================================
+
+[Parse Error 52] Task: college_medicine
+Question: An object rests on a plane, with an angle of incline, ?, an acceleration due to gravity, g, and a co...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The object is at rest, so the net force on it is zero. The forces acting on the object are the force of gravity, the normal force, and the force of friction. The force of gravity acts downwards, the normal force acts perpendicular to the plane, and the force of friction acts upwards along the plane. The object is not moving, so the net force on it is zero. This means that the force of friction must be equal in magnitude and opposite in direction to the force of gravity. The force of gr...
+[... truncated, total length: 2924 chars]
+============================================================
+
+[Parse Error 53] Task: college_medicine
+Question: Which of the following processes is not used to modify protein structure after translation has occur...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Post-translational modification (PTM) is the chemical modification of a protein after its translation. These modifications can alter the activity, stability, or localization of a protein. Some of the most common PTMs include acetylation, methylation, phosphorylation, ubiquitination, sumoylation, and glycosylation. Glycosylation is the most common PTM, with more than half of all proteins undergoing this modification. Glycosylation can occur on both the N-terminus and the side chains of ...
+[... truncated, total length: 4979 chars]
+============================================================
+
+[Parse Error 54] Task: college_medicine
+Question: Sauna use, sometimes referred to as "sauna bathing," is characterized by short-term passive exposure...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The passage talks about the health benefits of sauna use. It says that men who use sauna two to three times per week are 27% less likely to die from cardiovascular-related causes than men who don't use sauna. It also says that men who use sauna four to seven times per week are 50% less likely to die from cardiovascular-related causes. It also says that men who use sauna two to three times per week are 66% less likely to develop dementia and 65% less likely to develop Alzheimer's diseas...
+[... truncated, total length: 4269 chars]
+============================================================
+
+[Parse Error 55] Task: college_medicine
+Question: In nerve cells, microtubule-associated proteins (MAPs), most notably MAP2 and MAP tau, act to stabil...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Microtubules are involved in the formation of the spindle apparatus during cell division. The spindle apparatus is a structure that forms during cell division and is responsible for separating the chromosomes to opposite poles of the cell. Microtubules are also involved in the formation of the cilia and flagella of cells. Cilia and flagella are structures that are used for movement. Microtubules are also involved in the formation of the cytoskeleton of cells. The cytoskeleton is a netw...
+[... truncated, total length: 5783 chars]
+============================================================
+
+[Parse Error 56] Task: college_biology
+Question: Brood parasites such as the cuckoo successfully trick other species of birds into rearing their youn...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The question is about the evolution of brood parasitism in birds. The answer is not about the cuckoo's strategy but about the host bird's response to the cuckoo's strategy. The answer is not about the cuckoo's fitness but about the host bird's fitness. The answer is not about the host bird's response to the cuckoo's strategy but about the host bird's response to the cuckoo's strategy in terms of the host bird's fitness. The answer is not about the host bird's response to the cuckoo's s...
+[... truncated, total length: 4443 chars]
+============================================================
+
+[Parse Error 57] Task: college_biology
+Question: Nerve outgrowth from a developing neuron begins at the growth cone, located at the tip of the axon. ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Cytochalasin B is a drug that binds to actin and causes depolymerization of microfilaments. It is used to study the role of microfilaments in cell motility. Microspikes of the growth cone are composed of microfilaments. Microfilaments are also present in the axon. Microfilaments are involved in the movement of the growth cone. Microfilaments are also involved in the movement of the axon. Microfilaments are also involved in the movement of the axon. Microfilaments are also involved in t...
+[... truncated, total length: 4858 chars]
+============================================================
+
+[Parse Error 58] Task: college_biology
+Question: Monoclonal antisera are distinguished from polyclonal antisera in which of the following ways?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many different B cell clones. Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many different B cell clones. Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many different B cell clones. Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are ...
+[... truncated, total length: 5243 chars]
+============================================================
+
+[Parse Error 59] Task: college_biology
+Question: The first groups of animals to develop lung tissue adequate to support their respiratory requirement...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The first groups of animals to develop lung tissue adequate to support their respiratory requirements without the use of supplementary gas exchange organs were the amphibians. Amphibians are the first group of animals to develop lung tissue adequate to support their respiratory requirements without the use of supplementary gas exchange organs. They are the first group of animals to develop lung tissue adequate to support their respiratory requirements without the use of supplementary g...
+[... truncated, total length: 6442 chars]
+============================================================
+
+[Parse Error 60] Task: college_biology
+Question: Fungi participate in each of the following EXCEPT
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Fungi are heterotrophic organisms that obtain their nutrients from other organisms. They do not have chlorophyll and cannot carry out photosynthesis. They obtain their nutrients by absorbing them from their surroundings. Fungi can be saprophytic, parasitic, or symbiotic. Saprophytic fungi obtain their nutrients from dead organic matter. Parasitic fungi obtain their nutrients from living organisms. Symbiotic fungi form associations with other organisms, such as plants, to obtain nutrien...
+[... truncated, total length: 4871 chars]
+============================================================
+
+[Parse Error 61] Task: college_biology
+Question: Which is a characteristic unique to angiosperms?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Angiosperms are flowering plants. They are the most diverse group of plants, with over 250,000 known species. Angiosperms are characterized by the presence of flowers, fruits, and seeds. The flower is the reproductive structure of the angiosperm. It consists of four whorls of modified leaves: sepals, petals, stamens, and carpels. The fruit is the mature ovary of the flower. It contains one or more seeds. The seed is the mature ovule of the flower. It contains an embryo and a food suppl...
+[... truncated, total length: 4705 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 02:20:57 PM CET

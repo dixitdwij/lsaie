@@ -1,0 +1,113 @@
+Job started on nid007013 at Fri 19 Dec 2025 03:45:56 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_21/checkpoint-72...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 70.00% (70 correct, 30 wrong, 0 parse errors) in 520.7s
+Processing Task: professional_medicine...
+--> professional_medicine: 73.00% (73 correct, 27 wrong, 0 parse errors) in 805.0s
+Processing Task: anatomy...
+--> anatomy: 62.00% (62 correct, 38 wrong, 0 parse errors) in 554.2s
+Processing Task: medical_genetics...
+--> medical_genetics: 74.00% (74 correct, 24 wrong, 2 parse errors) in 667.9s
+Processing Task: college_medicine...
+--> college_medicine: 62.00% (62 correct, 37 wrong, 1 parse errors) in 719.5s
+Processing Task: college_biology...
+--> college_biology: 78.00% (78 correct, 21 wrong, 1 parse errors) in 589.3s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 70.00% (70✓ 30✗ 0⚠️  / 100)
+professional_medicine     : 73.00% (73✓ 27✗ 0⚠️  / 100)
+anatomy                   : 62.00% (62✓ 38✗ 0⚠️  / 100)
+medical_genetics          : 74.00% (74✓ 24✗ 2⚠️  / 100)
+college_medicine          : 62.00% (62✓ 37✗ 1⚠️  / 100)
+college_biology           : 78.00% (78✓ 21✗ 1⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 69.83%
+Total Correct             : 419/600 (69.83%)
+Total Wrong               : 177/600 (29.50%)
+Total Parse Errors        : 4/600 (0.67%)
+------------------------------------------------------------
+Total Evaluation Time     : 3856.7s
+Throughput                : 0.2 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (4 total)
+============================================================
+
+[Parse Error 1] Task: medical_genetics
+Question: Assuming Hardy-Weinberg equilibrium, the genoypte frequency of heterozygotes, if the frequency of th...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the Hardy-Weinberg equilibrium principle. It states that in a large, randomly mating population, allele and genotype frequencies remain constant from generation to generation.
+
+Step 2: Identify the given information. The frequency of the two alleles is 0.6 and 0.4. We need to find the frequency of heterozygotes.
+
+Step 3: Use the formula for the frequency of heterozygotes in Hardy-Weinberg equilibrium. The formula is: p^2 + 2pq + q^2 = 1, where p and q are the frequencies of th...
+[... truncated, total length: 3539 chars]
+============================================================
+
+[Parse Error 2] Task: medical_genetics
+Question: Which of the following is not a recognized complication of cystic fibrosis?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question. The question is asking which of the given options is not a recognized complication of cystic fibrosis.
+
+Step 2: Research cystic fibrosis and its complications. Cystic fibrosis is a genetic disorder that affects the lungs, pancreas, and other organs. It is characterized by the production of thick, sticky mucus that can clog airways and lead to infections.
+
+Step 3: Analyze each option. 
+
+A) Cancer of the oesophagus: This is a recognized complication of cystic fibro...
+[... truncated, total length: 5085 chars]
+============================================================
+
+[Parse Error 3] Task: college_medicine
+Question: All of the following are example of sensory, or neural, adaptation EXCEPT:
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the concept of sensory or neural adaptation.
+Sensory or neural adaptation refers to the process by which the nervous system reduces its responsiveness to a stimulus after repeated exposure to it. This means that the brain becomes less sensitive to the stimulus over time.
+
+Step 2: Analyze each option.
+A) After putting on a shirt, you eventually no longer feel the sensation of the fabric on your back. This is an example of sensory adaptation. The brain becomes less sensitive to ...
+[... truncated, total length: 1885 chars]
+============================================================
+
+[Parse Error 4] Task: college_biology
+Question: Which of the following is NOT a characteristic of introns?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question. The question is asking which characteristic of introns is NOT true.
+
+Step 2: Analyze each option.
+
+A) They occur only in eukaryotes. - This is true. Introns are found in eukaryotic cells, but not in prokaryotic cells.
+
+B) They represent noncoding regions. - This is true. Introns are non-coding regions of DNA.
+
+C) They are found interspersed with exons on a region of DNA that codes for a polypeptide chain. - This is true. Introns are interspersed with exons in the...
+[... truncated, total length: 1549 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 04:50:38 PM CET

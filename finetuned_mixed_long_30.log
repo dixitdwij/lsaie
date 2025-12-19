@@ -1,0 +1,511 @@
+Job started on nid007353 at Fri 19 Dec 2025 03:46:03 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_30/checkpoint-72...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 58.00% (58 correct, 34 wrong, 8 parse errors) in 638.0s
+Processing Task: professional_medicine...
+--> professional_medicine: 56.00% (56 correct, 20 wrong, 24 parse errors) in 1202.2s
+Processing Task: anatomy...
+--> anatomy: 56.00% (56 correct, 35 wrong, 9 parse errors) in 615.6s
+Processing Task: medical_genetics...
+--> medical_genetics: 71.00% (71 correct, 25 wrong, 4 parse errors) in 407.1s
+Processing Task: college_medicine...
+--> college_medicine: 65.00% (65 correct, 34 wrong, 1 parse errors) in 322.7s
+Processing Task: college_biology...
+--> college_biology: 64.00% (64 correct, 32 wrong, 4 parse errors) in 419.4s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 58.00% (58✓ 34✗ 8⚠️  / 100)
+professional_medicine     : 56.00% (56✓ 20✗ 24⚠️  / 100)
+anatomy                   : 56.00% (56✓ 35✗ 9⚠️  / 100)
+medical_genetics          : 71.00% (71✓ 25✗ 4⚠️  / 100)
+college_medicine          : 65.00% (65✓ 34✗ 1⚠️  / 100)
+college_biology           : 64.00% (64✓ 32✗ 4⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 61.67%
+Total Correct             : 370/600 (61.67%)
+Total Wrong               : 180/600 (30.00%)
+Total Parse Errors        : 50/600 (8.33%)
+------------------------------------------------------------
+Total Evaluation Time     : 3605.0s
+Throughput                : 0.2 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (50 total)
+============================================================
+
+[Parse Error 1] Task: clinical_knowledge
+Question: Which of the following is true of a lower motor neurone lesion in the arm?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Lower motor neurone lesions are characterized by flaccid paralysis, loss of reflexes, fasciculations, and muscle wasting. The reflexes are absent or diminished. The tone is reduced. The muscles are weak and wasted. The fasciculations are seen in the muscles supplied by the affected nerve. The fasciculations are involuntary twitchings of the muscle fibres. The fasciculations are seen in the muscles supplied by the affected nerve. The fasciculations are seen in the muscles supplied by th...
+[... truncated, total length: 5101 chars]
+============================================================
+
+[Parse Error 2] Task: clinical_knowledge
+Question: Which of the following is true about a thyroid swelling?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Thyroid swelling is a common clinical problem. It is important to know the characteristics of thyroid swelling to make a correct diagnosis. The thyroid gland is a bilobed structure located in the anterior neck. It is covered by the sternocleidomastoid muscle laterally and the cricoid cartilage medially. The thyroid gland is supplied by the superior thyroid artery and the inferior thyroid artery. The superior thyroid artery is a branch of the external carotid artery, while the inferior ...
+[... truncated, total length: 4957 chars]
+============================================================
+
+[Parse Error 3] Task: clinical_knowledge
+Question: Which of the following is true of hepatomegaly?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Hepatomegaly is an enlargement of the liver. It is a sign of liver disease. The liver is usually palpable in the right hypochondrium. The liver is usually resonant to percussion. The liver is not palpable in the left hypochondrium. The liver is not palpable in the epigastrium. The liver is not palpable in the right upper quadrant. The liver is not palpable in the left upper quadrant. The liver is not palpable in the right lower quadrant. The liver is not palpable in the left lower quad...
+[... truncated, total length: 4511 chars]
+============================================================
+
+[Parse Error 4] Task: clinical_knowledge
+Question: Once a prescribed unit of blood product has been obtained from the blood bank and is out of refriger...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The shelf life of blood products is limited. The shelf life of red blood cells is 42 days, white blood cells is 24 hours, and platelets is 5 days. The shelf life of plasma is 1 year. The shelf life of cryoprecipitate is 1 year. The shelf life of fresh frozen plasma is 1 year. The shelf life of granulocyte concentrate is 24 hours. The shelf life of cryopreserved plasma is 1 year. The shelf life of cryopreserved platelets is 1 year. The shelf life of cryopreserved granulocytes is 24 hour...
+[... truncated, total length: 3962 chars]
+============================================================
+
+[Parse Error 5] Task: clinical_knowledge
+Question: Which of the following is true of psoriatic arthropathy?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Psoriatic arthropathy is a chronic inflammatory arthritis that occurs in patients with psoriasis. It is a type of spondyloarthritis. It is a chronic inflammatory arthritis that occurs in patients with psoriasis. It is a type of spondyloarthritis. It is a chronic inflammatory arthritis that occurs in patients with psoriasis. It is a type of spondyloarthritis. It is a chronic inflammatory arthritis that occurs in patients with psoriasis. It is a type of spondyloarthritis. It is a chronic...
+[... truncated, total length: 5073 chars]
+============================================================
+
+[Parse Error 6] Task: clinical_knowledge
+Question: How often should a cannula be flushed?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The answer is B) Every 8 hours. This is because the cannula should be flushed every 8 hours to prevent clotting and maintain patency.
+============================================================
+
+[Parse Error 7] Task: clinical_knowledge
+Question: A fundamental cause of fatigue in high intensity exercise is:
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The ATP concentration in muscle cells is very low, and the muscle cell cannot store ATP. ATP is produced by the hydrolysis of phosphocreatine and by oxidative phosphorylation. The rate of ATP production is limited by the rate of oxidative phosphorylation. The rate of oxidative phosphorylation is limited by the rate of electron transport. The rate of electron transport is limited by the availability of oxygen. The rate of oxygen delivery to the muscle is limited by the rate of blood flo...
+[... truncated, total length: 5747 chars]
+============================================================
+
+[Parse Error 8] Task: clinical_knowledge
+Question: Why can't a patient talk if the cuff is inflated?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The cuff is inflated to measure blood pressure. It is inflated to a pressure that is higher than the systolic pressure. This pressure is high enough to compress the brachial artery and prevent blood flow through it. The cuff is inflated until the radial pulse is no longer palpable. The cuff is then deflated slowly. The pressure at which the radial pulse reappears is the systolic pressure. The pressure at which the radial pulse disappears is the diastolic pressure. The cuff is inflated ...
+[... truncated, total length: 5396 chars]
+============================================================
+
+[Parse Error 9] Task: professional_medicine
+Question: A 72-year-old woman with advanced ovarian cancer metastatic to the liver is brought to the physician...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of major depressive disorder and is currently depressed. She is also in pain, but her pain is not severe. She is not suicidal. She is not taking any medication that could cause depression. She is not taking any medication that could cause depression. She is not taking any medication that could cause depression. She is not taking any medication that could cause depression. She is not taking any medication that could cause depression. She is not taking any medic...
+[... truncated, total length: 5742 chars]
+============================================================
+
+[Parse Error 10] Task: professional_medicine
+Question: While you are on rounds at a local nursing facility, the nurse mentions that your patient, a 79-year...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of congestive heart failure, and she is taking digoxin. The most common cause of anorexia in patients with congestive heart failure is the accumulation of fluid in the peritoneal cavity, which can lead to a condition known as ascites. The presence of ascites can cause a feeling of fullness, which can lead to anorexia. The patient also has a history of weight loss, which is consistent with the presence of ascites. The presence of ascites can also lead to the de...
+[... truncated, total length: 4974 chars]
+============================================================
+
+[Parse Error 11] Task: professional_medicine
+Question: A 32-year-old male presents to the office with the complaint of pain in his right shoulder for the p...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The supraspinatus muscle is a common site for tendonitis and is often associated with shoulder pain. The supraspinatus muscle is located in the supraspinous fossa of the scapula and is responsible for abduction of the arm. The greater tubercle of the humerus is the site of attachment of the supraspinatus tendon. Painful abduction of the arm is a classic sign of supraspinatus tendonitis. The supraspinatus muscle is innervated by the suprascapular nerve, which is a branch of the dorsal s...
+[... truncated, total length: 4523 chars]
+============================================================
+
+[Parse Error 12] Task: professional_medicine
+Question: A 23-year-old woman comes to the physician for genetic counseling prior to conception. Her brother a...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Duchenne muscular dystrophy (DMD) is an X-linked recessive disorder. The patient's brother and maternal uncle had DMD and died at the ages of 28 and 17 years, respectively. The patient's mother has a serum muscle creatine kinase concentration of 300 U/L. The patient's serum muscle creatine kinase concentration is 120 U/L. The patient's maternal uncle had DMD, which means that the patient's mother is a carrier of the disease. The patient's maternal uncle had DMD, which means that the pa...
+[... truncated, total length: 4637 chars]
+============================================================
+
+[Parse Error 13] Task: professional_medicine
+Question: A 3-year-old white girl is brought to the office by her parents for a follow-up visit 48 hours after...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The most appropriate step at this time is to repeat the PPD skin test. This is because the PPD test is not a reliable test for latent tuberculosis infection in children. The test is not reliable in children under the age of 5 years. The test is also not reliable in children who have had a previous PPD test. The test is also not reliable in children who have had a previous BCG vaccination. The test is also not reliable in children who have had a previous exposure to tuberculosis. The te...
+[... truncated, total length: 5251 chars]
+============================================================
+
+[Parse Error 14] Task: professional_medicine
+Question: A 35-year-old man comes to the office for follow-up of sarcoidosis. His only new complaint is pain i...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has been on glucocorticoid therapy for 6 months. Glucocorticoids can cause avascular necrosis of the femoral head. The patient has pain in his legs that increases with weight-bearing. The patient has a normal neurologic examination. The patient has a normal dorsalis pedis pulse. The patient has a normal active and passive range of motion of the left hip. The patient has bilateral basilar crackles on auscultation of the chest. The patient has a normal vital signs. The patien...
+[... truncated, total length: 5145 chars]
+============================================================
+
+[Parse Error 15] Task: professional_medicine
+Question: A 37-year-old woman with AIDS comes to the physician because of a 1-month history of progressive dia...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: AIDS patients are at high risk for opportunistic infections. Cryptosporidiosis is a common cause of diarrhea in AIDS patients. Cryptosporidium parvum is a protozoan that causes diarrhea in AIDS patients. It is a common cause of diarrhea in AIDS patients. Cryptosporidiosis is a common cause of diarrhea in AIDS patients. Cryptosporidium parvum is a protozoan that causes diarrhea in AIDS patients. It is a common cause of diarrhea in AIDS patients. Cryptosporidium parvum is a protozoan tha...
+[... truncated, total length: 4860 chars]
+============================================================
+
+[Parse Error 16] Task: professional_medicine
+Question: A 77-year-old female presents to the office for evaluation of a syncopal event that occurred while s...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The most common cause of syncope in the elderly is aortic stenosis. The murmur is best heard at the right upper sternal border and radiates into the neck. The murmur is typically harsh and crescendo-decrescendo in quality. The murmur is best heard with the patient in the left lateral decubitus position. The murmur is associated with a palpable thrill and a diastolic murmur (Austin Flint murmur) that is best heard at the apex. The murmur is associated with a widened pulse pressure and a...
+[... truncated, total length: 6362 chars]
+============================================================
+
+[Parse Error 17] Task: professional_medicine
+Question: Three weeks ago a 45-year-old man was admitted to the hospital because of frostbite of both feet. He...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has developed cellulitis in the midfoot. This is a complication of frostbite. The necrotic toes should be debrided. The necrotic tissue should be removed to prevent further infection. The necrotic tissue is a nidus for infection. The necrotic tissue should be removed to prevent further infection. The necrotic tissue is a nidus for infection. The necrotic tissue should be removed to prevent further infection. The necrotic tissue is a nidus for infection. The necrotic tissue ...
+[... truncated, total length: 5052 chars]
+============================================================
+
+[Parse Error 18] Task: professional_medicine
+Question: A 35-year-old man comes to the office because of 1-week history of mid low back pain that radiates d...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a 1-week history of low back pain that radiates down his right leg. The pain began after lifting a heavy box. The pain is worse with movement and is relieved by rest. The pain is worse at night and is relieved by lying down. The pain is worse with sitting and is relieved by standing. The pain is worse with bending forward and is relieved by bending backward. The pain is worse with coughing and is relieved by coughing. The pain is worse with sneezing and is relieved by s...
+[... truncated, total length: 5073 chars]
+============================================================
+
+[Parse Error 19] Task: professional_medicine
+Question: A 22-year-old woman comes to the physician in October for a follow-up examination. She feels well. S...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient is a 22-year-old woman with a 2-year history of type 1 diabetes mellitus. She has a normal Pap smear 3 months ago and saw her ophthalmologist 6 months ago. She is 168 cm (5 ft 6 in) tall and weighs 57 kg (125 lb); BMI is 20 kg/m2 . Her hemoglobin A1c is 6.2%, and fingerstick blood glucose concentration is 118 mg/dL. She has a family history of breast cancer. The patient is at low risk for breast cancer because she has no personal history of breast cancer and no family histo...
+[... truncated, total length: 4971 chars]
+============================================================
+
+[Parse Error 20] Task: professional_medicine
+Question: A 46-year-old man with Marfan syndrome, aortic insufficiency, and mitral regurgitation comes to the ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Marfan syndrome is a genetic disorder of the connective tissue that affects the skeleton, eyes, heart, and blood vessels. The most common cardiovascular manifestation is aortic dilatation and dissection. The aortic root is the most common site of dissection. The pain is tearing in quality and radiates to the neck. The pain is often described as the worst pain of the patient's life. The pain is usually substernal but can be anywhere along the chest wall. The pain is often associated wit...
+[... truncated, total length: 4771 chars]
+============================================================
+
+[Parse Error 21] Task: professional_medicine
+Question: A 73-year-old woman comes to the physician because of a 2-month history of diffuse weakness and ting...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a 2-month history of diffuse weakness and tingling of her arms and legs. The neurologic examination shows weakness of the extensor and flexor muscles of the lower extremities. Knee and ankle deep tendon reflexes are exaggerated. Sensation to vibration and position is decreased in all extremities, but the decrease is more prominent in the lower extremities than in the upper extremities. This patient most likely has a deficiency of vitamin B12 (cyanocobalamin). Vitamin B1...
+[... truncated, total length: 4831 chars]
+============================================================
+
+[Parse Error 22] Task: professional_medicine
+Question: A phase 2, multicenter trial was conducted to determine the efficacy of a new vaccine for prevention...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The most accurate rationale for questioning the validity of efficacy analysis of the HIV vaccine among the African American study subjects is that the study was not blinded. This is because the study was not blinded, which means that the researchers and participants knew who received the vaccine and who received the placebo. This can lead to bias in the results, as the researchers and participants may have had different expectations about the outcome of the study. This is known as a Ty...
+[... truncated, total length: 5481 chars]
+============================================================
+
+[Parse Error 23] Task: professional_medicine
+Question: A 22-year-old man comes to the physician for a routine health maintenance examination. He feels well...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The most common cause of a scrotal mass in a young adult is a hydrocele. Hydroceles are usually painless and transilluminate. The mass is usually unilateral and is often associated with a varicocele. The mass is usually located in the upper pole of the testis and is often associated with a varicocele. The mass is usually soft and nontender. The mass is usually unilateral. The mass is usually located in the upper pole of the testis. The mass is usually associated with a varicocele. The ...
+[... truncated, total length: 4555 chars]
+============================================================
+
+[Parse Error 24] Task: professional_medicine
+Question: A 6-month-old male Hispanic infant is brought to the office by his parents because of intermittent s...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The most appropriate answer is C. Herniorrhaphy should be scheduled at the earliest convenient time. The most common cause of scrotal swelling in infants is an inguinal hernia. The incidence of inguinal hernia in infants is 2-3% and is more common in premature infants. The incidence of inguinal hernia in premature infants is 10-15%. The incidence of inguinal hernia in infants is higher in males than in females. The incidence of inguinal hernia in infants is higher in premature infants ...
+[... truncated, total length: 5077 chars]
+============================================================
+
+[Parse Error 25] Task: professional_medicine
+Question: A 67-year-old woman comes to the physician because of dizziness for 6 weeks. When she stands up sudd...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has orthostatic hypotension, which is defined as a decrease in systolic blood pressure of 20 mm Hg or more or a decrease in diastolic blood pressure of 10 mm Hg or more when a person stands up. The most common cause of orthostatic hypotension is a decrease in cardiac output, which can be caused by a decrease in preload, afterload, or contractility. The patient has a history of hypertension and type 2 diabetes mellitus, which can cause a decrease in cardiac output. The patie...
+[... truncated, total length: 4912 chars]
+============================================================
+
+[Parse Error 26] Task: professional_medicine
+Question: A 52-year-old man is admitted to the hospital because of severe dyspnea and cough productive of tena...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of sandblasting and smoking, which are risk factors for chronic bronchitis and emphysema. The patient has a 15-year history of sandblasting, which is a risk factor for chronic bronchitis and emphysema. The patient has a 30-year history of smoking, which is a risk factor for chronic bronchitis and emphysema. The patient has a 15-year history of sandblasting, which is a risk factor for chronic bronchitis and emphysema. The patient has a 30-year history of smokin...
+[... truncated, total length: 4173 chars]
+============================================================
+
+[Parse Error 27] Task: professional_medicine
+Question: A healthy 4-year-old girl is brought for a well-child examination. A grade 2/6 systolic ejection mur...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The most common cause of a mid-diastolic murmur in a child is mitral valve prolapse. The murmur is usually heard best in the lower left sternal border and is often accompanied by a click. The click is due to the prolapse of the mitral valve into the left atrium. The murmur is best heard when the patient is in the left lateral decubitus position. The murmur is usually soft and is best heard in the lower left sternal border. The murmur is often accompanied by a click. The click is due to...
+[... truncated, total length: 4717 chars]
+============================================================
+
+[Parse Error 28] Task: professional_medicine
+Question: A 36-year-old man comes to the office because of headaches that began 2 weeks ago. The headaches are...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a new onset of headaches that are present when he awakens in the morning and are relieved with over-the-counter analgesics. The headaches are moderately severe. The physical examination is normal except for blurring of the optic disc margins bilaterally. The patient has no prior history of headaches. The patient was recently promoted to an upper-level managerial position in his accounting firm about 8 months ago, which necessitated relocating. The patient has no other s...
+[... truncated, total length: 5484 chars]
+============================================================
+
+[Parse Error 29] Task: professional_medicine
+Question: A 15-year-old girl comes to the physician because of a 3-month history of acne. Breast and pubic hai...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Acne is a common skin disease that affects 80% of adolescents. It is a multifactorial disease that involves the pilosebaceous unit. The pilosebaceous unit consists of a hair follicle, sebaceous gland, and a duct that connects the two. The sebaceous gland produces sebum, which is a mixture of lipids, including cholesterol, cholesterol esters, triglycerides, and free fatty acids. Sebum is secreted into the duct of the sebaceous gland and then into the hair follicle. The pilosebaceous uni...
+[... truncated, total length: 4575 chars]
+============================================================
+
+[Parse Error 30] Task: professional_medicine
+Question: A 19-year-old Asian female college student comes to the university health center because of a 1-week...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The most common cause of sinusitis in young adults is viral, and the most common viral cause is rhinovirus. The patient's symptoms of nasal stuffiness, occasional clear rhinorrhea, and a mild sore throat are consistent with a viral upper respiratory infection. The presence of a fever, which is not mentioned in the question, would be more consistent with a bacterial cause of sinusitis. However, the question states that the patient has not taken her temperature, so we cannot assume that ...
+[... truncated, total length: 5349 chars]
+============================================================
+
+[Parse Error 31] Task: professional_medicine
+Question: A 62-year-old man comes to the physician because of a 2-month history of progressive fatigue and ank...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of myocardial infarction, shortness of breath, and ankle swelling. He has a 3/6 S3 gallop, which is a sign of left ventricular failure. The presence of jugular venous pulsations and bilateral pulmonary crackles suggests right ventricular failure. The most likely cause of right ventricular failure is left ventricular failure. The most common cause of left ventricular failure is coronary artery disease. The patient has a history of myocardial infarction and is a...
+[... truncated, total length: 6000 chars]
+============================================================
+
+[Parse Error 32] Task: professional_medicine
+Question: A 47-year-old woman comes to the physician because of persistent nonproductive cough for 6 weeks. Sh...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a nonproductive cough without fever or weight loss. She has hypertension treated with enalapril. Enalapril is an angiotensin-converting enzyme (ACE) inhibitor. ACE inhibitors block the conversion of angiotensin I to angiotensin II. Angiotensin II is a potent vasoconstrictor that increases blood pressure. Angiotensin II also stimulates the release of aldosterone from the adrenal cortex, which increases sodium reabsorption in the renal tubules and increases blood pressure...
+[... truncated, total length: 5703 chars]
+============================================================
+
+[Parse Error 33] Task: anatomy
+Question: In relation to the rib, the corresponding intercostal nerve lies
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The intercostal nerves are the sensory nerves of the thoracic wall. They are derived from the ventral rami of the thoracic spinal nerves. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the ...
+[... truncated, total length: 5292 chars]
+============================================================
+
+[Parse Error 34] Task: anatomy
+Question: Food is prevented from entering the larynx during the pharyngeal phase of swallowing by
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The pharyngeal phase of swallowing is initiated by the voluntary contraction of the pharyngeal muscles. The pharynx is a muscular tube that extends from the base of the skull to the level of the sixth cervical vertebra. The pharynx is divided into three parts: the nasopharynx, the oropharynx, and the laryngopharynx. The laryngopharynx is the lowest part of the pharynx and is continuous with the larynx. The larynx is a cartilaginous structure that is located in the anterior neck. The la...
+[... truncated, total length: 4842 chars]
+============================================================
+
+[Parse Error 35] Task: anatomy
+Question: The physician directs the medical assistant to complete a request form for an X-ray study of the fib...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The fibula is a bone in the lower leg. It is located on the lateral side of the tibia. The fibula is not a part of the thigh, heel, or toes. Therefore, the correct answer is B) Lower leg.
+============================================================
+
+[Parse Error 36] Task: anatomy
+Question: Which of the following muscles are derived from the first brachial arch?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The first branchial arch gives rise to the muscles of mastication, the anterior belly of the digastric, the mylohyoid, the anterior belly of the digastric, the stylohyoid, the stapedius, the tensor tympani, the tensor veli palatini, the levator veli palatini, the palatoglossus, the palatopharyngeus, the pharyngeal constrictors, the cricothyroid, the thyrohyoid, the stylohyoid, the stapedius, the tensor tympani, the levator veli palatini, the palatoglossus, the palatopharyngeus, the pha...
+[... truncated, total length: 3102 chars]
+============================================================
+
+[Parse Error 37] Task: anatomy
+Question: In the spinal cord, motor neuron cell bodies are located in
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The spinal cord is divided into 31 segments, each of which gives rise to a pair of spinal nerves. The spinal cord is also divided into 31 segments, each of which gives rise to a pair of spinal nerves. The spinal cord is also divided into 31 segments, each of which gives rise to a pair of spinal nerves. The spinal cord is also divided into 31 segments, each of which gives rise to a pair of spinal nerves. The spinal cord is also divided into 31 segments, each of which gives rise to a pai...
+[... truncated, total length: 4394 chars]
+============================================================
+
+[Parse Error 38] Task: anatomy
+Question: When you examine a patient who has suffered an unfavourable fracture of the body of the mandible, yo...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The digastric muscle is a muscle of the face. It is a compound muscle, having two bellies, the anterior and the posterior. The anterior belly arises from the mastoid process and the posterior belly from the styloid process. The two bellies are connected by a tendinous midline raphe. The digastric muscle is innervated by the facial nerve (CN VII). The digastric muscle is a depressor of the mandible. The digastric muscle is a muscle of mastication. The digastric muscle is a muscle of fac...
+[... truncated, total length: 3977 chars]
+============================================================
+
+[Parse Error 39] Task: anatomy
+Question: When an emergency opening into the airway is required, the cricothyroid membrane should be pierced i...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The cricothyroid membrane is the most accessible and safest site for emergency airway opening. It is located between the thyroid cartilage and the cricoid cartilage. It is the most accessible site for emergency airway opening. It is the most accessible site for emergency airway opening. It is the most accessible site for emergency airway opening. It is the most accessible site for emergency airway opening. It is the most accessible site for emergency airway opening. It is the most acce...
+[... truncated, total length: 5664 chars]
+============================================================
+
+[Parse Error 40] Task: anatomy
+Question: Which of one of the following statements about the postnatal growth of the maxilla is correct?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The maxilla is a paired bone that forms the upper jaw. It is a flat bone that is located in the middle of the face. The maxilla is a very important bone because it supports the upper teeth and helps to form the shape of the face.
+
+The maxilla is a very complex bone that has many different parts. The maxilla is made up of several different bones that have fused together. These bones are the premaxilla, the maxilla proper, and the palatine bone.
+
+The maxilla is a very important bone beca...
+[... truncated, total length: 4854 chars]
+============================================================
+
+[Parse Error 41] Task: anatomy
+Question: In a patient with a normal healthy mouth, you would expect the mucosa covering the alveolar process ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The mucosa covering the alveolar process supporting the mandibular teeth is called the gingiva. It is a specialized type of mucosa that is red in colour and is covered by a layer of stratified squamous epithelium. The gingiva is divided into two parts: the free gingiva and the attached gingiva. The free gingiva is the part of the gingiva that is not attached to the alveolar process, while the attached gingiva is the part of the gingiva that is attached to the alveolar process. The muco...
+[... truncated, total length: 4971 chars]
+============================================================
+
+[Parse Error 42] Task: medical_genetics
+Question: In a Robertsonian translocation fusion occurs at the:
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Robertsonian translocation is a type of chromosomal rearrangement in which a long arm of one chromosome fuses with a long arm of another chromosome. This results in a single chromosome with two centromeres. The centromeres are the regions of the chromosome where the spindle fibers attach during cell division. The centromeres are located in the middle of the chromosome and are not at the ends. Therefore, the correct answer is B) centromeres.
+============================================================
+
+[Parse Error 43] Task: medical_genetics
+Question: With which of the following relatives is an individual most likely to share a common HLA haplotype?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: HLA haplotypes are inherited in a Mendelian fashion. The most common HLA haplotypes are inherited from the mother. The most common HLA haplotypes are inherited from the mother. The most common HLA haplotypes are inherited from the mother. The most common HLA haplotypes are inherited from the mother. The most common HLA haplotypes are inherited from the mother. The most common HLA haplotypes are inherited from the mother. The most common HLA haplotypes are inherited from the mother. The...
+[... truncated, total length: 5766 chars]
+============================================================
+
+[Parse Error 44] Task: medical_genetics
+Question: Consanguinity shows a strong association with which pattern of inheritance?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Consanguinity is the marriage between two people who are closely related genetically. This can increase the chances of a child inheriting two copies of a recessive gene, which can lead to genetic disorders. Autosomal recessive disorders are more common in children born to parents who are closely related, such as cousins. Therefore, the correct answer is B) Autosomal recessive.
+============================================================
+
+[Parse Error 45] Task: medical_genetics
+Question: In genome-wide association studies, known SNPs explain ______ of the variation in body mass index de...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Genome-wide association studies have identified many SNPs associated with body mass index (BMI). However, the heritability of BMI is greater than 50% from twin and family studies. This suggests that there are many more genetic variants associated with BMI that have not yet been identified. The answer is B) less than 1%.
+============================================================
+
+[Parse Error 46] Task: college_medicine
+Question: David is a nationally ranked cellist who recently accepted a scholarship to a major college to perfo...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The question is asking for the best description of David. The options are as follows:
+
+A) Low self-esteem, strong self-efficacy, internal locus of control
+B) High self-esteem, strong self-efficacy, internal locus of control
+C) Low self-esteem, strong self-efficacy, external locus of control
+D) Low self-esteem, low self-efficacy, internal locus of control
+
+Step-by-step analysis: David is a perfectionist, which means he has high standards for himself. He is hard on himself when he cannot...
+[... truncated, total length: 4845 chars]
+============================================================
+
+[Parse Error 47] Task: college_biology
+Question: Brood parasites such as the cuckoo successfully trick other species of birds into rearing their youn...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The question is about the evolution of brood parasitism in birds. The answer is not about the cuckoo's strategy but about the host bird's response to the cuckoo's strategy. The answer is not about the cuckoo's fitness but about the host bird's fitness. The answer is not about the host bird's response to the cuckoo's strategy but about the host bird's response to the cuckoo's strategy in terms of its fitness. The answer is not about the host bird's response to the cuckoo's strategy in t...
+[... truncated, total length: 4347 chars]
+============================================================
+
+[Parse Error 48] Task: college_biology
+Question: Cell motility, as viewed in a cultured fibroblast, encompasses all of the following EXCEPT
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Cell motility is a complex process that involves the coordinated movement of cells. It is essential for various cellular functions, such as cell migration, cell division, and tissue repair. Cell motility is regulated by a variety of signaling pathways and cytoskeletal proteins. The cytoskeleton is a network of filaments and tubules that provides structural support and mechanical force to cells. The cytoskeleton is composed of three main types of filaments: microfilaments, intermediate ...
+[... truncated, total length: 5175 chars]
+============================================================
+
+[Parse Error 49] Task: college_biology
+Question: Which of the following statements concerning a sarcomere of a striated muscle (such as skeletal musc...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The sarcomere is the basic contractile unit of striated muscle. It is the distance between two adjacent Z lines. The sarcomere is composed of two types of filaments: thick filaments and thin filaments. The thick filaments are composed of myosin molecules, while the thin filaments are composed of actin, troponin, and tropomyosin. The thick and thin filaments overlap in the center of the sarcomere, forming the H zone. The H zone is the region of the sarcomere where the thick and thin fil...
+[... truncated, total length: 4665 chars]
+============================================================
+
+[Parse Error 50] Task: college_biology
+Question: Monoclonal antisera are distinguished from polyclonal antisera in which of the following ways?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many different B cells. Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many different B cells. Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many different B cells. Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many d...
+[... truncated, total length: 5207 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 04:46:34 PM CET

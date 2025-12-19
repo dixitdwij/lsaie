@@ -1,0 +1,178 @@
+Job started on nid007011 at Fri 19 Dec 2025 03:45:58 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_19/checkpoint-72...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 70.00% (70 correct, 29 wrong, 1 parse errors) in 561.0s
+Processing Task: professional_medicine...
+--> professional_medicine: 67.00% (67 correct, 33 wrong, 0 parse errors) in 807.0s
+Processing Task: anatomy...
+--> anatomy: 57.00% (57 correct, 41 wrong, 2 parse errors) in 630.2s
+Processing Task: medical_genetics...
+--> medical_genetics: 69.00% (69 correct, 29 wrong, 2 parse errors) in 578.4s
+Processing Task: college_medicine...
+--> college_medicine: 64.00% (64 correct, 33 wrong, 3 parse errors) in 762.6s
+Processing Task: college_biology...
+--> college_biology: 71.00% (71 correct, 29 wrong, 0 parse errors) in 641.4s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 70.00% (70✓ 29✗ 1⚠️  / 100)
+professional_medicine     : 67.00% (67✓ 33✗ 0⚠️  / 100)
+anatomy                   : 57.00% (57✓ 41✗ 2⚠️  / 100)
+medical_genetics          : 69.00% (69✓ 29✗ 2⚠️  / 100)
+college_medicine          : 64.00% (64✓ 33✗ 3⚠️  / 100)
+college_biology           : 71.00% (71✓ 29✗ 0⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 66.33%
+Total Correct             : 398/600 (66.33%)
+Total Wrong               : 194/600 (32.33%)
+Total Parse Errors        : 8/600 (1.33%)
+------------------------------------------------------------
+Total Evaluation Time     : 3980.6s
+Throughput                : 0.2 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (8 total)
+============================================================
+
+[Parse Error 1] Task: clinical_knowledge
+Question: Which of the following statements is false?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the options.
+- A) Phosphofructokinase is the rate limiting enzyme in glycolysis.
+- B) Phosphorylase activity is higher in Type II fibres than in Type I fibres.
+- C) Endurance training increases the amount of TCA cycle enzymes in muscle.
+- D) Oxygen is consumed in the TCA cycle.
+
+Step 2: Analyze each option.
+- A) Phosphofructokinase is indeed the rate limiting enzyme in glycolysis. This is a well-known fact in biochemistry.
+- B) Phosphorylase activity is higher in Type II fibre...
+[... truncated, total length: 1712 chars]
+============================================================
+
+[Parse Error 2] Task: anatomy
+Question: The mucosa of the upper larynx is innervated by the
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is asking about the innervation of the mucosa of the upper larynx. This means we need to know which nerve supplies the sensory information to this area.
+
+Step 2: Recall relevant anatomy
+The larynx is innervated by the vagus nerve (cranial nerve X). The vagus nerve has both sensory and motor components.
+
+Step 3: Identify the relevant nerves
+- The internal laryngeal nerve is a branch of the vagus nerve that supplies the mucosa of the upper larynx.
+- The...
+[... truncated, total length: 2172 chars]
+============================================================
+
+[Parse Error 3] Task: anatomy
+Question: Parasympathetic preganglionic nerves leave the central nervous system with the
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Identify the question. The question is asking about the nerves that carry parasympathetic preganglionic nerves from the central nervous system.
+
+Step 2: Understand the options. The options are the cranial nerves: third (oculomotor), fourth (trochlear), fifth (trigeminal), and sixth (abducens).
+
+Step 3: Recall the anatomy. The parasympathetic nervous system is part of the autonomic nervous system. The parasympathetic preganglionic nerves originate from the brainstem and sacral spinal cord...
+[... truncated, total length: 1966 chars]
+============================================================
+
+[Parse Error 4] Task: medical_genetics
+Question: Male to male transmission is a key feature of which pattern of inheritance?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question. The question is asking about the pattern of inheritance where male to male transmission is a key feature.
+
+Step 2: Review the options. The options are:
+A) Autosomal dominant
+B) Autosomal recessive
+C) X-linked dominant
+D) X-linked recessive
+
+Step 3: Analyze each option. 
+- Autosomal dominant: This pattern of inheritance means that a single copy of the gene is enough to cause the trait. It can be passed from either parent to their child. However, it does not specif...
+[... truncated, total length: 1403 chars]
+============================================================
+
+[Parse Error 5] Task: medical_genetics
+Question: Which of the following diagnostic techniques is of no value for the diagnosis of neural tube defects...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question. The question is asking which diagnostic technique is of no value for the diagnosis of neural tube defects.
+
+Step 2: Analyze each option.
+
+A) Amniocentesis: This is a procedure where a small amount of amniotic fluid is removed from the uterus. It can be used to diagnose chromosomal abnormalities, neural tube defects, and other genetic disorders. It is a valuable diagnostic technique.
+
+B) Chorion villus sampling (CVS): This is a prenatal test where a small sample o...
+[... truncated, total length: 1841 chars]
+============================================================
+
+[Parse Error 6] Task: college_medicine
+Question: A scientist carrying out experiments on hearing aids fits 30 mice that were genetically modified to ...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the concept of absolute threshold for hearing.
+The absolute threshold for hearing is the minimum intensity of a sound that can be detected by the human ear. In this case, it's the minimum power level at which the mice can hear the bell.
+
+Step 2: Analyze the given data.
+The data provided shows the number of mice that pressed the lever at different power levels. 
+
+- At 80% power, 20 mice pressed the lever.
+- At 70% power, 15 mice pressed the lever.
+- At 60% power, 10 mice presse...
+[... truncated, total length: 4135 chars]
+============================================================
+
+[Parse Error 7] Task: college_medicine
+Question: While working on a scene for an action movie, a sound technician is given the task of changing the f...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the Doppler Effect
+The Doppler Effect is a phenomenon that occurs when the source of waves (in this case, the gunshot) and the observer (the camera) are moving relative to each other. The frequency of the waves as perceived by the observer is different from the frequency of the waves as emitted by the source.
+
+Step 2: Calculate the relative speed between the source and the observer
+The car is traveling at 108 km/h and the camera is traveling at 72 km/h in the same direction. S...
+[... truncated, total length: 2937 chars]
+============================================================
+
+[Parse Error 8] Task: college_medicine
+Question: All of the following are example of sensory, or neural, adaptation EXCEPT:
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the concept of sensory or neural adaptation.
+Sensory or neural adaptation refers to the process by which the nervous system adjusts to a constant stimulus. This means that over time, the brain becomes less responsive to a stimulus that is constant.
+
+Step 2: Analyze each option.
+A) After putting on a shirt, you eventually no longer feel the sensation of the fabric on your back. This is an example of sensory adaptation. The brain adjusts to the constant sensation of the fabric o...
+[... truncated, total length: 1629 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 04:52:44 PM CET

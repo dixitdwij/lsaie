@@ -1,0 +1,336 @@
+Job started on nid006834 at Fri 19 Dec 2025 01:01:21 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_8/checkpoint-72...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 63.00% (63 correct, 35 wrong, 2 parse errors) in 426.8s
+Processing Task: professional_medicine...
+--> professional_medicine: 66.00% (66 correct, 23 wrong, 11 parse errors) in 942.6s
+Processing Task: anatomy...
+--> anatomy: 56.00% (56 correct, 40 wrong, 4 parse errors) in 521.3s
+Processing Task: medical_genetics...
+--> medical_genetics: 69.00% (69 correct, 28 wrong, 3 parse errors) in 339.3s
+Processing Task: college_medicine...
+--> college_medicine: 61.00% (61 correct, 34 wrong, 5 parse errors) in 593.6s
+Processing Task: college_biology...
+--> college_biology: 65.00% (65 correct, 31 wrong, 4 parse errors) in 415.2s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 63.00% (63✓ 35✗ 2⚠️  / 100)
+professional_medicine     : 66.00% (66✓ 23✗ 11⚠️  / 100)
+anatomy                   : 56.00% (56✓ 40✗ 4⚠️  / 100)
+medical_genetics          : 69.00% (69✓ 28✗ 3⚠️  / 100)
+college_medicine          : 61.00% (61✓ 34✗ 5⚠️  / 100)
+college_biology           : 65.00% (65✓ 31✗ 4⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 63.33%
+Total Correct             : 380/600 (63.33%)
+Total Wrong               : 191/600 (31.83%)
+Total Parse Errors        : 29/600 (4.83%)
+------------------------------------------------------------
+Total Evaluation Time     : 3238.8s
+Throughput                : 0.2 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (29 total)
+============================================================
+
+[Parse Error 1] Task: clinical_knowledge
+Question: Which of the following is true of headache?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Tension headaches are the most common type of headache. They are usually bilateral, non-throbbing, and mild to moderate in intensity. They are not associated with nausea or vomiting. They are not associated with neck stiffness. They are not associated with photophobia or phonophobia. They are not associated with visual disturbances. They are not associated with neurological deficits. They are not associated with fever. They are not associated with weight loss. They are not associated w...
+[... truncated, total length: 5665 chars]
+============================================================
+
+[Parse Error 2] Task: clinical_knowledge
+Question: Why can't a patient talk if the cuff is inflated?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The cuff is inflated to measure blood pressure. It is inflated to a pressure that is higher than the systolic pressure. This pressure is high enough to compress the brachial artery and prevent blood flow through it. The cuff is inflated until the radial pulse is no longer palpable. The cuff is then deflated slowly. The pressure at which the radial pulse reappears is the systolic pressure. The pressure at which the radial pulse disappears is the diastolic pressure. The cuff is inflated ...
+[... truncated, total length: 5396 chars]
+============================================================
+
+[Parse Error 3] Task: professional_medicine
+Question: A 35-year-old man comes to the office for follow-up of sarcoidosis. His only new complaint is pain i...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has been on glucocorticoid therapy for 6 months, which can cause avascular necrosis of the femoral head. The pain is worse with weight-bearing, which is consistent with avascular necrosis. The patient is thin, which is also consistent with avascular necrosis. The hip pain is present with both active and passive range of motion, which is consistent with avascular necrosis. The dorsalis pedis pulse is intact, which is not consistent with avascular necrosis. The patient has no...
+[... truncated, total length: 5415 chars]
+============================================================
+
+[Parse Error 4] Task: professional_medicine
+Question: A 37-year-old woman with AIDS comes to the physician because of a 1-month history of progressive dia...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: AIDS patients are at high risk for opportunistic infections. Cryptosporidiosis is a common cause of diarrhea in AIDS patients. Cryptosporidium parvum is a protozoan parasite that causes diarrhea in immunocompromised patients. It is a major cause of diarrhea in AIDS patients. Cryptosporidiosis is a common cause of diarrhea in AIDS patients. Cryptosporidium parvum is a protozoan parasite that causes diarrhea in immunocompromised patients. It is a major cause of diarrhea in AIDS patients....
+[... truncated, total length: 5083 chars]
+============================================================
+
+[Parse Error 5] Task: professional_medicine
+Question: A 73-year-old woman comes to the physician because of a 2-month history of diffuse weakness and ting...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a 2-month history of diffuse weakness and tingling of her arms and legs. The neurologic examination shows weakness of the extensor and flexor muscles of the lower extremities. Knee and ankle deep tendon reflexes are exaggerated. Sensation to vibration and position is decreased in all extremities, but the decrease is more prominent in the lower extremities than in the upper extremities. This suggests a peripheral neuropathy. Vitamin B12 deficiency is a common cause of pe...
+[... truncated, total length: 5712 chars]
+============================================================
+
+[Parse Error 6] Task: professional_medicine
+Question: A 67-year-old woman comes to the physician because of dizziness for 6 weeks. When she stands up sudd...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has orthostatic hypotension, which is defined as a fall in systolic blood pressure of at least 20 mm Hg or a fall in diastolic blood pressure of at least 10 mm Hg when a person stands up. The most common cause of orthostatic hypotension is a decrease in cardiac output, which can be caused by a decrease in preload, afterload, or contractility. The patient has a history of hypertension and is taking a β-adrenergic blocking agent, which can decrease cardiac output. The patient...
+[... truncated, total length: 4949 chars]
+============================================================
+
+[Parse Error 7] Task: professional_medicine
+Question: A 52-year-old man is admitted to the hospital because of severe dyspnea and cough productive of tena...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of sandblasting, which is a risk factor for silicosis. He has a 15-year history of smoking, which is a risk factor for chronic obstructive pulmonary disease (COPD). He has a history of dyspnea and cough productive of tenacious, brownish-yellow sputum for the past 3 weeks. He has a BMI of 21 kg/m2, which is normal. He has clubbed fingers, which is a sign of chronic lung disease. He has an S4, which is a sign of right ventricular failure. He has an increased ant...
+[... truncated, total length: 4441 chars]
+============================================================
+
+[Parse Error 8] Task: professional_medicine
+Question: A 68-year-old man is in the hospital because he requires mechanical ventilation for an exacerbation ...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a pneumothorax on the right side, which has been drained by a chest tube. The air leak has stopped, but the patient has become restless and combative. This could be due to hypoxia, hypercapnia, or pain. The patient has diminished breath sounds on the right side, tachycardia, and a normal blood pressure. The portable x-ray of the chest will show if the pneumothorax has resolved or if there is a persistent pneumothorax. If the pneumothorax has resolved, the patient's symp...
+[... truncated, total length: 4691 chars]
+============================================================
+
+[Parse Error 9] Task: professional_medicine
+Question: A 75-year-old woman comes to the office because she has band-like, burning pain in her right upper a...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has band-like, burning pain in the right upper abdomen, which is a classic symptom of herpes zoster. The pain is often described as burning, stabbing, or shooting, and it is usually unilateral. The pain is often accompanied by other symptoms such as fever, chills, and malaise. The pain is usually localized to the area of the skin where the rash will appear. The pain is often severe and can be debilitating. The pain is usually worse at night and can be triggered by touch, mo...
+[... truncated, total length: 4766 chars]
+============================================================
+
+[Parse Error 10] Task: professional_medicine
+Question: A 15-year-old girl comes to the physician because of a 3-month history of acne. Breast and pubic hai...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Acne is a common skin condition that affects millions of people worldwide. It is characterized by the presence of comedones, papules, pustules, and nodules. Acne is most common in adolescents and young adults, with a peak incidence in the late teens and early twenties. Acne is a multifactorial disease, with genetic, hormonal, and environmental factors all playing a role in its development. The sebaceous glands are the primary target of acne, and their overactivity is a key feature of t...
+[... truncated, total length: 4697 chars]
+============================================================
+
+[Parse Error 11] Task: professional_medicine
+Question: A 62-year-old man comes to the physician because of a 2-month history of progressive fatigue and ank...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of myocardial infarction, shortness of breath with mild exertion, and ankle swelling. He has a 3/6 S3 gallop, which is a sign of left ventricular failure. Jugular venous pulsations 5 cm above the sternal angle and bilateral crackles at the lung bases suggest right ventricular failure. The presence of bilateral edema from the midtibia to the ankle suggests systemic venous congestion. The most likely cause of systemic venous congestion is left ventricular failur...
+[... truncated, total length: 5655 chars]
+============================================================
+
+[Parse Error 12] Task: professional_medicine
+Question: A 47-year-old woman comes to the physician because of persistent nonproductive cough for 6 weeks. Sh...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a persistent nonproductive cough without fever or weight loss. She has hypertension treated with enalapril for the past 3 months. Enalapril is an angiotensin-converting enzyme (ACE) inhibitor. ACE inhibitors block the conversion of angiotensin I to angiotensin II. Angiotensin II is a potent vasoconstrictor that increases blood pressure. It also stimulates the release of aldosterone from the adrenal cortex, which increases sodium reabsorption in the renal tubules and inc...
+[... truncated, total length: 5704 chars]
+============================================================
+
+[Parse Error 13] Task: professional_medicine
+Question: A 9-year-old boy is brought to the physician because of progressive weakness and a purple-red discol...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a purple-red discoloration over the cheeks and eyelids, periorbital edema, erythematous plaques and scales over the elbows and knees, and flat-topped red papules over all knuckles. These findings are consistent with the skin manifestations of dermatomyositis. The patient also has generalized weakness and atrophy of the proximal muscles, which is consistent with the muscle involvement of dermatomyositis. The patient's symptoms began shortly after a camping trip, and he h...
+[... truncated, total length: 4928 chars]
+============================================================
+
+[Parse Error 14] Task: anatomy
+Question: In relation to the rib, the corresponding intercostal nerve lies
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal sp...
+[... truncated, total length: 5290 chars]
+============================================================
+
+[Parse Error 15] Task: anatomy
+Question: A pulse may be felt on a patient's face where the
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The facial artery is a branch of the external carotid artery. It supplies the face and nose. It crosses the mandible and the maxilla. The superficial temporal artery is a branch of the external carotid artery. It supplies the scalp. It crosses the orbital rim. The facial artery is not a branch of the superficial temporal artery. The facial artery is not a branch of the superficial temporal artery. The facial artery is not a branch of the superficial temporal artery. The facial artery i...
+[... truncated, total length: 5484 chars]
+============================================================
+
+[Parse Error 16] Task: anatomy
+Question: Food is prevented from entering the larynx during the pharyngeal phase of swallowing by
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: During the pharyngeal phase of swallowing, the soft palate elevates to close the nasopharynx, the larynx elevates to close the laryngeal inlet, and the epiglottis folds over the laryngeal inlet to close it. The pharyngeal constrictor muscles contract to propel the food bolus into the esophagus. The laryngeal inlet is closed by the epiglottis, which is elevated and folded over the laryngeal inlet by the aryepiglottic folds. The aryepiglottic folds are pulled upward by the contraction of...
+[... truncated, total length: 4532 chars]
+============================================================
+
+[Parse Error 17] Task: anatomy
+Question: When you examine a patient who has suffered an unfavourable fracture of the body of the mandible, yo...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The digastric muscle is a muscle of the face. It is a compound muscle, having two bellies, the anterior and the posterior. The digastric muscle is innervated by the facial nerve (CN VII). The digastric muscle is a muscle of mastication. The digastric muscle is a muscle of the floor of the mouth. The digastric muscle is a muscle of the neck. The digastric muscle is a muscle of the face. The digastric muscle is a muscle of the mandible. The digastric muscle is a muscle of the temporomand...
+[... truncated, total length: 4524 chars]
+============================================================
+
+[Parse Error 18] Task: medical_genetics
+Question: In a condition such as schizophrenia the recurrence risk will be greatest for which of the following...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The recurrence risk is highest for first-degree relatives (parents, children, and siblings) of an affected individual. The risk decreases with each degree of separation. Therefore, the answer is A) Brother.
+============================================================
+
+[Parse Error 19] Task: medical_genetics
+Question: What would be the frequency of AABBCC individuals from a mating of two AaBbCc individuals?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The genotype of the parents is AaBbCc. The possible gametes are AB, Ab, aB, ab, AaBb, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBb...
+[... truncated, total length: 1227 chars]
+============================================================
+
+[Parse Error 20] Task: medical_genetics
+Question: An Hfr strain of E. coli contains:
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Hfr stands for High frequency of recombination. It is a strain of E. coli that contains the F factor (fertility factor) integrated into the bacterial chromosome. The F factor is a plasmid that contains genes for sex pili and other functions necessary for bacterial conjugation. When an Hfr strain conjugates with a recipient bacterial cell, the F factor is transferred to the recipient cell, and the bacterial chromosome is also transferred. This allows for the transfer of genes from the H...
+[... truncated, total length: 619 chars]
+============================================================
+
+[Parse Error 21] Task: college_medicine
+Question: While working on a scene for an action movie, a sound technician is given the task of changing the f...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The frequency of a sound wave is affected by the relative motion between the source of the sound and the observer. This is known as the Doppler effect. The formula for the Doppler effect is:
+
+f' = f * (v + u) / (v + u')
+
+where:
+
+f' is the frequency of the sound wave as detected by the observer
+f is the frequency of the sound wave as emitted by the source
+v is the speed of sound in the medium
+u is the speed of the source of the sound
+u' is the speed of the observer
+
+In this problem, we ...
+[... truncated, total length: 2704 chars]
+============================================================
+
+[Parse Error 22] Task: college_medicine
+Question: The net production of ATP via substrate-level phosphorylation in glycolysis is:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Glycolysis produces 2 ATP molecules via substrate-level phosphorylation. Glycogen is broken down into glucose-1-phosphate, which is then converted into glucose-6-phosphate. Glycogen is a polymer of glucose, so it is broken down into glucose-1-phosphate, which is then converted into glucose-6-phosphate. Glucose-6-phosphate is then converted into fructose-6-phosphate, which is then converted into fructose-1,6-bisphosphate. Fructose-1,6-bisphosphate is then broken down into two molecules ...
+[... truncated, total length: 4095 chars]
+============================================================
+
+[Parse Error 23] Task: college_medicine
+Question: Using this formula, if a reaction was provided with 84g of ethane and unlimited oxygen, how many gra...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis:
+1. Calculate the molar mass of ethane (C2H4): 2(12) + 4(1) = 30g/mol
+2. Calculate the molar mass of carbon dioxide (CO2): 12 + 2(16) = 44g/mol
+3. Calculate the molar mass of water (H2O): 2(1) + 16 = 18g/mol
+4. Calculate the molar mass of oxygen (O2): 2(16) = 32g/mol
+5. Calculate the molar mass of ethane (C2H4): 30g/mol
+6. Calculate the molar mass of carbon dioxide (CO2): 44g/mol
+7. Calculate the molar mass of water (H2O): 18g/mol
+8. Calculate the molar mass of oxygen (O2): 32g/mol
+9. C...
+[... truncated, total length: 2773 chars]
+============================================================
+
+[Parse Error 24] Task: college_medicine
+Question: If the mean rate of oxygen consumption of a male athlete during a training session is 2 l/min, then ...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The rate of energy expenditure is approximately 15 times the rate of oxygen consumption. Therefore, the rate of energy expenditure is approximately 15 x 2 l/min = 30 l/min. The energy expenditure is approximately 30 x 30 kJ/min = 900 kJ/min. Therefore, the rate of energy expenditure is approximately 900 kJ/min / 60 min = 15 kJ/min. However, the question states that the mean rate of oxygen consumption is 2 l/min. Therefore, the rate of energy expenditure is approximately 15 x 2 l/min = ...
+[... truncated, total length: 3563 chars]
+============================================================
+
+[Parse Error 25] Task: college_medicine
+Question: A young man working with a therapist on becoming more productive is expressing many of his desires t...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The question is asking about a young man's development being stuck in a stage. The options are: Anal, Phallic, Latent, Genital.
+
+Step-by-step analysis: 
+1. Anal stage: This stage is characterized by the child's pleasure from defecation and the joy of independence in controlling this function. The child may also experience conflict over the desire to be independent and the need for the parent's care and love. The child may also experience conflict over the desire to be independent and t...
+[... truncated, total length: 5218 chars]
+============================================================
+
+[Parse Error 26] Task: college_biology
+Question: Which of the following most accurately describes a retrotransposon?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Retrotransposons are a type of transposable element that can move from one site in the genome to another. They do this by first being transcribed into RNA, which is then reverse-transcribed into DNA. This new DNA can then integrate into the genome at a new location. This process is similar to that of retroviruses, which are RNA viruses that can integrate into the host genome. Therefore, the correct answer is C) A DNA sequence that replicates via an RNA intermediate.
+============================================================
+
+[Parse Error 27] Task: college_biology
+Question: Cancer cells grown in culture are similar to normal cells grown in culture in that they
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Cancer cells are known to have lost contact inhibition, which is a normal cell property that prevents cells from dividing when they are in contact with each other. This means that cancer cells can continue to divide even when they are in contact with other cells, which is not the case for normal cells. Therefore, the correct answer is B) do not display contact inhibition.
+============================================================
+
+[Parse Error 28] Task: college_biology
+Question: Among primates, a high degree of sexual dimorphism in a species usually indicates intense competitio...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Sexual dimorphism is the difference in size, shape, or color between males and females of the same species. In primates, sexual dimorphism is often associated with competition for mates. Males with larger bodies or more prominent physical characteristics may have an advantage in competing for mates. Therefore, the correct answer is B) males in order to obtain mates.
+============================================================
+
+[Parse Error 29] Task: college_biology
+Question: A recent theory concerning an unusual rise in asthma attacks following a thunderstorm proposes that ...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Osmosis is the movement of water molecules across a selectively permeable membrane from an area of high water concentration to an area of low water concentration. The movement of water molecules is from an area of high water concentration to an area of low water concentration. The movement of water molecules is from an area of high water concentration to an area of low water concentration. The movement of water molecules is from an area of high water concentration to an area of low wat...
+[... truncated, total length: 5609 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 01:55:43 PM CET

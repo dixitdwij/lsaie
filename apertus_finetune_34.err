@@ -1,0 +1,1296 @@
+W1219 13:15:15.756000 235020 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] 
+W1219 13:15:15.756000 235020 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] *****************************************
+W1219 13:15:15.756000 235020 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1219 13:15:15.756000 235020 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] *****************************************
+W1219 13:15:15.860000 78267 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] 
+W1219 13:15:15.860000 78267 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] *****************************************
+W1219 13:15:15.860000 78267 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1219 13:15:15.860000 78267 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] *****************************************
+W1219 13:15:17.028000 99691 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] 
+W1219 13:15:17.028000 99691 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] *****************************************
+W1219 13:15:17.028000 99691 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1219 13:15:17.028000 99691 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] *****************************************
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Using experimental xIELU CUDA. Enabled torch._dynamo for xIELU CUDA.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.31s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.31s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.31s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.31s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:05,  2.52s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:05,  2.52s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:05,  2.52s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:05,  2.52s/it][rank11]:[E1219 14:45:45.146673219 ProcessGroupNCCL.cpp:629] [Rank 11] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400000 milliseconds before timing out.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.31s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.31s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.31s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.31s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:05,  2.52s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:05,  2.52s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:05,  2.52s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:05,  2.52s/it][rank4]:[E1219 14:45:45.418271592 ProcessGroupNCCL.cpp:629] [Rank 4] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400017 milliseconds before timing out.
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.31s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.31s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.31s/it]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:06,  2.33s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:05,  2.52s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:05,  2.52s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:04<00:05,  2.52s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:05<00:05,  2.53s/it][rank3]:[E1219 14:45:45.823268701 ProcessGroupNCCL.cpp:629] [Rank 3] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400022 milliseconds before timing out.
+[rank0]:[E1219 14:45:45.824685005 ProcessGroupNCCL.cpp:629] [Rank 0] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400023 milliseconds before timing out.
+[rank6]:[E1219 14:45:45.426896738 ProcessGroupNCCL.cpp:629] [Rank 6] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400025 milliseconds before timing out.
+[rank2]:[E1219 14:45:45.832680674 ProcessGroupNCCL.cpp:629] [Rank 2] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400031 milliseconds before timing out.
+[rank1]:[E1219 14:45:45.847702155 ProcessGroupNCCL.cpp:629] [Rank 1] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400046 milliseconds before timing out.
+[rank5]:[E1219 14:45:45.467032733 ProcessGroupNCCL.cpp:629] [Rank 5] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400066 milliseconds before timing out.
+[rank11]:[E1219 14:45:45.231684286 ProcessGroupNCCL.cpp:1936] Rank 11
+	 - [11] Timeout at collective: _ALLGATHER_BASE, #884
+	 - To our best knowledge, the lagging/dead/mismatched ranks that caused the desync are:
+	   - [0, 1, 2, 3, 4, 5, 6, 11] joined but didn't finish collective #884 (count from 1)
+	     [7, 8, 9, 10] finished collective #884, but didn't join collective #885 (count from 1)
+	 - Snapshot of ranks' latest states:
+	   #884 started ranks:
+	     [0, 1, 2, 3, 4, 5, 6, 11] started _ALLGATHER_BASE
+	   #884 finished ranks:
+	     [7, 8, 9, 10] finished _ALLGATHER_BASE
+[rank11]:[E1219 14:45:45.231702813 ProcessGroupNCCL.cpp:2168] [PG ID 0 PG GUID 0 Rank 11]  failure detected by watchdog at work sequence id: 884 PG status: last enqueued work: 884, last completed work: 883
+[rank11]:[E1219 14:45:45.231709469 ProcessGroupNCCL.cpp:667] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank0]:[E1219 14:45:45.891228284 ProcessGroupNCCL.cpp:1692] [PG ID 0 PG GUID 0 Rank 0] Observed flight recorder dump signal from another rank via TCPStore.
+[rank0]:[E1219 14:45:45.891296985 ProcessGroupNCCL.cpp:1753] [PG ID 0 PG GUID 0 Rank 0] Received a dump signal due to a collective timeout from  rank 11 and we will try our best to dump the debug info. Last enqueued NCCL work: 884, last completed NCCL work: 883.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank0]:[E1219 14:45:45.898123317 ProcessGroupNCCL.cpp:1554] [PG ID 0 PG GUID 0 Rank 0] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1
+[rank8]:[E1219 14:45:45.249529974 ProcessGroupGloo.cpp:145] Rank 8 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank10]:[E1219 14:45:45.252658997 ProcessGroupGloo.cpp:145] Rank 10 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank3]:[E1219 14:45:45.908008874 ProcessGroupNCCL.cpp:1936] Rank 3
+	 - [3] Timeout at collective: _ALLGATHER_BASE, #884
+	 - To our best knowledge, the lagging/dead/mismatched ranks that caused the desync are:
+	   - [0, 1, 2, 3, 4, 5, 6, 11] joined but didn't finish collective #884 (count from 1)
+	     [7, 8, 9, 10] finished collective #884, but didn't join collective #885 (count from 1)
+	 - Snapshot of ranks' latest states:
+	   #884 started ranks:
+	     [0, 1, 2, 3, 4, 5, 6, 11] started _ALLGATHER_BASE
+	   #884 finished ranks:
+	     [7, 8, 9, 10] finished _ALLGATHER_BASE
+[rank2]:[E1219 14:45:45.908009130 ProcessGroupNCCL.cpp:1936] Rank 2
+	 - [2] Timeout at collective: _ALLGATHER_BASE, #884
+	 - To our best knowledge, the lagging/dead/mismatched ranks that caused the desync are:
+	   - [0, 1, 2, 3, 4, 5, 6, 11] joined but didn't finish collective #884 (count from 1)
+	     [7, 8, 9, 10] finished collective #884, but didn't join collective #885 (count from 1)
+	 - Snapshot of ranks' latest states:
+	   #884 started ranks:
+	     [0, 1, 2, 3, 4, 5, 6, 11] started _ALLGATHER_BASE
+	   #884 finished ranks:
+	     [7, 8, 9, 10] finished _ALLGATHER_BASE
+[rank2]:[E1219 14:45:45.908023434 ProcessGroupNCCL.cpp:2168] [PG ID 0 PG GUID 0 Rank 2]  failure detected by watchdog at work sequence id: 884 PG status: last enqueued work: 884, last completed work: 883
+[rank3]:[E1219 14:45:45.908023530 ProcessGroupNCCL.cpp:2168] [PG ID 0 PG GUID 0 Rank 3]  failure detected by watchdog at work sequence id: 884 PG status: last enqueued work: 884, last completed work: 883
+[rank3]:[E1219 14:45:45.908030698 ProcessGroupNCCL.cpp:667] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank2]:[E1219 14:45:45.908030666 ProcessGroupNCCL.cpp:667] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank0]:[E1219 14:45:45.908132390 ProcessGroupNCCL.cpp:1936] Rank 0
+	 - [0] Timeout at collective: _ALLGATHER_BASE, #884
+	 - To our best knowledge, the lagging/dead/mismatched ranks that caused the desync are:
+	   - [0, 1, 2, 3, 4, 5, 6, 11] joined but didn't finish collective #884 (count from 1)
+	     [7, 8, 9, 10] finished collective #884, but didn't join collective #885 (count from 1)
+	 - Snapshot of ranks' latest states:
+	   #884 started ranks:
+	     [0, 1, 2, 3, 4, 5, 6, 11] started _ALLGATHER_BASE
+	   #884 finished ranks:
+	     [7, 8, 9, 10] finished _ALLGATHER_BASE
+[rank0]:[E1219 14:45:45.908141734 ProcessGroupNCCL.cpp:2168] [PG ID 0 PG GUID 0 Rank 0]  failure detected by watchdog at work sequence id: 884 PG status: last enqueued work: 884, last completed work: 883
+[rank1]:[E1219 14:45:45.908139430 ProcessGroupNCCL.cpp:1936] Rank 1
+	 - [1] Timeout at collective: _ALLGATHER_BASE, #884
+	 - To our best knowledge, the lagging/dead/mismatched ranks that caused the desync are:
+	   - [0, 1, 2, 3, 4, 5, 6, 11] joined but didn't finish collective #884 (count from 1)
+	     [7, 8, 9, 10] finished collective #884, but didn't join collective #885 (count from 1)
+	 - Snapshot of ranks' latest states:
+	   #884 started ranks:
+	     [0, 1, 2, 3, 4, 5, 6, 11] started _ALLGATHER_BASE
+	   #884 finished ranks:
+	     [7, 8, 9, 10] finished _ALLGATHER_BASE
+[rank0]:[E1219 14:45:45.908145958 ProcessGroupNCCL.cpp:667] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank1]:[E1219 14:45:45.908150470 ProcessGroupNCCL.cpp:2168] [PG ID 0 PG GUID 0 Rank 1]  failure detected by watchdog at work sequence id: 884 PG status: last enqueued work: 884, last completed work: 883
+[rank1]:[E1219 14:45:45.908155398 ProcessGroupNCCL.cpp:667] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank9]:[E1219 14:45:45.254856753 ProcessGroupGloo.cpp:145] Rank 9 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank11]:[E1219 14:45:45.255979790 ProcessGroupGloo.cpp:145] Rank 11 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+Loading checkpoint shards:  50%|█████     | 2/4 [1:30:05<1:30:05, 2702.60s/it]Loading checkpoint shards:  50%|█████     | 2/4 [1:30:05<1:30:05, 2702.60s/it]Loading checkpoint shards:  50%|█████     | 2/4 [1:30:05<1:30:05, 2702.60s/it]
+
+
+Loading checkpoint shards:  50%|█████     | 2/4 [1:30:05<1:30:05, 2702.60s/it]
+[rank2]:[E1219 14:45:45.918549514 ProcessGroupGloo.cpp:145] Rank 2 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank1]:[E1219 14:45:45.918549738 ProcessGroupGloo.cpp:145] Rank 1 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank3]:[E1219 14:45:45.918749635 ProcessGroupGloo.cpp:145] Rank 3 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+Loading checkpoint shards:  50%|█████     | 2/4 [1:30:05<1:30:05, 2702.61s/it]Loading checkpoint shards:  50%|█████     | 2/4 [1:30:05<1:30:05, 2702.61s/it]Loading checkpoint shards:  50%|█████     | 2/4 [1:30:05<1:30:05, 2702.61s/it]Loading checkpoint shards:  50%|█████     | 2/4 [1:30:05<1:30:05, 2702.61s/it]
+
+
+
+[rank6]:[E1219 14:45:45.528896770 ProcessGroupNCCL.cpp:1936] Rank 6
+	 - [6] Timeout at collective: _ALLGATHER_BASE, #884
+	 - To our best knowledge, the lagging/dead/mismatched ranks that caused the desync are:
+	   - [0, 1, 2, 3, 4, 5, 6, 11] joined but didn't finish collective #884 (count from 1)
+	     [7, 8, 9, 10] finished collective #884, but didn't join collective #885 (count from 1)
+	 - Snapshot of ranks' latest states:
+	   #884 started ranks:
+	     [0, 1, 2, 3, 4, 5, 6, 11] started _ALLGATHER_BASE
+	   #884 finished ranks:
+	     [7, 8, 9, 10] finished _ALLGATHER_BASE
+[rank6]:[E1219 14:45:45.528910625 ProcessGroupNCCL.cpp:2168] [PG ID 0 PG GUID 0 Rank 6]  failure detected by watchdog at work sequence id: 884 PG status: last enqueued work: 884, last completed work: 883
+[rank6]:[E1219 14:45:45.528916161 ProcessGroupNCCL.cpp:667] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank4]:[E1219 14:45:45.529218296 ProcessGroupNCCL.cpp:1936] Rank 4
+	 - [4] Timeout at collective: _ALLGATHER_BASE, #884
+	 - To our best knowledge, the lagging/dead/mismatched ranks that caused the desync are:
+	   - [0, 1, 2, 3, 4, 5, 6, 11] joined but didn't finish collective #884 (count from 1)
+	     [7, 8, 9, 10] finished collective #884, but didn't join collective #885 (count from 1)
+	 - Snapshot of ranks' latest states:
+	   #884 started ranks:
+	     [0, 1, 2, 3, 4, 5, 6, 11] started _ALLGATHER_BASE
+	   #884 finished ranks:
+	     [7, 8, 9, 10] finished _ALLGATHER_BASE
+[rank4]:[E1219 14:45:45.529231480 ProcessGroupNCCL.cpp:2168] [PG ID 0 PG GUID 0 Rank 4]  failure detected by watchdog at work sequence id: 884 PG status: last enqueued work: 884, last completed work: 883
+[rank4]:[E1219 14:45:45.529236023 ProcessGroupNCCL.cpp:667] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank5]:[E1219 14:45:45.529629707 ProcessGroupNCCL.cpp:1936] Rank 5
+	 - [5] Timeout at collective: _ALLGATHER_BASE, #884
+	 - To our best knowledge, the lagging/dead/mismatched ranks that caused the desync are:
+	   - [0, 1, 2, 3, 4, 5, 6, 11] joined but didn't finish collective #884 (count from 1)
+	     [7, 8, 9, 10] finished collective #884, but didn't join collective #885 (count from 1)
+	 - Snapshot of ranks' latest states:
+	   #884 started ranks:
+	     [0, 1, 2, 3, 4, 5, 6, 11] started _ALLGATHER_BASE
+	   #884 finished ranks:
+	     [7, 8, 9, 10] finished _ALLGATHER_BASE
+[rank5]:[E1219 14:45:45.529640171 ProcessGroupNCCL.cpp:2168] [PG ID 0 PG GUID 0 Rank 5]  failure detected by watchdog at work sequence id: 884 PG status: last enqueued work: 884, last completed work: 883
+[rank5]:[E1219 14:45:45.529644971 ProcessGroupNCCL.cpp:667] Stack trace of the failed collective not found, potentially because FlightRecorder is disabled. You can enable it by setting TORCH_NCCL_TRACE_BUFFER_SIZE to a non-zero value.
+[rank11]: Traceback (most recent call last):
+[rank11]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 183, in <module>
+[rank11]:     main(script_args, training_args, model_args)
+[rank11]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank11]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 155, in main
+[rank11]:     trainer = SFTTrainer(
+[rank11]:         model=model_args.model_name_or_path,
+[rank11]:     ...<4 lines>...
+[rank11]:         peft_config=get_peft_config(model_args),
+[rank11]:     )
+[rank11]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/sft_trainer.py", line 610, in __init__
+[rank11]:     model = create_model_from_path(model, **model_init_kwargs)
+[rank11]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/utils.py", line 2021, in create_model_from_path
+[rank11]:     model = architecture.from_pretrained(model_id, **kwargs)
+[rank11]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 277, in _wrapper
+[rank11]:     return func(*args, **kwargs)
+[rank11]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5048, in from_pretrained
+[rank11]:     ) = cls._load_pretrained_model(
+[rank11]:         ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[rank11]:         model,
+[rank11]:         ^^^^^^
+[rank11]:     ...<12 lines>...
+[rank11]:         weights_only=weights_only,
+[rank11]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank11]:     )
+[rank11]:     ^
+[rank11]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5468, in _load_pretrained_model
+[rank11]:     _error_msgs, disk_offload_index = load_shard_file(args)
+[rank11]:                                       ~~~~~~~~~~~~~~~^^^^^^
+[rank11]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 840, in load_shard_file
+[rank11]:     error_msgs += _load_state_dict_into_zero3_model(model, state_dict)
+[rank11]:                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[rank11]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 352, in _load_state_dict_into_zero3_model
+[rank11]:     load(model_to_load, state_dict, assign_to_params_buffers=False)
+[rank11]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank11]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank11]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank11]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank11]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank11]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank11]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank11]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank11]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank11]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank11]:   [Previous line repeated 2 more times]
+[rank11]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 344, in load
+[rank11]:     with deepspeed.zero.GatheredParameters(params_to_gather, modifier_rank=0):
+[rank11]:          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank11]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/runtime/zero/partition_parameters.py", line 2347, in __exit__
+[rank11]:     handles = [dist.broadcast(p.data, self.src_rank, group=p.ds_process_group, async_op=True) for p in self.params]
+[rank11]:                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank11]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 118, in log_wrapper
+[rank11]:     return func(*args, **kwargs)
+[rank11]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 225, in broadcast
+[rank11]:     return cdb.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank11]:            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank11]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/torch.py", line 215, in broadcast
+[rank11]:     return torch.distributed.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank11]:            ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank11]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank11]:     return func(*args, **kwargs)
+[rank11]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/distributed_c10d.py", line 2726, in broadcast
+[rank11]:     work = group.broadcast([tensor], opts)
+[rank11]: RuntimeError: Rank 11 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank11]:  Original exception: 
+[rank11]: [/tmp/bcumming/spack-stage/spack-stage-gloo-2023-12-03-diefgdz4hho3devpww4hnkxpzjn2nmzm/spack-src/gloo/transport/tcp/unbound_buffer.cc:133] Timed out waiting 5400000ms for send operation to complete
+[rank10]: Traceback (most recent call last):
+[rank10]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 183, in <module>
+[rank10]:     main(script_args, training_args, model_args)
+[rank10]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank10]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 155, in main
+[rank10]:     trainer = SFTTrainer(
+[rank10]:         model=model_args.model_name_or_path,
+[rank10]:     ...<4 lines>...
+[rank10]:         peft_config=get_peft_config(model_args),
+[rank10]:     )
+[rank10]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/sft_trainer.py", line 610, in __init__
+[rank10]:     model = create_model_from_path(model, **model_init_kwargs)
+[rank10]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/utils.py", line 2021, in create_model_from_path
+[rank10]:     model = architecture.from_pretrained(model_id, **kwargs)
+[rank10]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 277, in _wrapper
+[rank10]:     return func(*args, **kwargs)
+[rank10]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5048, in from_pretrained
+[rank10]:     ) = cls._load_pretrained_model(
+[rank10]:         ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[rank10]:         model,
+[rank10]:         ^^^^^^
+[rank10]:     ...<12 lines>...
+[rank10]:         weights_only=weights_only,
+[rank10]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank10]:     )
+[rank10]:     ^
+[rank10]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5468, in _load_pretrained_model
+[rank10]:     _error_msgs, disk_offload_index = load_shard_file(args)
+[rank10]:                                       ~~~~~~~~~~~~~~~^^^^^^
+[rank10]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 840, in load_shard_file
+[rank10]:     error_msgs += _load_state_dict_into_zero3_model(model, state_dict)
+[rank10]:                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[rank10]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 352, in _load_state_dict_into_zero3_model
+[rank10]:     load(model_to_load, state_dict, assign_to_params_buffers=False)
+[rank10]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank10]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank10]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank10]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank10]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank10]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank10]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank10]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank10]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank10]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank10]:   [Previous line repeated 2 more times]
+[rank10]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 344, in load
+[rank10]:     with deepspeed.zero.GatheredParameters(params_to_gather, modifier_rank=0):
+[rank10]:          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank10]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/runtime/zero/partition_parameters.py", line 2347, in __exit__
+[rank10]:     handles = [dist.broadcast(p.data, self.src_rank, group=p.ds_process_group, async_op=True) for p in self.params]
+[rank10]:                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank10]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 118, in log_wrapper
+[rank10]:     return func(*args, **kwargs)
+[rank10]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 225, in broadcast
+[rank10]:     return cdb.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank10]:            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank10]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/torch.py", line 215, in broadcast
+[rank10]:     return torch.distributed.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank10]:            ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank10]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank10]:     return func(*args, **kwargs)
+[rank10]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/distributed_c10d.py", line 2726, in broadcast
+[rank10]:     work = group.broadcast([tensor], opts)
+[rank10]: RuntimeError: Rank 10 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank10]:  Original exception: 
+[rank10]: [/tmp/bcumming/spack-stage/spack-stage-gloo-2023-12-03-diefgdz4hho3devpww4hnkxpzjn2nmzm/spack-src/gloo/transport/tcp/unbound_buffer.cc:133] Timed out waiting 5400000ms for send operation to complete
+[rank4]:[E1219 14:45:46.540059757 ProcessGroupGloo.cpp:145] Rank 4 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank5]:[E1219 14:45:46.540059693 ProcessGroupGloo.cpp:145] Rank 5 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank7]:[E1219 14:45:46.540060557 ProcessGroupGloo.cpp:145] Rank 7 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank8]: Traceback (most recent call last):
+[rank8]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 183, in <module>
+[rank8]:     main(script_args, training_args, model_args)
+[rank8]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank8]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 155, in main
+[rank8]:     trainer = SFTTrainer(
+[rank8]:         model=model_args.model_name_or_path,
+[rank8]:     ...<4 lines>...
+[rank8]:         peft_config=get_peft_config(model_args),
+[rank8]:     )
+[rank8]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/sft_trainer.py", line 610, in __init__
+[rank8]:     model = create_model_from_path(model, **model_init_kwargs)
+[rank8]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/utils.py", line 2021, in create_model_from_path
+[rank8]:     model = architecture.from_pretrained(model_id, **kwargs)
+[rank8]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 277, in _wrapper
+[rank8]:     return func(*args, **kwargs)
+[rank8]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5048, in from_pretrained
+[rank8]:     ) = cls._load_pretrained_model(
+[rank8]:         ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[rank8]:         model,
+[rank8]:         ^^^^^^
+[rank8]:     ...<12 lines>...
+[rank8]:         weights_only=weights_only,
+[rank8]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank8]:     )
+[rank8]:     ^
+[rank8]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5468, in _load_pretrained_model
+[rank8]:     _error_msgs, disk_offload_index = load_shard_file(args)
+[rank8]:                                       ~~~~~~~~~~~~~~~^^^^^^
+[rank8]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 840, in load_shard_file
+[rank8]:     error_msgs += _load_state_dict_into_zero3_model(model, state_dict)
+[rank8]:                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[rank8]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 352, in _load_state_dict_into_zero3_model
+[rank8]:     load(model_to_load, state_dict, assign_to_params_buffers=False)
+[rank8]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank8]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank8]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank8]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank8]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank8]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank8]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank8]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank8]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank8]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank8]:   [Previous line repeated 2 more times]
+[rank8]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 344, in load
+[rank8]:     with deepspeed.zero.GatheredParameters(params_to_gather, modifier_rank=0):
+[rank8]:          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank8]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/runtime/zero/partition_parameters.py", line 2347, in __exit__
+[rank8]:     handles = [dist.broadcast(p.data, self.src_rank, group=p.ds_process_group, async_op=True) for p in self.params]
+[rank8]:                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank8]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 118, in log_wrapper
+[rank8]:     return func(*args, **kwargs)
+[rank8]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 225, in broadcast
+[rank8]:     return cdb.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank8]:            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank8]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/torch.py", line 215, in broadcast
+[rank8]:     return torch.distributed.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank8]:            ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank8]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank8]:     return func(*args, **kwargs)
+[rank8]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/distributed_c10d.py", line 2726, in broadcast
+[rank8]:     work = group.broadcast([tensor], opts)
+[rank8]: RuntimeError: Rank 8 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank8]:  Original exception: 
+[rank8]: [/tmp/bcumming/spack-stage/spack-stage-gloo-2023-12-03-diefgdz4hho3devpww4hnkxpzjn2nmzm/spack-src/gloo/transport/tcp/unbound_buffer.cc:133] Timed out waiting 5400000ms for send operation to complete
+[rank6]:[E1219 14:45:46.540257735 ProcessGroupGloo.cpp:145] Rank 6 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank9]: Traceback (most recent call last):
+[rank9]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 183, in <module>
+[rank9]:     main(script_args, training_args, model_args)
+[rank9]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank9]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 155, in main
+[rank9]:     trainer = SFTTrainer(
+[rank9]:         model=model_args.model_name_or_path,
+[rank9]:     ...<4 lines>...
+[rank9]:         peft_config=get_peft_config(model_args),
+[rank9]:     )
+[rank9]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/sft_trainer.py", line 610, in __init__
+[rank9]:     model = create_model_from_path(model, **model_init_kwargs)
+[rank9]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/utils.py", line 2021, in create_model_from_path
+[rank9]:     model = architecture.from_pretrained(model_id, **kwargs)
+[rank9]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 277, in _wrapper
+[rank9]:     return func(*args, **kwargs)
+[rank9]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5048, in from_pretrained
+[rank9]:     ) = cls._load_pretrained_model(
+[rank9]:         ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[rank9]:         model,
+[rank9]:         ^^^^^^
+[rank9]:     ...<12 lines>...
+[rank9]:         weights_only=weights_only,
+[rank9]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank9]:     )
+[rank9]:     ^
+[rank9]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5468, in _load_pretrained_model
+[rank9]:     _error_msgs, disk_offload_index = load_shard_file(args)
+[rank9]:                                       ~~~~~~~~~~~~~~~^^^^^^
+[rank9]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 840, in load_shard_file
+[rank9]:     error_msgs += _load_state_dict_into_zero3_model(model, state_dict)
+[rank9]:                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[rank9]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 352, in _load_state_dict_into_zero3_model
+[rank9]:     load(model_to_load, state_dict, assign_to_params_buffers=False)
+[rank9]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank9]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank9]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank9]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank9]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank9]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank9]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank9]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank9]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank9]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank9]:   [Previous line repeated 2 more times]
+[rank9]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 344, in load
+[rank9]:     with deepspeed.zero.GatheredParameters(params_to_gather, modifier_rank=0):
+[rank9]:          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank9]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/runtime/zero/partition_parameters.py", line 2347, in __exit__
+[rank9]:     handles = [dist.broadcast(p.data, self.src_rank, group=p.ds_process_group, async_op=True) for p in self.params]
+[rank9]:                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank9]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 118, in log_wrapper
+[rank9]:     return func(*args, **kwargs)
+[rank9]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 225, in broadcast
+[rank9]:     return cdb.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank9]:            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank9]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/torch.py", line 215, in broadcast
+[rank9]:     return torch.distributed.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank9]:            ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank9]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank9]:     return func(*args, **kwargs)
+[rank9]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/distributed_c10d.py", line 2726, in broadcast
+[rank9]:     work = group.broadcast([tensor], opts)
+[rank9]: RuntimeError: Rank 9 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank9]:  Original exception: 
+[rank9]: [/tmp/bcumming/spack-stage/spack-stage-gloo-2023-12-03-diefgdz4hho3devpww4hnkxpzjn2nmzm/spack-src/gloo/transport/tcp/unbound_buffer.cc:133] Timed out waiting 5400000ms for send operation to complete
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 183, in <module>
+[rank3]:     main(script_args, training_args, model_args)
+[rank3]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 155, in main
+[rank3]:     trainer = SFTTrainer(
+[rank3]:         model=model_args.model_name_or_path,
+[rank3]:     ...<4 lines>...
+[rank3]:         peft_config=get_peft_config(model_args),
+[rank3]:     )
+[rank3]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/sft_trainer.py", line 610, in __init__
+[rank3]:     model = create_model_from_path(model, **model_init_kwargs)
+[rank3]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/utils.py", line 2021, in create_model_from_path
+[rank3]:     model = architecture.from_pretrained(model_id, **kwargs)
+[rank3]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 277, in _wrapper
+[rank3]:     return func(*args, **kwargs)
+[rank3]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5048, in from_pretrained
+[rank3]:     ) = cls._load_pretrained_model(
+[rank3]:         ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[rank3]:         model,
+[rank3]:         ^^^^^^
+[rank3]:     ...<12 lines>...
+[rank3]:         weights_only=weights_only,
+[rank3]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:     )
+[rank3]:     ^
+[rank3]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5468, in _load_pretrained_model
+[rank3]:     _error_msgs, disk_offload_index = load_shard_file(args)
+[rank3]:                                       ~~~~~~~~~~~~~~~^^^^^^
+[rank3]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 840, in load_shard_file
+[rank3]:     error_msgs += _load_state_dict_into_zero3_model(model, state_dict)
+[rank3]:                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 352, in _load_state_dict_into_zero3_model
+[rank3]:     load(model_to_load, state_dict, assign_to_params_buffers=False)
+[rank3]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank3]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank3]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank3]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank3]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank3]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank3]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   [Previous line repeated 2 more times]
+[rank3]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 344, in load
+[rank3]:     with deepspeed.zero.GatheredParameters(params_to_gather, modifier_rank=0):
+[rank3]:          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/runtime/zero/partition_parameters.py", line 2347, in __exit__
+[rank3]:     handles = [dist.broadcast(p.data, self.src_rank, group=p.ds_process_group, async_op=True) for p in self.params]
+[rank3]:                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 118, in log_wrapper
+[rank3]:     return func(*args, **kwargs)
+[rank3]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 225, in broadcast
+[rank3]:     return cdb.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank3]:            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/torch.py", line 215, in broadcast
+[rank3]:     return torch.distributed.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank3]:            ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank3]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank3]:     return func(*args, **kwargs)
+[rank3]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/distributed_c10d.py", line 2726, in broadcast
+[rank3]:     work = group.broadcast([tensor], opts)
+[rank3]: RuntimeError: Rank 3 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank3]:  Original exception: 
+[rank3]: [/tmp/bcumming/spack-stage/spack-stage-gloo-2023-12-03-diefgdz4hho3devpww4hnkxpzjn2nmzm/spack-src/gloo/transport/tcp/unbound_buffer.cc:133] Timed out waiting 5400000ms for send operation to complete
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 183, in <module>
+[rank1]:     main(script_args, training_args, model_args)
+[rank1]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 155, in main
+[rank1]:     trainer = SFTTrainer(
+[rank1]:         model=model_args.model_name_or_path,
+[rank1]:     ...<4 lines>...
+[rank1]:         peft_config=get_peft_config(model_args),
+[rank1]:     )
+[rank1]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/sft_trainer.py", line 610, in __init__
+[rank1]:     model = create_model_from_path(model, **model_init_kwargs)
+[rank1]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/utils.py", line 2021, in create_model_from_path
+[rank1]:     model = architecture.from_pretrained(model_id, **kwargs)
+[rank1]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 277, in _wrapper
+[rank1]:     return func(*args, **kwargs)
+[rank1]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5048, in from_pretrained
+[rank1]:     ) = cls._load_pretrained_model(
+[rank1]:         ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[rank1]:         model,
+[rank1]:         ^^^^^^
+[rank1]:     ...<12 lines>...
+[rank1]:         weights_only=weights_only,
+[rank1]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:     )
+[rank1]:     ^
+[rank1]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5468, in _load_pretrained_model
+[rank1]:     _error_msgs, disk_offload_index = load_shard_file(args)
+[rank1]:                                       ~~~~~~~~~~~~~~~^^^^^^
+[rank1]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 840, in load_shard_file
+[rank1]:     error_msgs += _load_state_dict_into_zero3_model(model, state_dict)
+[rank1]:                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 352, in _load_state_dict_into_zero3_model
+[rank1]:     load(model_to_load, state_dict, assign_to_params_buffers=False)
+[rank1]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank1]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank1]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank1]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank1]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank1]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank1]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   [Previous line repeated 2 more times]
+[rank1]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 344, in load
+[rank1]:     with deepspeed.zero.GatheredParameters(params_to_gather, modifier_rank=0):
+[rank1]:          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/runtime/zero/partition_parameters.py", line 2347, in __exit__
+[rank1]:     handles = [dist.broadcast(p.data, self.src_rank, group=p.ds_process_group, async_op=True) for p in self.params]
+[rank1]:                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 118, in log_wrapper
+[rank1]:     return func(*args, **kwargs)
+[rank1]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 225, in broadcast
+[rank1]:     return cdb.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank1]:            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/torch.py", line 215, in broadcast
+[rank1]:     return torch.distributed.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank1]:            ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank1]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank1]:     return func(*args, **kwargs)
+[rank1]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/distributed_c10d.py", line 2726, in broadcast
+[rank1]:     work = group.broadcast([tensor], opts)
+[rank1]: RuntimeError: Rank 1 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank1]:  Original exception: 
+[rank1]: [/tmp/bcumming/spack-stage/spack-stage-gloo-2023-12-03-diefgdz4hho3devpww4hnkxpzjn2nmzm/spack-src/gloo/transport/tcp/unbound_buffer.cc:133] Timed out waiting 5400000ms for send operation to complete
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 183, in <module>
+[rank2]:     main(script_args, training_args, model_args)
+[rank2]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 155, in main
+[rank2]:     trainer = SFTTrainer(
+[rank2]:         model=model_args.model_name_or_path,
+[rank2]:     ...<4 lines>...
+[rank2]:         peft_config=get_peft_config(model_args),
+[rank2]:     )
+[rank2]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/sft_trainer.py", line 610, in __init__
+[rank2]:     model = create_model_from_path(model, **model_init_kwargs)
+[rank2]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/utils.py", line 2021, in create_model_from_path
+[rank2]:     model = architecture.from_pretrained(model_id, **kwargs)
+[rank2]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 277, in _wrapper
+[rank2]:     return func(*args, **kwargs)
+[rank2]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5048, in from_pretrained
+[rank2]:     ) = cls._load_pretrained_model(
+[rank2]:         ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[rank2]:         model,
+[rank2]:         ^^^^^^
+[rank2]:     ...<12 lines>...
+[rank2]:         weights_only=weights_only,
+[rank2]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:     )
+[rank2]:     ^
+[rank2]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5468, in _load_pretrained_model
+[rank2]:     _error_msgs, disk_offload_index = load_shard_file(args)
+[rank2]:                                       ~~~~~~~~~~~~~~~^^^^^^
+[rank2]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 840, in load_shard_file
+[rank2]:     error_msgs += _load_state_dict_into_zero3_model(model, state_dict)
+[rank2]:                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 352, in _load_state_dict_into_zero3_model
+[rank2]:     load(model_to_load, state_dict, assign_to_params_buffers=False)
+[rank2]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank2]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank2]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank2]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank2]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank2]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank2]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   [Previous line repeated 2 more times]
+[rank2]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 344, in load
+[rank2]:     with deepspeed.zero.GatheredParameters(params_to_gather, modifier_rank=0):
+[rank2]:          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/runtime/zero/partition_parameters.py", line 2347, in __exit__
+[rank2]:     handles = [dist.broadcast(p.data, self.src_rank, group=p.ds_process_group, async_op=True) for p in self.params]
+[rank2]:                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 118, in log_wrapper
+[rank2]:     return func(*args, **kwargs)
+[rank2]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 225, in broadcast
+[rank2]:     return cdb.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank2]:            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/torch.py", line 215, in broadcast
+[rank2]:     return torch.distributed.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank2]:            ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank2]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank2]:     return func(*args, **kwargs)
+[rank2]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/distributed_c10d.py", line 2726, in broadcast
+[rank2]:     work = group.broadcast([tensor], opts)
+[rank2]: RuntimeError: Rank 2 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank2]:  Original exception: 
+[rank2]: [/tmp/bcumming/spack-stage/spack-stage-gloo-2023-12-03-diefgdz4hho3devpww4hnkxpzjn2nmzm/spack-src/gloo/transport/tcp/unbound_buffer.cc:133] Timed out waiting 5400000ms for send operation to complete
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 183, in <module>
+[rank0]:     main(script_args, training_args, model_args)
+[rank0]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 155, in main
+[rank0]:     trainer = SFTTrainer(
+[rank0]:         model=model_args.model_name_or_path,
+[rank0]:     ...<4 lines>...
+[rank0]:         peft_config=get_peft_config(model_args),
+[rank0]:     )
+[rank0]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/sft_trainer.py", line 610, in __init__
+[rank0]:     model = create_model_from_path(model, **model_init_kwargs)
+[rank0]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/utils.py", line 2021, in create_model_from_path
+[rank0]:     model = architecture.from_pretrained(model_id, **kwargs)
+[rank0]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 277, in _wrapper
+[rank0]:     return func(*args, **kwargs)
+[rank0]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5048, in from_pretrained
+[rank0]:     ) = cls._load_pretrained_model(
+[rank0]:         ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[rank0]:         model,
+[rank0]:         ^^^^^^
+[rank0]:     ...<12 lines>...
+[rank0]:         weights_only=weights_only,
+[rank0]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:     )
+[rank0]:     ^
+[rank0]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5468, in _load_pretrained_model
+[rank0]:     _error_msgs, disk_offload_index = load_shard_file(args)
+[rank0]:                                       ~~~~~~~~~~~~~~~^^^^^^
+[rank0]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 840, in load_shard_file
+[rank0]:     error_msgs += _load_state_dict_into_zero3_model(model, state_dict)
+[rank0]:                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 352, in _load_state_dict_into_zero3_model
+[rank0]:     load(model_to_load, state_dict, assign_to_params_buffers=False)
+[rank0]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank0]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank0]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank0]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank0]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank0]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank0]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   [Previous line repeated 2 more times]
+[rank0]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 344, in load
+[rank0]:     with deepspeed.zero.GatheredParameters(params_to_gather, modifier_rank=0):
+[rank0]:          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/runtime/zero/partition_parameters.py", line 2347, in __exit__
+[rank0]:     handles = [dist.broadcast(p.data, self.src_rank, group=p.ds_process_group, async_op=True) for p in self.params]
+[rank0]:                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 118, in log_wrapper
+[rank0]:     return func(*args, **kwargs)
+[rank0]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 225, in broadcast
+[rank0]:     return cdb.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank0]:            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/torch.py", line 215, in broadcast
+[rank0]:     return torch.distributed.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank0]:            ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank0]:     return func(*args, **kwargs)
+[rank0]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/distributed_c10d.py", line 2726, in broadcast
+[rank0]:     work = group.broadcast([tensor], opts)
+[rank0]: RuntimeError: ProcessGroupWrapper: Monitored Barrier encountered error running collective: CollectiveFingerPrint(SequenceNumber=884, OpType=BROADCAST, TensorShape=[4096, 21504], TensorDtypes=BFloat16, TensorDeviceTypes=TensorOptions(dtype=float (default), device=cuda, layout=Strided (default), requires_grad=false (default), pinned_memory=false (default), memory_format=(nullopt))). Error: 
+[rank0]: [/tmp/bcumming/spack-stage/spack-stage-gloo-2023-12-03-diefgdz4hho3devpww4hnkxpzjn2nmzm/spack-src/gloo/transport/tcp/pair.cc:534] Connection closed by peer [172.28.49.65]:21429
+Loading checkpoint shards:  50%|█████     | 2/4 [1:30:05<1:30:05, 2702.62s/it]Loading checkpoint shards:  50%|█████     | 2/4 [1:30:05<1:30:05, 2702.62s/it]Loading checkpoint shards:  50%|█████     | 2/4 [1:30:05<1:30:05, 2702.62s/it]Loading checkpoint shards:  50%|█████     | 2/4 [1:30:05<1:30:05, 2702.62s/it]
+
+
+
+[rank4]: Traceback (most recent call last):
+[rank4]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 183, in <module>
+[rank4]:     main(script_args, training_args, model_args)
+[rank4]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank4]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 155, in main
+[rank4]:     trainer = SFTTrainer(
+[rank4]:         model=model_args.model_name_or_path,
+[rank4]:     ...<4 lines>...
+[rank4]:         peft_config=get_peft_config(model_args),
+[rank4]:     )
+[rank4]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/sft_trainer.py", line 610, in __init__
+[rank4]:     model = create_model_from_path(model, **model_init_kwargs)
+[rank4]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/utils.py", line 2021, in create_model_from_path
+[rank4]:     model = architecture.from_pretrained(model_id, **kwargs)
+[rank4]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 277, in _wrapper
+[rank4]:     return func(*args, **kwargs)
+[rank4]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5048, in from_pretrained
+[rank4]:     ) = cls._load_pretrained_model(
+[rank4]:         ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[rank4]:         model,
+[rank4]:         ^^^^^^
+[rank4]:     ...<12 lines>...
+[rank4]:         weights_only=weights_only,
+[rank4]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank4]:     )
+[rank4]:     ^
+[rank4]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5468, in _load_pretrained_model
+[rank4]:     _error_msgs, disk_offload_index = load_shard_file(args)
+[rank4]:                                       ~~~~~~~~~~~~~~~^^^^^^
+[rank4]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 840, in load_shard_file
+[rank4]:     error_msgs += _load_state_dict_into_zero3_model(model, state_dict)
+[rank4]:                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[rank4]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 352, in _load_state_dict_into_zero3_model
+[rank4]:     load(model_to_load, state_dict, assign_to_params_buffers=False)
+[rank4]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank4]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank4]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank4]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank4]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank4]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank4]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank4]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank4]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank4]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank4]:   [Previous line repeated 2 more times]
+[rank4]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 344, in load
+[rank4]:     with deepspeed.zero.GatheredParameters(params_to_gather, modifier_rank=0):
+[rank4]:          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank4]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/runtime/zero/partition_parameters.py", line 2347, in __exit__
+[rank4]:     handles = [dist.broadcast(p.data, self.src_rank, group=p.ds_process_group, async_op=True) for p in self.params]
+[rank4]:                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank4]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 118, in log_wrapper
+[rank4]:     return func(*args, **kwargs)
+[rank4]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 225, in broadcast
+[rank4]:     return cdb.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank4]:            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank4]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/torch.py", line 215, in broadcast
+[rank4]:     return torch.distributed.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank4]:            ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank4]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank4]:     return func(*args, **kwargs)
+[rank4]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/distributed_c10d.py", line 2726, in broadcast
+[rank4]:     work = group.broadcast([tensor], opts)
+[rank4]: RuntimeError: Rank 4 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank4]:  Original exception: 
+[rank4]: [/tmp/bcumming/spack-stage/spack-stage-gloo-2023-12-03-diefgdz4hho3devpww4hnkxpzjn2nmzm/spack-src/gloo/transport/tcp/unbound_buffer.cc:133] Timed out waiting 5400000ms for send operation to complete
+[rank7]: Traceback (most recent call last):
+[rank7]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 183, in <module>
+[rank7]:     main(script_args, training_args, model_args)
+[rank7]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank7]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 155, in main
+[rank7]:     trainer = SFTTrainer(
+[rank7]:         model=model_args.model_name_or_path,
+[rank7]:     ...<4 lines>...
+[rank7]:         peft_config=get_peft_config(model_args),
+[rank7]:     )
+[rank7]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/sft_trainer.py", line 610, in __init__
+[rank7]:     model = create_model_from_path(model, **model_init_kwargs)
+[rank7]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/utils.py", line 2021, in create_model_from_path
+[rank7]:     model = architecture.from_pretrained(model_id, **kwargs)
+[rank7]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 277, in _wrapper
+[rank7]:     return func(*args, **kwargs)
+[rank7]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5048, in from_pretrained
+[rank7]:     ) = cls._load_pretrained_model(
+[rank7]:         ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[rank7]:         model,
+[rank7]:         ^^^^^^
+[rank7]:     ...<12 lines>...
+[rank7]:         weights_only=weights_only,
+[rank7]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank7]:     )
+[rank7]:     ^
+[rank7]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5468, in _load_pretrained_model
+[rank7]:     _error_msgs, disk_offload_index = load_shard_file(args)
+[rank7]:                                       ~~~~~~~~~~~~~~~^^^^^^
+[rank7]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 840, in load_shard_file
+[rank7]:     error_msgs += _load_state_dict_into_zero3_model(model, state_dict)
+[rank7]:                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[rank7]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 352, in _load_state_dict_into_zero3_model
+[rank7]:     load(model_to_load, state_dict, assign_to_params_buffers=False)
+[rank7]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank7]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank7]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank7]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank7]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank7]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank7]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank7]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank7]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank7]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank7]:   [Previous line repeated 2 more times]
+[rank7]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 344, in load
+[rank7]:     with deepspeed.zero.GatheredParameters(params_to_gather, modifier_rank=0):
+[rank7]:          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank7]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/runtime/zero/partition_parameters.py", line 2347, in __exit__
+[rank7]:     handles = [dist.broadcast(p.data, self.src_rank, group=p.ds_process_group, async_op=True) for p in self.params]
+[rank7]:                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank7]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 118, in log_wrapper
+[rank7]:     return func(*args, **kwargs)
+[rank7]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 225, in broadcast
+[rank7]:     return cdb.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank7]:            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank7]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/torch.py", line 215, in broadcast
+[rank7]:     return torch.distributed.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank7]:            ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank7]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank7]:     return func(*args, **kwargs)
+[rank7]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/distributed_c10d.py", line 2726, in broadcast
+[rank7]:     work = group.broadcast([tensor], opts)
+[rank7]: RuntimeError: Rank 7 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank7]:  Original exception: 
+[rank7]: [/tmp/bcumming/spack-stage/spack-stage-gloo-2023-12-03-diefgdz4hho3devpww4hnkxpzjn2nmzm/spack-src/gloo/transport/tcp/unbound_buffer.cc:133] Timed out waiting 5400000ms for send operation to complete
+[rank5]: Traceback (most recent call last):
+[rank5]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 183, in <module>
+[rank5]:     main(script_args, training_args, model_args)
+[rank5]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank5]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 155, in main
+[rank5]:     trainer = SFTTrainer(
+[rank5]:         model=model_args.model_name_or_path,
+[rank5]:     ...<4 lines>...
+[rank5]:         peft_config=get_peft_config(model_args),
+[rank5]:     )
+[rank5]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/sft_trainer.py", line 610, in __init__
+[rank5]:     model = create_model_from_path(model, **model_init_kwargs)
+[rank5]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/utils.py", line 2021, in create_model_from_path
+[rank5]:     model = architecture.from_pretrained(model_id, **kwargs)
+[rank5]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 277, in _wrapper
+[rank5]:     return func(*args, **kwargs)
+[rank5]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5048, in from_pretrained
+[rank5]:     ) = cls._load_pretrained_model(
+[rank5]:         ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[rank5]:         model,
+[rank5]:         ^^^^^^
+[rank5]:     ...<12 lines>...
+[rank5]:         weights_only=weights_only,
+[rank5]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank5]:     )
+[rank5]:     ^
+[rank5]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5468, in _load_pretrained_model
+[rank5]:     _error_msgs, disk_offload_index = load_shard_file(args)
+[rank5]:                                       ~~~~~~~~~~~~~~~^^^^^^
+[rank5]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 840, in load_shard_file
+[rank5]:     error_msgs += _load_state_dict_into_zero3_model(model, state_dict)
+[rank5]:                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[rank5]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 352, in _load_state_dict_into_zero3_model
+[rank5]:     load(model_to_load, state_dict, assign_to_params_buffers=False)
+[rank5]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank5]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank5]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank5]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank5]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank5]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank5]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank5]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank5]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank5]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank5]:   [Previous line repeated 2 more times]
+[rank5]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 344, in load
+[rank5]:     with deepspeed.zero.GatheredParameters(params_to_gather, modifier_rank=0):
+[rank5]:          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank5]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/runtime/zero/partition_parameters.py", line 2347, in __exit__
+[rank5]:     handles = [dist.broadcast(p.data, self.src_rank, group=p.ds_process_group, async_op=True) for p in self.params]
+[rank5]:                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank5]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 118, in log_wrapper
+[rank5]:     return func(*args, **kwargs)
+[rank5]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 225, in broadcast
+[rank5]:     return cdb.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank5]:            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank5]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/torch.py", line 215, in broadcast
+[rank5]:     return torch.distributed.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank5]:            ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank5]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank5]:     return func(*args, **kwargs)
+[rank5]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/distributed_c10d.py", line 2726, in broadcast
+[rank5]:     work = group.broadcast([tensor], opts)
+[rank5]: RuntimeError: Rank 5 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank5]:  Original exception: 
+[rank5]: [/tmp/bcumming/spack-stage/spack-stage-gloo-2023-12-03-diefgdz4hho3devpww4hnkxpzjn2nmzm/spack-src/gloo/transport/tcp/unbound_buffer.cc:133] Timed out waiting 5400000ms for send operation to complete
+[rank6]: Traceback (most recent call last):
+[rank6]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 183, in <module>
+[rank6]:     main(script_args, training_args, model_args)
+[rank6]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank6]:   File "/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py", line 155, in main
+[rank6]:     trainer = SFTTrainer(
+[rank6]:         model=model_args.model_name_or_path,
+[rank6]:     ...<4 lines>...
+[rank6]:         peft_config=get_peft_config(model_args),
+[rank6]:     )
+[rank6]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/sft_trainer.py", line 610, in __init__
+[rank6]:     model = create_model_from_path(model, **model_init_kwargs)
+[rank6]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/trl/trainer/utils.py", line 2021, in create_model_from_path
+[rank6]:     model = architecture.from_pretrained(model_id, **kwargs)
+[rank6]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 277, in _wrapper
+[rank6]:     return func(*args, **kwargs)
+[rank6]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5048, in from_pretrained
+[rank6]:     ) = cls._load_pretrained_model(
+[rank6]:         ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[rank6]:         model,
+[rank6]:         ^^^^^^
+[rank6]:     ...<12 lines>...
+[rank6]:         weights_only=weights_only,
+[rank6]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank6]:     )
+[rank6]:     ^
+[rank6]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 5468, in _load_pretrained_model
+[rank6]:     _error_msgs, disk_offload_index = load_shard_file(args)
+[rank6]:                                       ~~~~~~~~~~~~~~~^^^^^^
+[rank6]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/modeling_utils.py", line 840, in load_shard_file
+[rank6]:     error_msgs += _load_state_dict_into_zero3_model(model, state_dict)
+[rank6]:                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+[rank6]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 352, in _load_state_dict_into_zero3_model
+[rank6]:     load(model_to_load, state_dict, assign_to_params_buffers=False)
+[rank6]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank6]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank6]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank6]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank6]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank6]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank6]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank6]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 350, in load
+[rank6]:     load(child, state_dict, prefix + name + ".", assign_to_params_buffers)
+[rank6]:     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank6]:   [Previous line repeated 2 more times]
+[rank6]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/transformers/integrations/deepspeed.py", line 344, in load
+[rank6]:     with deepspeed.zero.GatheredParameters(params_to_gather, modifier_rank=0):
+[rank6]:          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank6]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/runtime/zero/partition_parameters.py", line 2347, in __exit__
+[rank6]:     handles = [dist.broadcast(p.data, self.src_rank, group=p.ds_process_group, async_op=True) for p in self.params]
+[rank6]:                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank6]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 118, in log_wrapper
+[rank6]:     return func(*args, **kwargs)
+[rank6]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/comm.py", line 225, in broadcast
+[rank6]:     return cdb.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank6]:            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank6]:   File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/deepspeed/comm/torch.py", line 215, in broadcast
+[rank6]:     return torch.distributed.broadcast(tensor=tensor, src=src, group=group, async_op=async_op)
+[rank6]:            ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank6]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/c10d_logger.py", line 81, in wrapper
+[rank6]:     return func(*args, **kwargs)
+[rank6]:   File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/distributed_c10d.py", line 2726, in broadcast
+[rank6]:     work = group.broadcast([tensor], opts)
+[rank6]: RuntimeError: Rank 6 successfully reached monitoredBarrier, but received errors while waiting for send/recv from rank 0. Please check rank 0 logs for faulty rank.
+[rank6]:  Original exception: 
+[rank6]: [/tmp/bcumming/spack-stage/spack-stage-gloo-2023-12-03-diefgdz4hho3devpww4hnkxpzjn2nmzm/spack-src/gloo/transport/tcp/unbound_buffer.cc:133] Timed out waiting 5400000ms for send operation to complete
+[rank7]:[E1219 14:45:46.642514815 ProcessGroupNCCL.cpp:1692] [PG ID 0 PG GUID 0 Rank 7] Observed flight recorder dump signal from another rank via TCPStore.
+[rank7]:[E1219 14:45:46.642654171 ProcessGroupNCCL.cpp:1753] [PG ID 0 PG GUID 0 Rank 7] Received a dump signal due to a collective timeout from  rank 5 and we will try our best to dump the debug info. Last enqueued NCCL work: 884, last completed NCCL work: 884.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank7]:[E1219 14:45:46.642718553 ProcessGroupNCCL.cpp:1554] [PG ID 0 PG GUID 0 Rank 7] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1
+[rank4]:[E1219 14:45:46.643222410 ProcessGroupNCCL.cpp:1753] [PG ID 0 PG GUID 0 Rank 4] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 884, last completed NCCL work: 883.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank4]:[E1219 14:45:46.643278824 ProcessGroupNCCL.cpp:1554] [PG ID 0 PG GUID 0 Rank 4] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1
+[rank6]:[E1219 14:45:46.644424037 ProcessGroupNCCL.cpp:1753] [PG ID 0 PG GUID 0 Rank 6] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 884, last completed NCCL work: 883.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank6]:[E1219 14:45:46.644476739 ProcessGroupNCCL.cpp:1554] [PG ID 0 PG GUID 0 Rank 6] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1
+[rank5]:[E1219 14:45:46.695311448 ProcessGroupNCCL.cpp:1753] [PG ID 0 PG GUID 0 Rank 5] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 884, last completed NCCL work: 883.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank5]:[E1219 14:45:46.695369846 ProcessGroupNCCL.cpp:1554] [PG ID 0 PG GUID 0 Rank 5] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1
+[rank10]:[E1219 14:45:46.502807772 ProcessGroupNCCL.cpp:1692] [PG ID 0 PG GUID 0 Rank 10] Observed flight recorder dump signal from another rank via TCPStore.
+[rank10]:[E1219 14:45:46.503032213 ProcessGroupNCCL.cpp:1753] [PG ID 0 PG GUID 0 Rank 10] Received a dump signal due to a collective timeout from  rank 5 and we will try our best to dump the debug info. Last enqueued NCCL work: 884, last completed NCCL work: 884.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank10]:[E1219 14:45:46.503128018 ProcessGroupNCCL.cpp:1554] [PG ID 0 PG GUID 0 Rank 10] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1
+[rank11]:[E1219 14:45:46.508141336 ProcessGroupNCCL.cpp:1753] [PG ID 0 PG GUID 0 Rank 11] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 884, last completed NCCL work: 883.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank11]:[E1219 14:45:46.508218677 ProcessGroupNCCL.cpp:1554] [PG ID 0 PG GUID 0 Rank 11] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1
+[rank9]:[E1219 14:45:46.510496783 ProcessGroupNCCL.cpp:1692] [PG ID 0 PG GUID 0 Rank 9] Observed flight recorder dump signal from another rank via TCPStore.
+[rank9]:[E1219 14:45:46.510638346 ProcessGroupNCCL.cpp:1753] [PG ID 0 PG GUID 0 Rank 9] Received a dump signal due to a collective timeout from  rank 5 and we will try our best to dump the debug info. Last enqueued NCCL work: 884, last completed NCCL work: 884.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank9]:[E1219 14:45:46.510710088 ProcessGroupNCCL.cpp:1554] [PG ID 0 PG GUID 0 Rank 9] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1
+[rank8]:[E1219 14:45:46.513543120 ProcessGroupNCCL.cpp:1692] [PG ID 0 PG GUID 0 Rank 8] Observed flight recorder dump signal from another rank via TCPStore.
+[rank8]:[E1219 14:45:46.513675212 ProcessGroupNCCL.cpp:1753] [PG ID 0 PG GUID 0 Rank 8] Received a dump signal due to a collective timeout from  rank 5 and we will try our best to dump the debug info. Last enqueued NCCL work: 884, last completed NCCL work: 884.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank8]:[E1219 14:45:46.513734858 ProcessGroupNCCL.cpp:1554] [PG ID 0 PG GUID 0 Rank 8] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1
+[rank8]:[W1219 14:45:46.086985479 ProcessGroupNCCL.cpp:1496] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+[rank0]:[W1219 14:45:46.766323531 ProcessGroupNCCL.cpp:1496] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+[rank0]:[E1219 14:45:46.795890062 ProcessGroupNCCL.cpp:681] [Rank 0] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+[rank0]:[E1219 14:45:46.795904941 ProcessGroupNCCL.cpp:695] [Rank 0] To avoid data inconsistency, we are taking the entire process down.
+[rank0]:[E1219 14:45:46.797976648 ProcessGroupNCCL.cpp:1895] [PG ID 0 PG GUID 0 Rank 0] Process group watchdog thread terminated with exception: [Rank 0] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400023 milliseconds before timing out.
+Exception raised from checkTimeout at /tmp/bcumming/spack-stage/spack-stage-py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/spack-src/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:632 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0x40005cf7ab30 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x1ec (0x4000519a8c10 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::watchdogHandler() + 0x7c0 (0x4000519a9fa8 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x114 (0x4000519aa974 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: <unknown function> + 0xed27c (0x40003e72d27c in /user-environment/env/default/lib/libstdc++.so.6)
+frame #5: <unknown function> + 0x875c (0x40002e1c875c in /lib64/libpthread.so.0)
+frame #6: <unknown function> + 0xdff2c (0x40002e3fff2c in /lib64/libc.so.6)
+
+terminate called after throwing an instance of 'c10::DistBackendError'
+  what():  [PG ID 0 PG GUID 0 Rank 0] Process group watchdog thread terminated with exception: [Rank 0] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400023 milliseconds before timing out.
+Exception raised from checkTimeout at /tmp/bcumming/spack-stage/spack-stage-py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/spack-src/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:632 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0x40005cf7ab30 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x1ec (0x4000519a8c10 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::watchdogHandler() + 0x7c0 (0x4000519a9fa8 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x114 (0x4000519aa974 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: <unknown function> + 0xed27c (0x40003e72d27c in /user-environment/env/default/lib/libstdc++.so.6)
+frame #5: <unknown function> + 0x875c (0x40002e1c875c in /lib64/libpthread.so.0)
+frame #6: <unknown function> + 0xdff2c (0x40002e3fff2c in /lib64/libc.so.6)
+
+Exception raised from ncclCommWatchdog at /tmp/bcumming/spack-stage/spack-stage-py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/spack-src/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:1901 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0x40005cf7ab30 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x103b750 (0x40005197b750 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x474 (0x4000519aacd4 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: <unknown function> + 0xed27c (0x40003e72d27c in /user-environment/env/default/lib/libstdc++.so.6)
+frame #4: <unknown function> + 0x875c (0x40002e1c875c in /lib64/libpthread.so.0)
+frame #5: <unknown function> + 0xdff2c (0x40002e3fff2c in /lib64/libc.so.6)
+
+[rank4]:[E1219 14:45:46.406024217 ProcessGroupNCCL.cpp:681] [Rank 4] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+[rank4]:[E1219 14:45:46.406054264 ProcessGroupNCCL.cpp:695] [Rank 4] To avoid data inconsistency, we are taking the entire process down.
+[rank6]:[E1219 14:45:46.406189844 ProcessGroupNCCL.cpp:681] [Rank 6] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+[rank6]:[E1219 14:45:46.406203507 ProcessGroupNCCL.cpp:695] [Rank 6] To avoid data inconsistency, we are taking the entire process down.
+[rank5]:[E1219 14:45:46.406252978 ProcessGroupNCCL.cpp:681] [Rank 5] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+[rank5]:[E1219 14:45:46.406266961 ProcessGroupNCCL.cpp:695] [Rank 5] To avoid data inconsistency, we are taking the entire process down.
+[rank6]:[E1219 14:45:46.407742372 ProcessGroupNCCL.cpp:1895] [PG ID 0 PG GUID 0 Rank 6] Process group watchdog thread terminated with exception: [Rank 6] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400025 milliseconds before timing out.
+Exception raised from checkTimeout at /tmp/bcumming/spack-stage/spack-stage-py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/spack-src/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:632 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0x40005244ab30 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x1ec (0x400046e78c10 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::watchdogHandler() + 0x7c0 (0x400046e79fa8 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x114 (0x400046e7a974 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: <unknown function> + 0xed27c (0x400033bfd27c in /user-environment/env/default/lib/libstdc++.so.6)
+frame #5: <unknown function> + 0x875c (0x40002369875c in /lib64/libpthread.so.0)
+frame #6: <unknown function> + 0xdff2c (0x4000238cff2c in /lib64/libc.so.6)
+
+[rank5]:[E1219 14:45:46.407743588 ProcessGroupNCCL.cpp:1895] [PG ID 0 PG GUID 0 Rank 5] Process group watchdog thread terminated with exception: [Rank 5] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400066 milliseconds before timing out.
+Exception raised from checkTimeout at /tmp/bcumming/spack-stage/spack-stage-py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/spack-src/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:632 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0x400068c3ab30 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x1ec (0x40005d668c10 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::watchdogHandler() + 0x7c0 (0x40005d669fa8 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x114 (0x40005d66a974 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: <unknown function> + 0xed27c (0x40004a3ed27c in /user-environment/env/default/lib/libstdc++.so.6)
+frame #5: <unknown function> + 0x875c (0x400039e8875c in /lib64/libpthread.so.0)
+frame #6: <unknown function> + 0xdff2c (0x40003a0bff2c in /lib64/libc.so.6)
+
+terminate called after throwing an instance of 'c10::DistBackendError'
+terminate called after throwing an instance of 'c10::DistBackendError'
+  what():    what():  [PG ID 0 PG GUID 0 Rank 5] Process group watchdog thread terminated with exception: [Rank 5] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400066 milliseconds before timing out.
+Exception raised from checkTimeout at /tmp/bcumming/spack-stage/spack-stage-py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/spack-src/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:632 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0x400068c3ab30 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x1ec (0x40005d668c10 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::watchdogHandler() + 0x7c0 (0x40005d669fa8 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x114 (0x40005d66a974 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: <unknown function> + 0xed27c (0x40004a3ed27c in /user-environment/env/default/lib/libstdc++.so.6)
+frame #5: <unknown function> + 0x875c (0x400039e8875c in /lib64/libpthread.so.0)
+frame #6: <unknown function> + 0xdff2c (0x40003a0bff2c in /lib64/libc.so.6)
+
+Exception raised from ncclCommWatchdog at /tmp/bcumming/spack-stage/spack-stage-py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/spack-src/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:1901 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0x400068c3ab30 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x103b750 (0x40005d63b750 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x474 (0x40005d66acd4 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: <unknown function> + 0xed27c (0x40004a3ed27c in /user-environment/env/default/lib/libstdc++.so.6)
+frame #4: <unknown function> + 0x875c (0x400039e8875c in /lib64/libpthread.so.0)
+frame #5: <unknown function> + 0xdff2c (0x40003a0bff2c in /lib64/libc.so.6)
+[PG ID 0 PG GUID 0 Rank 6] Process group watchdog thread terminated with exception: [Rank 6] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400025 milliseconds before timing out.
+Exception raised from checkTimeout at /tmp/bcumming/spack-stage/spack-stage-py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/spack-src/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:632 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0x40005244ab30 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x1ec (0x400046e78c10 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::watchdogHandler() + 0x7c0 (0x400046e79fa8 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x114 (0x400046e7a974 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: <unknown function> + 0xed27c (0x400033bfd27c in /user-environment/env/default/lib/libstdc++.so.6)
+frame #5: <unknown function> + 0x875c (0x40002369875c in /lib64/libpthread.so.0)
+frame #6: <unknown function> + 0xdff2c (0x4000238cff2c in /lib64/libc.so.6)
+
+Exception raised from ncclCommWatchdog at /tmp/bcumming/spack-stage/spack-stage-py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/spack-src/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:1901 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0x40005244ab30 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x103b750 (0x400046e4b750 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x474 (0x400046e7acd4 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: <unknown function> + 0xed27c (0x400033bfd27c in /user-environment/env/default/lib/libstdc++.so.6)
+frame #4: <unknown function> + 0x875c (0x40002369875c in /lib64/libpthread.so.0)
+frame #5: <unknown function> + 0xdff2c (0x4000238cff2c in /lib64/libc.so.6)
+
+
+[rank4]:[E1219 14:45:46.408250581 ProcessGroupNCCL.cpp:1895] [PG ID 0 PG GUID 0 Rank 4] Process group watchdog thread terminated with exception: [Rank 4] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400017 milliseconds before timing out.
+Exception raised from checkTimeout at /tmp/bcumming/spack-stage/spack-stage-py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/spack-src/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:632 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0x400057d5ab30 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x1ec (0x40004c788c10 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::watchdogHandler() + 0x7c0 (0x40004c789fa8 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x114 (0x40004c78a974 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: <unknown function> + 0xed27c (0x40003950d27c in /user-environment/env/default/lib/libstdc++.so.6)
+frame #5: <unknown function> + 0x875c (0x400028fa875c in /lib64/libpthread.so.0)
+frame #6: <unknown function> + 0xdff2c (0x4000291dff2c in /lib64/libc.so.6)
+
+terminate called after throwing an instance of 'c10::DistBackendError'
+  what():  [PG ID 0 PG GUID 0 Rank 4] Process group watchdog thread terminated with exception: [Rank 4] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400017 milliseconds before timing out.
+Exception raised from checkTimeout at /tmp/bcumming/spack-stage/spack-stage-py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/spack-src/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:632 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0x400057d5ab30 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x1ec (0x40004c788c10 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::watchdogHandler() + 0x7c0 (0x40004c789fa8 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x114 (0x40004c78a974 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: <unknown function> + 0xed27c (0x40003950d27c in /user-environment/env/default/lib/libstdc++.so.6)
+frame #5: <unknown function> + 0x875c (0x400028fa875c in /lib64/libpthread.so.0)
+frame #6: <unknown function> + 0xdff2c (0x4000291dff2c in /lib64/libc.so.6)
+
+Exception raised from ncclCommWatchdog at /tmp/bcumming/spack-stage/spack-stage-py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/spack-src/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:1901 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0x400057d5ab30 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x103b750 (0x40004c75b750 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x474 (0x40004c78acd4 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: <unknown function> + 0xed27c (0x40003950d27c in /user-environment/env/default/lib/libstdc++.so.6)
+frame #4: <unknown function> + 0x875c (0x400028fa875c in /lib64/libpthread.so.0)
+frame #5: <unknown function> + 0xdff2c (0x4000291dff2c in /lib64/libc.so.6)
+
+[rank3]:[E1219 14:45:46.836138796 ProcessGroupNCCL.cpp:1753] [PG ID 0 PG GUID 0 Rank 3] Received a dump signal due to a collective timeout from this local rank and we will try our best to dump the debug info. Last enqueued NCCL work: 884, last completed NCCL work: 883.This is most likely caused by incorrect usages of collectives, e.g., wrong sizes used across ranks, the order of collectives is not same for all ranks or the scheduled collective, for some reason, didn't run. Additionally, this can be caused by GIL deadlock or other reasons such as network errors or bugs in the communications library (e.g. NCCL), etc. 
+[rank3]:[E1219 14:45:46.836218665 ProcessGroupNCCL.cpp:1554] [PG ID 0 PG GUID 0 Rank 3] ProcessGroupNCCL preparing to dump debug info. Include stack trace: 1
+[rank3]:[E1219 14:45:47.295544328 ProcessGroupNCCL.cpp:681] [Rank 3] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+[rank3]:[E1219 14:45:47.295570888 ProcessGroupNCCL.cpp:695] [Rank 3] To avoid data inconsistency, we are taking the entire process down.
+[rank3]:[E1219 14:45:47.296426699 ProcessGroupNCCL.cpp:1895] [PG ID 0 PG GUID 0 Rank 3] Process group watchdog thread terminated with exception: [Rank 3] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400022 milliseconds before timing out.
+Exception raised from checkTimeout at /tmp/bcumming/spack-stage/spack-stage-py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/spack-src/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:632 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0x4000446bab30 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x1ec (0x4000390e8c10 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::watchdogHandler() + 0x7c0 (0x4000390e9fa8 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x114 (0x4000390ea974 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: <unknown function> + 0xed27c (0x400025e6d27c in /user-environment/env/default/lib/libstdc++.so.6)
+frame #5: <unknown function> + 0x875c (0x40001590875c in /lib64/libpthread.so.0)
+frame #6: <unknown function> + 0xdff2c (0x400015b3ff2c in /lib64/libc.so.6)
+
+terminate called after throwing an instance of 'c10::DistBackendError'
+  what():  [PG ID 0 PG GUID 0 Rank 3] Process group watchdog thread terminated with exception: [Rank 3] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400022 milliseconds before timing out.
+Exception raised from checkTimeout at /tmp/bcumming/spack-stage/spack-stage-py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/spack-src/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:632 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0x4000446bab30 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x1ec (0x4000390e8c10 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::watchdogHandler() + 0x7c0 (0x4000390e9fa8 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x114 (0x4000390ea974 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: <unknown function> + 0xed27c (0x400025e6d27c in /user-environment/env/default/lib/libstdc++.so.6)
+frame #5: <unknown function> + 0x875c (0x40001590875c in /lib64/libpthread.so.0)
+frame #6: <unknown function> + 0xdff2c (0x400015b3ff2c in /lib64/libc.so.6)
+
+Exception raised from ncclCommWatchdog at /tmp/bcumming/spack-stage/spack-stage-py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/spack-src/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:1901 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0x4000446bab30 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x103b750 (0x4000390bb750 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x474 (0x4000390eacd4 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: <unknown function> + 0xed27c (0x400025e6d27c in /user-environment/env/default/lib/libstdc++.so.6)
+frame #4: <unknown function> + 0x875c (0x40001590875c in /lib64/libpthread.so.0)
+frame #5: <unknown function> + 0xdff2c (0x400015b3ff2c in /lib64/libc.so.6)
+
+W1219 14:45:47.970000 235020 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 235138 closing signal SIGTERM
+W1219 14:45:47.971000 235020 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 235139 closing signal SIGTERM
+W1219 14:45:47.972000 235020 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 235140 closing signal SIGTERM
+W1219 14:45:48.032000 99691 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 99832 closing signal SIGTERM
+W1219 14:45:48.035000 99691 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 99833 closing signal SIGTERM
+W1219 14:45:48.037000 99691 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 99834 closing signal SIGTERM
+E1219 14:45:48.201000 235020 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:869] failed (exitcode: -6) local_rank: 0 (pid: 235137) of binary: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python3.13
+Traceback (most recent call last):
+  File "/iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/accelerate/commands/accelerate_cli.py", line 50, in main
+    args.func(args)
+    ~~~~~~~~~^^^^^^
+  File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/accelerate/commands/launch.py", line 1266, in launch_command
+    deepspeed_launcher(args)
+    ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/accelerate/commands/launch.py", line 952, in deepspeed_launcher
+    distrib_run.run(args)
+    ~~~~~~~~~~~~~~~^^^^^^
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/run.py", line 909, in run
+    elastic_launch(
+    ~~~~~~~~~~~~~~~
+        config=config,
+        ~~~~~~~~~~~~~~
+        entrypoint=cmd,
+        ~~~~~~~~~~~~~~~
+    )(*cmd_args)
+    ~^^^^^^^^^^^
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 138, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 269, in launch_agent
+    raise ChildFailedError(
+    ...<2 lines>...
+    )
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-12-19_14:45:47
+  host      : nid007267
+  rank      : 4 (local_rank: 0)
+  exitcode  : -6 (pid: 235137)
+  error_file: <N/A>
+  traceback : Signal 6 (SIGABRT) received by PID 235137
+============================================================
+E1219 14:45:48.302000 99691 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:869] failed (exitcode: -6) local_rank: 0 (pid: 99831) of binary: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python3.13
+Traceback (most recent call last):
+  File "/iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/accelerate/commands/accelerate_cli.py", line 50, in main
+    args.func(args)
+    ~~~~~~~~~^^^^^^
+  File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/accelerate/commands/launch.py", line 1266, in launch_command
+    deepspeed_launcher(args)
+    ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/accelerate/commands/launch.py", line 952, in deepspeed_launcher
+    distrib_run.run(args)
+    ~~~~~~~~~~~~~~~^^^^^^
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/run.py", line 909, in run
+    elastic_launch(
+    ~~~~~~~~~~~~~~~
+        config=config,
+        ~~~~~~~~~~~~~~
+        entrypoint=cmd,
+        ~~~~~~~~~~~~~~~
+    )(*cmd_args)
+    ~^^^^^^^^^^^
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 138, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 269, in launch_agent
+    raise ChildFailedError(
+    ...<2 lines>...
+    )
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+/users/ddixit/scratch/apertus-project/apertus-finetuning-recipes/sft_train.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-12-19_14:45:48
+  host      : nid007266
+  rank      : 0 (local_rank: 0)
+  exitcode  : -6 (pid: 99831)
+  error_file: <N/A>
+  traceback : Signal 6 (SIGABRT) received by PID 99831
+============================================================
+[rank11]:[E1219 14:45:49.097986174 ProcessGroupNCCL.cpp:681] [Rank 11] Some NCCL operations have failed or timed out. Due to the asynchronous nature of CUDA kernels, subsequent GPU operations might run on corrupted/incomplete data.
+[rank11]:[E1219 14:45:49.098006717 ProcessGroupNCCL.cpp:695] [Rank 11] To avoid data inconsistency, we are taking the entire process down.
+[rank11]:[E1219 14:45:49.100540879 ProcessGroupNCCL.cpp:1895] [PG ID 0 PG GUID 0 Rank 11] Process group watchdog thread terminated with exception: [Rank 11] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400000 milliseconds before timing out.
+Exception raised from checkTimeout at /tmp/bcumming/spack-stage/spack-stage-py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/spack-src/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:632 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0x400046b7ab30 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x1ec (0x40003b5a8c10 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::watchdogHandler() + 0x7c0 (0x40003b5a9fa8 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x114 (0x40003b5aa974 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: <unknown function> + 0xed27c (0x40002832d27c in /user-environment/env/default/lib/libstdc++.so.6)
+frame #5: <unknown function> + 0x875c (0x400017dc875c in /lib64/libpthread.so.0)
+frame #6: <unknown function> + 0xdff2c (0x400017ffff2c in /lib64/libc.so.6)
+
+terminate called after throwing an instance of 'c10::DistBackendError'
+  what():  [PG ID 0 PG GUID 0 Rank 11] Process group watchdog thread terminated with exception: [Rank 11] Watchdog caught collective operation timeout: WorkNCCL(SeqNum=884, OpType=_ALLGATHER_BASE, NumelIn=7340032, NumelOut=88080384, Timeout(ms)=5400000) ran for 5400000 milliseconds before timing out.
+Exception raised from checkTimeout at /tmp/bcumming/spack-stage/spack-stage-py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/spack-src/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:632 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0x400046b7ab30 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: c10d::ProcessGroupNCCL::WorkNCCL::checkTimeout(std::optional<std::chrono::duration<long, std::ratio<1l, 1000l> > >) + 0x1ec (0x40003b5a8c10 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::watchdogHandler() + 0x7c0 (0x40003b5a9fa8 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x114 (0x40003b5aa974 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: <unknown function> + 0xed27c (0x40002832d27c in /user-environment/env/default/lib/libstdc++.so.6)
+frame #5: <unknown function> + 0x875c (0x400017dc875c in /lib64/libpthread.so.0)
+frame #6: <unknown function> + 0xdff2c (0x400017ffff2c in /lib64/libc.so.6)
+
+Exception raised from ncclCommWatchdog at /tmp/bcumming/spack-stage/spack-stage-py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/spack-src/torch/csrc/distributed/c10d/ProcessGroupNCCL.cpp:1901 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0x400046b7ab30 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x103b750 (0x40003b57b750 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #2: c10d::ProcessGroupNCCL::ncclCommWatchdog() + 0x474 (0x40003b5aacd4 in /user-environment/env/default/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: <unknown function> + 0xed27c (0x40002832d27c in /user-environment/env/default/lib/libstdc++.so.6)
+frame #4: <unknown function> + 0x875c (0x400017dc875c in /lib64/libpthread.so.0)
+frame #5: <unknown function> + 0xdff2c (0x400017ffff2c in /lib64/libc.so.6)
+
+srun: error: nid007267: task 1: Exited with exit code 1
+srun: Terminating StepId=1266848.1
+W1219 14:45:49.909000 78267 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/elastic/agent/server/api.py:719] Received 15 death signal, shutting down workers
+W1219 14:45:49.910000 78267 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 78386 closing signal SIGTERM
+W1219 14:45:49.913000 78267 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 78387 closing signal SIGTERM
+W1219 14:45:49.915000 78267 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 78388 closing signal SIGTERM
+W1219 14:45:49.918000 78267 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 78389 closing signal SIGTERM
+srun: error: nid007266: task 0: Exited with exit code 1
+Traceback (most recent call last):
+  File "/iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/accelerate/commands/accelerate_cli.py", line 50, in main
+    args.func(args)
+    ~~~~~~~~~^^^^^^
+  File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/accelerate/commands/launch.py", line 1266, in launch_command
+    deepspeed_launcher(args)
+    ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/accelerate/commands/launch.py", line 952, in deepspeed_launcher
+    distrib_run.run(args)
+    ~~~~~~~~~~~~~~~^^^^^^
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/run.py", line 909, in run
+    elastic_launch(
+    ~~~~~~~~~~~~~~~
+        config=config,
+        ~~~~~~~~~~~~~~
+        entrypoint=cmd,
+        ~~~~~~~~~~~~~~~
+    )(*cmd_args)
+    ~^^^^^^^^^^^
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 138, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 260, in launch_agent
+    result = agent.run()
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/metrics/api.py", line 137, in wrapper
+    result = f(*args, **kwargs)
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/agent/server/api.py", line 711, in run
+    result = self._invoke_run(role)
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/agent/server/api.py", line 870, in _invoke_run
+    time.sleep(monitor_interval)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 84, in _terminate_process_handler
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 78267 got signal: 15
+srun: error: nid007268: task 2: Exited with exit code 1

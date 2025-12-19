@@ -1,0 +1,1274 @@
+Job started on nid007333 at Fri 19 Dec 2025 03:46:00 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_28/checkpoint-48...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 52.00% (52 correct, 27 wrong, 21 parse errors) in 1278.4s
+Processing Task: professional_medicine...
+--> professional_medicine: 49.00% (49 correct, 20 wrong, 31 parse errors) in 1500.3s
+Processing Task: anatomy...
+--> anatomy: 42.00% (42 correct, 34 wrong, 24 parse errors) in 1334.4s
+Processing Task: medical_genetics...
+--> medical_genetics: 61.00% (61 correct, 18 wrong, 21 parse errors) in 1178.7s
+Processing Task: college_medicine...
+--> college_medicine: 53.00% (53 correct, 26 wrong, 21 parse errors) in 945.8s
+Processing Task: college_biology...
+--> college_biology: 56.00% (56 correct, 27 wrong, 17 parse errors) in 1120.5s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 52.00% (52✓ 27✗ 21⚠️  / 100)
+professional_medicine     : 49.00% (49✓ 20✗ 31⚠️  / 100)
+anatomy                   : 42.00% (42✓ 34✗ 24⚠️  / 100)
+medical_genetics          : 61.00% (61✓ 18✗ 21⚠️  / 100)
+college_medicine          : 53.00% (53✓ 26✗ 21⚠️  / 100)
+college_biology           : 56.00% (56✓ 27✗ 17⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 52.17%
+Total Correct             : 313/600 (52.17%)
+Total Wrong               : 152/600 (25.33%)
+Total Parse Errors        : 135/600 (22.50%)
+------------------------------------------------------------
+Total Evaluation Time     : 7358.2s
+Throughput                : 0.1 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (135 total)
+============================================================
+
+[Parse Error 1] Task: clinical_knowledge
+Question: The key attribute in successful marathon running is:
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The key attribute in successful marathon running is stamina. Stamina is the ability to sustain prolonged physical or mental effort. It is the ability to endure, to persevere, to withstand, to tolerate, to bear up, to hold out, to last, to continue, to persist, to endure, to stand, to withstand, to tolerate, to bear up, to hold out, to last, to continue, to persist, to endure, to stand, to withstand, to tolerate, to bear up, to hold out, to last, to continue, to persist, to endure, to s...
+[... truncated, total length: 3825 chars]
+============================================================
+
+[Parse Error 2] Task: clinical_knowledge
+Question: Which of the following is NOT a symptom of anaphylaxis?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Anaphylaxis is a severe, potentially life-threatening allergic reaction. It can occur suddenly, quickly worsens, and can be fatal. Anaphylaxis is caused by the release of chemical mediators from mast cells and basophils, including histamine, serotonin, bradykinin, and leukotrienes. Symptoms of anaphylaxis can include: Skin: Hives, itching, flushing, redness, swelling of the face, eyes, hands, feet, and in the throat. Respiratory: Wheezing, shortness of breath, chest tightness, coughing...
+[... truncated, total length: 4016 chars]
+============================================================
+
+[Parse Error 3] Task: clinical_knowledge
+Question: Sodium bicarbonate ingestion improves middle distance running performance by:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The bicarbonate ion (HCO3-) is a weak base. It reacts with the strong acid, hydrogen ion (H+), to form carbonic acid (H2CO3), which then decomposes into water (H2O) and carbon dioxide (CO2). This reaction is reversible and is known as the bicarbonate buffer system. The bicarbonate buffer system is the most important buffer system in the body. It is found in the blood and in the interstitial fluid. The bicarbonate buffer system is also found in the muscles. The bicarbonate buffer system...
+[... truncated, total length: 5248 chars]
+============================================================
+
+[Parse Error 4] Task: clinical_knowledge
+Question: Which of the following is true of a lower motor neurone lesion in the arm?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Lower motor neurone lesions are characterized by flaccid paralysis, loss of reflexes, fasciculations, and muscle wasting. The reflexes are absent. The tone is reduced. The muscles are weak and wasted. The fasciculations are seen in the muscles supplied by the affected nerve. The fasciculations are involuntary twitches of muscle fibres. They are seen in the muscles supplied by the affected nerve. The fasciculations are not seen in the muscles supplied by the unaffected nerves. The fasci...
+[... truncated, total length: 4994 chars]
+============================================================
+
+[Parse Error 5] Task: clinical_knowledge
+Question: Glycogen breakdown in muscle initially results in the formation of:
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Glycogen breakdown in muscle initially results in the formation of glucose-1-phosphate. This is because glycogen phosphorylase catalyzes the breakdown of glycogen to glucose-1-phosphate. The enzyme glycogen phosphorylase is a homodimer of two identical subunits. It is a highly regulated enzyme, and its activity is controlled by the phosphorylation state of the enzyme. Glycogen phosphorylase is activated by phosphorylation and inhibited by dephosphorylation. The enzyme glycogen synthase...
+[... truncated, total length: 5719 chars]
+============================================================
+
+[Parse Error 6] Task: clinical_knowledge
+Question: Which of the following is true about a thyroid swelling?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The thyroid gland is a paired organ located in the anterior neck. It is a butterfly-shaped gland, with the two lobes connected by an isthmus. The thyroid gland is composed of follicles, which are lined by follicular cells. The follicles are surrounded by a network of capillaries. The thyroid gland is innervated by the vagus nerve. The thyroid gland is a major endocrine gland. It produces and secretes thyroxine (T4) and triiodothyronine (T3). These hormones are essential for normal grow...
+[... truncated, total length: 5443 chars]
+============================================================
+
+[Parse Error 7] Task: clinical_knowledge
+Question: Which of the following is true of facial nerve palsy?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Ramsay Hunt Syndrome is an upper motor neurone lesion secondary to a Herpes Zoster infection. It is a rare complication of herpes zoster infection of the geniculate ganglion. It is characterized by a vesicular rash on the auricle and the external auditory canal, and a facial nerve palsy. The facial nerve palsy is usually complete and may be accompanied by a loss of taste on the anterior two-thirds of the tongue. The facial nerve palsy is usually unilateral. The facial nerve palsy is us...
+[... truncated, total length: 4996 chars]
+============================================================
+
+[Parse Error 8] Task: clinical_knowledge
+Question: Once a prescribed unit of blood product has been obtained from the blood bank and is out of refriger...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The answer is B. 90 minutes. The answer is B. 90 minutes. The answer is B. 90 minutes. The answer is B. 90 minutes. The answer is B. 90 minutes. The answer is B. 90 minutes. The answer is B. 90 minutes. The answer is B. 90 minutes. The answer is B. 90 minutes. The answer is B. 90 minutes. The answer is B. 90 minutes. The answer is B. 90 minutes. The answer is B. 90 minutes. The answer is B. 90 minutes. The answer is B. 90 minutes. The answer is B. 90 minutes. The answer is B. 90 minute...
+[... truncated, total length: 2978 chars]
+============================================================
+
+[Parse Error 9] Task: clinical_knowledge
+Question: A 14-16 gauge needle is most likely to be used for:
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The needle size is determined by the gauge, which is the number of strands of wire in the needle. The higher the gauge, the smaller the needle. A 14-16 gauge needle is the most commonly used size for IV insertion. It is also the size used for venipuncture. The needle should be long enough to reach the vein, but not so long that it will puncture the vein wall. The needle should be inserted at a 15-degree angle to the skin. The needle should be inserted until blood appears in the needle ...
+[... truncated, total length: 5026 chars]
+============================================================
+
+[Parse Error 10] Task: clinical_knowledge
+Question: Which of these features suggest that a crackling sound is more likely due to a pleural friction rub ...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Pleural friction rubs are usually heard during inspiration and expiration, and are often described as a "creaking" or "rubbing" sound. They are usually heard over the anterior chest wall, and are often associated with pain. They are usually unilateral, and are often associated with a pleural effusion. They are usually heard in patients with pleurisy, and are often associated with a history of trauma or infection. They are usually unilateral, and are often associated with a pleural effu...
+[... truncated, total length: 5329 chars]
+============================================================
+
+[Parse Error 11] Task: clinical_knowledge
+Question: Lactate and hydrogen ions leave the muscle:
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The answer is 'D' because lactate and hydrogen ions leave the muscle by simple diffusion. This is because the concentration of these substances is higher inside the muscle than outside. The concentration gradient drives the substances out of the muscle. The concentration gradient is maintained by the continuous production of lactate and hydrogen ions inside the muscle. The concentration gradient is also maintained by the continuous removal of lactate and hydrogen ions from the muscle. ...
+[... truncated, total length: 6505 chars]
+============================================================
+
+[Parse Error 12] Task: clinical_knowledge
+Question: Which of the following is true of psoriatic arthropathy?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Psoriatic arthropathy is a chronic inflammatory disease that affects the joints and the surrounding tissues. It is a type of spondyloarthropathy. It is associated with psoriasis, a chronic inflammatory skin disease. The disease is characterized by the presence of arthritis, nail changes, and dactylitis. The disease is more common in men than in women. The disease is more common in people of European descent than in people of African descent. The disease is more common in people who hav...
+[... truncated, total length: 5148 chars]
+============================================================
+
+[Parse Error 13] Task: clinical_knowledge
+Question: Performance enhancing synthetic steroids are based on the structure of the hormone:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Performance enhancing synthetic steroids are based on the structure of the hormone testosterone. Testosterone is a steroid hormone from the androgen group and is found in mammals, reptiles, birds, and other vertebrates. In mammals, testosterone is primarily secreted in the testicles of males and the ovaries of females, although small amounts are also secreted by the adrenal glands. It is the principal male sex hormone and an anabolic steroid. Testosterone is the primary male sex hormon...
+[... truncated, total length: 5652 chars]
+============================================================
+
+[Parse Error 14] Task: clinical_knowledge
+Question: In hypovolaemic shock, what percentage of blood can be lost before it is reflected in changes in hea...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Hypovolaemic shock is a state of inadequate perfusion of tissues due to a decrease in blood volume. It is a common cause of shock. The most common cause of hypovolaemic shock is haemorrhage. The most common cause of haemorrhage is trauma. The most common cause of trauma is road traffic accidents. The most common cause of road traffic accidents is speeding. The most common cause of speeding is reckless driving. The most common cause of reckless driving is alcohol. The most common cause ...
+[... truncated, total length: 4423 chars]
+============================================================
+
+[Parse Error 15] Task: clinical_knowledge
+Question: Muscle lactate production increases when:
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The answer is 'C' because the pH of the muscle falls during exercise, which activates the enzyme phosphofructokinase, increasing glycolysis and lactate production. This is known as the "anaerobic threshold." The other options are incorrect because: A) Oxygen is readily available during exercise, which would inhibit glycolysis and lactate production. B) Pyruvate is formed from glucose breakdown, and lactate is formed from pyruvate. C) The pH of the muscle falls during exercise, which ac...
+[... truncated, total length: 6216 chars]
+============================================================
+
+[Parse Error 16] Task: clinical_knowledge
+Question: Which one of the following manoeuvres is not a central painful stimulus?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Central painful stimuli are those that are not in the periphery. They are located in the spinal cord or brain. They are not in the periphery because they are not in the nerve endings. They are not in the spinal cord because they are not in the dorsal horn. They are not in the brain because they are not in the thalamus. They are not in the thalamus because they are not in the reticular formation. They are not in the reticular formation because they are not in the locus ceruleus. They ar...
+[... truncated, total length: 4458 chars]
+============================================================
+
+[Parse Error 17] Task: clinical_knowledge
+Question: Which of the following is true about the rectal examination?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The rectal examination is of value in a neurological examination. It is indicated for the assessment of some gastrointestinal disorders. The rectal examination is not of value in a neurological examination. The rectal examination is of value in a neurological examination. The rectal examination is of value in a neurological examination. The rectal examination is of value in a neurological examination. The rectal examination is of value in a neurological examination. The rectal examinat...
+[... truncated, total length: 6143 chars]
+============================================================
+
+[Parse Error 18] Task: clinical_knowledge
+Question: Wound drainage should be assessed for volume and consistency:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Wound drainage should be assessed for volume and consistency: daily. Daily assessment of wound drainage is important to monitor the progress of wound healing. It is also important to note the color, consistency, and odor of the drainage. The amount of drainage is also important. The amount of drainage is usually measured in milliliters (ml) or cubic centimeters (cc). The amount of drainage is usually measured in milliliters (ml) or cubic centimeters (cc). The amount of drainage is usua...
+[... truncated, total length: 4443 chars]
+============================================================
+
+[Parse Error 19] Task: clinical_knowledge
+Question: Which of the following groups of drugs may cause a dry mouth?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Dry mouth is a common side effect of many drugs. It is most commonly associated with anticholinergic drugs, such as tricyclic antidepressants, antihistamines, and some antipsychotics. It is also associated with some anticholinergic drugs, such as atropine, scopolamine, and benztropine. It is also associated with some anticholinergic drugs, such as atropine, scopolamine, and benztropine. It is also associated with some anticholinergic drugs, such as atropine, scopolamine, and benztropin...
+[... truncated, total length: 3804 chars]
+============================================================
+
+[Parse Error 20] Task: clinical_knowledge
+Question: Which of the following is thought to be implicated in the development of peripheral muscle fatigue d...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The answer is 'A' because inorganic phosphate is thought to be implicated in the development of peripheral muscle fatigue during multiple sprint activities. This is because inorganic phosphate is a product of ATP hydrolysis and is thought to inhibit the activity of the enzyme phosphofructokinase, which is a key enzyme in glycolysis. This inhibition of phosphofructokinase leads to a decrease in the rate of glycolysis and a subsequent decrease in the rate of ATP production. This decrease...
+[... truncated, total length: 5580 chars]
+============================================================
+
+[Parse Error 21] Task: clinical_knowledge
+Question: 960 mg of the antibacterial drug Cotrimoxazole is prescribed every 12 hours. What is the daily dose ...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Cotrimoxazole is a combination of trimethoprim and sulfamethoxazole. Trimethoprim is a bacteriostatic agent and sulfamethoxazole is a bacteriostatic agent. The combination of these two drugs is synergistic and is used to treat a wide range of infections. The usual dose of Cotrimoxazole is 960 mg every 12 hours. The usual dose of trimethoprim is 100 mg every 12 hours and the usual dose of sulfamethoxazole is 400 mg every 12 hours. The usual dose of Cotrimoxazole is 960 mg every 12 hours...
+[... truncated, total length: 3150 chars]
+============================================================
+
+[Parse Error 22] Task: professional_medicine
+Question: A 9-year-old boy is brought to the office by his parents for a well-child examination. The patient a...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of pneumonia at age 3 years, which is a risk factor for rheumatic heart disease. The patient has a grade 3/6 systolic murmur, which is consistent with aortic stenosis. The patient has a radiofemoral delay, which is consistent with aortic stenosis. The patient has left ventricular hypertrophy, which is consistent with aortic stenosis. The patient has mild cardiomegaly with left ventricular prominence, which is consistent with aortic stenosis. The patient has a ...
+[... truncated, total length: 5575 chars]
+============================================================
+
+[Parse Error 23] Task: professional_medicine
+Question: A 65-year-old woman has a 6-month history of progressive irritability, palpitations, heat intoleranc...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a 6-month history of progressive irritability, palpitations, heat intolerance, frequent bowel movements, and a 6.8-kg (15-lb) weight loss. She has had a neck mass for more than 10 years. 131I scan shows an enlarged thyroid gland with multiple areas of increased and decreased uptake. The most likely diagnosis is Graves' disease. Graves' disease is an autoimmune disorder characterized by hyperthyroidism, exophthalmos, and pretibial myxedema. The thyroid gland is diffusely...
+[... truncated, total length: 5029 chars]
+============================================================
+
+[Parse Error 24] Task: professional_medicine
+Question: A 42-year-old man comes to the physician for a follow-up examination 1 week after he passed a renal ...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The most common cause of hypercalciuria is increased intestinal absorption of calcium. The most effective treatment is a thiazide diuretic, which reduces calcium excretion by increasing calcium reabsorption in the renal tubules. The thiazide diuretic is the first-line treatment for hypercalciuria. The thiazide diuretic is the most effective treatment for hypercalciuria. The thiazide diuretic is the most effective treatment for hypercalciuria. The thiazide diuretic is the most effective...
+[... truncated, total length: 4249 chars]
+============================================================
+
+[Parse Error 25] Task: professional_medicine
+Question: While you are on rounds at a local nursing facility, the nurse mentions that your patient, a 79-year...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient's symptoms of anorexia, nausea, and weight loss are suggestive of a gastrointestinal disorder. The most common cause of gastrointestinal disorders in the elderly is peptic ulcer disease. The patient's history of congestive heart failure and her current medications (furosemide and digoxin) increase the risk of peptic ulcer disease. The presence of a peptic ulcer would explain the patient's symptoms of anorexia, nausea, and weight loss. The presence of a peptic ulcer would al...
+[... truncated, total length: 5140 chars]
+============================================================
+
+[Parse Error 26] Task: professional_medicine
+Question: A previously healthy 24-year-old woman comes to the physician because of a low-grade fever and a non...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The most common cause of community-acquired pneumonia in young adults is Mycoplasma pneumoniae. The most common cause of community-acquired pneumonia in older adults is Streptococcus pneumoniae. The most common cause of community-acquired pneumonia in children is Chlamydia pneumoniae. The most common cause of community-acquired pneumonia in patients with underlying lung disease is Haemophilus influenzae. The most common cause of community-acquired pneumonia in patients with underlying ...
+[... truncated, total length: 5952 chars]
+============================================================
+
+[Parse Error 27] Task: professional_medicine
+Question: A 32-year-old male presents to the office with the complaint of pain in his right shoulder for the p...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The supraspinatus muscle is a small muscle that originates from the supraspinous fossa of the scapula and inserts into the greater tubercle of the humerus. The supraspinatus muscle is innervated by the suprascapular nerve, which is a branch of the dorsal scapular nerve. The suprascapular nerve is a branch of the cervical plexus. The supraspinatus muscle is responsible for abduction of the shoulder joint. The supraspinatus muscle is also responsible for the initial 15 degrees of abducti...
+[... truncated, total length: 4584 chars]
+============================================================
+
+[Parse Error 28] Task: professional_medicine
+Question: A 5-year-old boy is admitted to the hospital because of a 1-week history of fever and increasingly s...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of osteomyelitis and pneumonia caused by Aspergillus fumigatus. He has an intrahepatic abscess caused by Staphylococcus aureus. He has an inability of neutrophils to kill intracellular microorganisms. This is due to a defect in the respiratory burst of neutrophils. The respiratory burst is a series of reactions that occur in neutrophils when they are exposed to microorganisms. The first step is the formation of a phagosome, which is a membrane-bound compartmen...
+[... truncated, total length: 5939 chars]
+============================================================
+
+[Parse Error 29] Task: professional_medicine
+Question: A 13-year-old girl is brought to the office for a health maintenance visit. She was diagnosed with T...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Turner syndrome is a chromosomal disorder that affects only females. It is characterized by short stature, gonadal dysgenesis, and a range of other features. Turner syndrome is caused by the absence of one X chromosome (45,X) or the presence of an abnormal X chromosome. Turner syndrome is the most common chromosomal disorder in females. Turner syndrome is a chromosomal disorder that affects only females. It is characterized by short stature, gonadal dysgenesis, and a range of other fea...
+[... truncated, total length: 5268 chars]
+============================================================
+
+[Parse Error 30] Task: professional_medicine
+Question: A 16-year-old high school student, whose prenatal course you have managed, delivers a 3256-g (7-lb 3...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The most important next step in management is to provide education for well-baby care. This is because the patient is a postpartum patient who has had a normal delivery and is breastfeeding. The patient is also a high school student who will be returning to school soon. Providing education for well-baby care will help the patient to understand the importance of breastfeeding and how to care for her baby. It will also help the patient to understand the importance of regular well-baby ch...
+[... truncated, total length: 5643 chars]
+============================================================
+
+[Parse Error 31] Task: professional_medicine
+Question: A 23-year-old woman comes to the physician for genetic counseling prior to conception. Her brother a...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Duchenne muscular dystrophy (DMD) is an X-linked recessive disorder. The gene for DMD is located on the X chromosome. The gene is large and complex, and the mutation rate is high. The disease is characterized by progressive muscle weakness and wasting, which begins in early childhood. The disease is caused by a mutation in the DMD gene, which encodes the dystrophin protein. Dystrophin is a structural protein that is important for the stability of muscle fibers. The absence of dystrophi...
+[... truncated, total length: 5243 chars]
+============================================================
+
+[Parse Error 32] Task: professional_medicine
+Question: A 3-year-old white girl is brought to the office by her parents for a follow-up visit 48 hours after...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The most appropriate step at this time is to repeat the PPD skin test. The child's history of living in a homeless shelter and her parents' history of being born in this country are both risk factors for tuberculosis. The fact that the child has been healthy until recently and has not had much medical care in the past 2 years suggests that she may have been exposed to tuberculosis recently. The fact that the child's parents are shocked by the finding suggests that they may have been un...
+[... truncated, total length: 4832 chars]
+============================================================
+
+[Parse Error 33] Task: professional_medicine
+Question: A 65-year-old female is admitted to the hospital after experiencing aphasia and right-sided hemipare...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of stroke and now has urinary incontinence. The most common cause of urinary incontinence in patients with stroke is neurogenic bladder. The bladder can be divided into three types: reflex, uninhibited, and paralytic. Reflex neurogenic bladder is the most common type of neurogenic bladder. It is characterized by a high-pressure, uninhibited detrusor contraction, which is not under voluntary control. The patient has a high-pressure, uninhibited detrusor contrac...
+[... truncated, total length: 4692 chars]
+============================================================
+
+[Parse Error 34] Task: professional_medicine
+Question: A 35-year-old man comes to the office for follow-up of sarcoidosis. His only new complaint is pain i...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has been on glucocorticoid therapy for 6 months. Glucocorticoids can cause avascular necrosis of the femoral head. The patient has pain in his legs that increases with weight-bearing. The patient has a normal neurologic examination. The patient has a normal dorsalis pedis pulse. The patient has a normal hip joint range of motion. The patient has bilateral basilar crackles on auscultation of the chest. The patient has a normal temperature. The patient has a normal blood pres...
+[... truncated, total length: 5445 chars]
+============================================================
+
+[Parse Error 35] Task: professional_medicine
+Question: A healthy 22-year-old man participates in a study of glucose metabolism. At the beginning of the stu...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The man's serum glucose concentration remains within the reference range because his body is able to maintain a steady-state glucose concentration. This is achieved by the coordinated action of several hormones, including insulin, glucagon, epinephrine, cortisol, and growth hormone. Insulin is the primary hormone that lowers blood glucose levels. Glucagon is the primary hormone that raises blood glucose levels. Epinephrine, cortisol, and growth hormone also raise blood glucose levels. ...
+[... truncated, total length: 5543 chars]
+============================================================
+
+[Parse Error 36] Task: professional_medicine
+Question: A 77-year-old female presents to the office for evaluation of a syncopal event that occurred while s...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The most common cause of syncope in the elderly is aortic stenosis. The murmur is best heard at the right upper sternal border and radiates into the neck. The murmur is typically harsh and crescendo-decrescendo in quality. The murmur is often associated with a palpable thrill and a diastolic component. The murmur is caused by turbulent blood flow across the stenotic aortic valve. The murmur is often associated with a palpable thrill and a diastolic component. The murmur is caused by tu...
+[... truncated, total length: 5433 chars]
+============================================================
+
+[Parse Error 37] Task: professional_medicine
+Question: During a study of renal glomeruli, a healthy animal kidney is kept in a vascular bath preparation at...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The filtration coefficient (Kf) is the product of the permeability of the glomerular capillary wall to water and solutes and the surface area of the capillary wall available for filtration. The filtration coefficient is determined by the permeability of the glomerular capillary wall to water and solutes and the surface area of the capillary wall available for filtration. The filtration coefficient is not affected by changes in the hydrostatic pressure or the oncotic pressure of the glo...
+[... truncated, total length: 6134 chars]
+============================================================
+
+[Parse Error 38] Task: professional_medicine
+Question: A 46-year-old man with Marfan syndrome, aortic insufficiency, and mitral regurgitation comes to the ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Marfan syndrome is a genetic disorder of connective tissue that affects the skeleton, eyes, heart, and blood vessels. The most common cardiovascular manifestation is aortic root dilatation, which can lead to aortic insufficiency, aortic dissection, and sudden death. The most common cause of death in patients with Marfan syndrome is aortic dissection. The most common cause of aortic dissection is hypertension, but it can also occur in patients with Marfan syndrome. The most common sympt...
+[... truncated, total length: 5986 chars]
+============================================================
+
+[Parse Error 39] Task: professional_medicine
+Question: A 6-month-old male Hispanic infant is brought to the office by his parents because of intermittent s...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The correct answer is C. Herniorrhaphy should be scheduled at the earliest convenient time. The correct answer is C. Herniorrhaphy should be scheduled at the earliest convenient time. The correct answer is C. Herniorrhaphy should be scheduled at the earliest convenient time. The correct answer is C. Herniorrhaphy should be scheduled at the earliest convenient time. The correct answer is C. Herniorrhaphy should be scheduled at the earliest convenient time. The correct answer is C. Herni...
+[... truncated, total length: 4713 chars]
+============================================================
+
+[Parse Error 40] Task: professional_medicine
+Question: A 17-year-old girl is brought to the physician by her mother because she has not had a menstrual per...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Amenorrhea in a young woman is a common problem. The most common causes of amenorrhea are pregnancy, hypothalamic amenorrhea, and polycystic ovarian syndrome. The most common cause of hypothalamic amenorrhea is excessive exercise. The most common cause of polycystic ovarian syndrome is obesity. The most common cause of amenorrhea in a young woman is hypothalamic amenorrhea. The most common cause of hypothalamic amenorrhea is excessive exercise. The most common cause of excessive exerci...
+[... truncated, total length: 4956 chars]
+============================================================
+
+[Parse Error 41] Task: professional_medicine
+Question: A 2-year-old boy is brought to the physician for a well-child examination. He was delivered at term ...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The most common cause of autism is a mutation in the gene encoding the protein neuroligin-4. This mutation is a trinucleotide repeat expansion, which is a type of mutation that involves the repetition of a trinucleotide sequence. Trinucleotide repeat expansions are a common cause of genetic disorders, including fragile X syndrome and Huntington disease. The neuroligin-4 gene is located on chromosome 3p25.2, and the mutation is a trinucleotide repeat expansion of the sequence CAG. This ...
+[... truncated, total length: 4912 chars]
+============================================================
+
+[Parse Error 42] Task: professional_medicine
+Question: A 37-year-old woman with right lower extremity edema is evaluated because of the sudden onset of sho...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Pulmonary arterial hypertension is a rare complication of pulmonary embolism. It is characterized by increased pulmonary vascular resistance, increased pulmonary artery pressure, and right ventricular hypertrophy. The most specific indicator of pulmonary arterial hypertension is increased pulmonary artery pressure. The most common physical findings are increased jugular venous pressure, a loud P2, and a prominent S3. The presence of an S3 is the most specific indicator of pulmonary art...
+[... truncated, total length: 5498 chars]
+============================================================
+
+[Parse Error 43] Task: professional_medicine
+Question: A 32-year-old woman, gravida 2, para 1, at 8 weeks' gestation comes to the physician for her first p...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient is at increased risk for preterm labor and delivery. The risk of preterm labor and delivery is increased in twin pregnancies. The risk of preterm labor and delivery is increased in twin pregnancies. The risk of preterm labor and delivery is increased in twin pregnancies. The risk of preterm labor and delivery is increased in twin pregnancies. The risk of preterm labor and delivery is increased in twin pregnancies. The risk of preterm labor and delivery is increased in twin ...
+[... truncated, total length: 5747 chars]
+============================================================
+
+[Parse Error 44] Task: professional_medicine
+Question: A 45-year-old woman with systemic sclerosis (scleroderma) comes to the physician because of a 3-week...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of systemic sclerosis (scleroderma) and has developed progressive shortness of breath and nonproductive cough. The pulmonary function tests show a restrictive defect, and the histologic examination of a lung biopsy specimen is most likely to show diffuse interstitial fibrosis. The histologic findings of diffuse interstitial fibrosis are characteristic of scleroderma. The histologic findings of diffuse interstitial fibrosis are characteristic of scleroderma. Th...
+[... truncated, total length: 6685 chars]
+============================================================
+
+[Parse Error 45] Task: professional_medicine
+Question: An epidemic involving 10 individuals of all ages occurs in a migrant worker camp. None of the patien...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The most likely cause of the outbreak is Haemophilus influenzae. The clinical features of the disease are fever, chills, tachypnea, sore throat, swollen glands, and severe malaise. The most common complication is pneumonia. The most common cause of the disease is Haemophilus influenzae. The most common cause of the disease is Haemophilus influenzae. The most common cause of the disease is Haemophilus influenzae. The most common cause of the disease is Haemophilus influenzae. The most c...
+[... truncated, total length: 4686 chars]
+============================================================
+
+[Parse Error 46] Task: professional_medicine
+Question: A sexually active 23-year-old man with multiple sex partners has dysuria and a yellow urethral exuda...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The organism is Neisseria gonorrhoeae, which is a diplococcus. It is a facultative intracellular organism. It has a capsule that is antigenic and is responsible for the reinfection. The capsule is antigenic and the body produces antibodies against it. The antibodies are not effective in killing the organism. The organism is able to evade the immune system by changing the antigenic structure of the capsule. This is called antigenic variation. The organism is able to change the antigenic...
+[... truncated, total length: 5559 chars]
+============================================================
+
+[Parse Error 47] Task: professional_medicine
+Question: A 75-year-old woman comes to the office because she has band-like, burning pain in her right upper a...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a band-like, burning pain in the right upper abdomen that extends from the epigastrium around to the midline of the back. The pain is not associated with nausea or vomiting. The pain is not relieved by antacids. The patient has no fever. The patient has no history of alcohol consumption. The patient has no history of gallstones. The patient has no history of pancreatitis. The patient has no history of abdominal surgery. The patient has no history of trauma. The patient ...
+[... truncated, total length: 5374 chars]
+============================================================
+
+[Parse Error 48] Task: professional_medicine
+Question: A 15-year-old girl comes to the physician because of a 3-month history of acne. Breast and pubic hai...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Acne is a common skin disorder that affects 80% of adolescents. It is a multifactorial disease that involves the pilosebaceous unit. The pilosebaceous unit consists of a hair follicle, sebaceous gland, and a duct that connects the two. The pilosebaceous unit is the site of acne. The pilosebaceous unit is a complex structure that is influenced by many hormones. The pilosebaceous unit is influenced by androgens, estrogens, and growth hormone. Androgens are the most important hormones tha...
+[... truncated, total length: 4835 chars]
+============================================================
+
+[Parse Error 49] Task: professional_medicine
+Question: A randomized controlled trial is conducted to assess the effectiveness of a new combination-drug ant...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The power of a test is the probability of rejecting the null hypothesis when it is false. In this case, the null hypothesis is that Drug X is not more effective than the standard therapy. The alternative hypothesis is that Drug X is more effective than the standard therapy. The power of the test is the probability of rejecting the null hypothesis when it is false. The power of the test is 1 minus the probability of a Type II error. The probability of a Type II error is the probability ...
+[... truncated, total length: 4771 chars]
+============================================================
+
+[Parse Error 50] Task: professional_medicine
+Question: A 62-year-old man comes to the physician because of a 2-month history of progressive fatigue and ank...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of myocardial infarction and has shortness of breath with mild exertion. He has a 3/6 systolic ejection murmur at the apex, which is consistent with mitral regurgitation. The patient has a 3/6 systolic ejection murmur at the apex, which is consistent with mitral regurgitation. The patient has a 3/6 systolic ejection murmur at the apex, which is consistent with mitral regurgitation. The patient has a 3/6 systolic ejection murmur at the apex, which is consistent...
+[... truncated, total length: 4578 chars]
+============================================================
+
+[Parse Error 51] Task: professional_medicine
+Question: A 47-year-old woman comes to the physician because of persistent nonproductive cough for 6 weeks. Sh...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a nonproductive cough, which is a common side effect of ACE inhibitors. The mechanism of this side effect is not fully understood, but it is thought to be related to the inhibition of the degradation of bradykinin. Bradykinin is a potent vasodilator that is normally degraded by ACE. The inhibition of ACE by ACE inhibitors leads to increased levels of bradykinin, which may cause cough by stimulating the cough center in the medulla. The cough is usually dry and nonproduct...
+[... truncated, total length: 4993 chars]
+============================================================
+
+[Parse Error 52] Task: professional_medicine
+Question: A 64-year-old man with non-Hodgkin lymphoma comes to the physician because of a 3-week history of pr...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The most common cause of peripheral neuropathy in patients receiving chemotherapy is vincristine. The neuropathy is dose-related and may be irreversible. The neuropathy is usually sensory, but motor involvement may occur. The neuropathy is usually reversible when the drug is stopped. The neuropathy is more common in patients with pre-existing neuropathy, such as those with diabetes or alcoholism. The neuropathy is also more common in patients receiving high doses of vincristine. The ne...
+[... truncated, total length: 5830 chars]
+============================================================
+
+[Parse Error 53] Task: anatomy
+Question: A lesion causing compression of the facial nerve at the stylomastoid foramen will cause ipsilateral
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The facial nerve (VII) emerges from the brainstem at the pontomedullary junction and exits the skull through the stylomastoid foramen. It then courses through the parotid gland and divides into five branches: temporal, zygomatic, buccal, mandibular, and cervical. The facial nerve is responsible for the motor innervation of the muscles of facial expression, the stapedius muscle, and the lacrimal gland. It also carries sensory fibers to the anterior two-thirds of the tongue. The facial n...
+[... truncated, total length: 5160 chars]
+============================================================
+
+[Parse Error 54] Task: anatomy
+Question: A patient suffers a broken neck with damage to the spinal cord at the level of the sixth cervical ve...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The spinal cord ends at the level of the first lumbar vertebra. The cervical and thoracic spinal cord ends at the level of the first and second thoracic vertebrae, respectively. The spinal cord is surrounded by the spinal canal, which is formed by the vertebral bodies and intervertebral discs above and below, and the laminae of the vertebrae on the sides. The spinal cord is surrounded by the pia mater, which is covered by the arachnoid mater. The subarachnoid space contains cerebrospin...
+[... truncated, total length: 4423 chars]
+============================================================
+
+[Parse Error 55] Task: anatomy
+Question: You notice that your patient's submandibular lymph nodes are enlarged. You would look for potential ...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The submandibular lymph nodes drain the hard palate, upper lip, upper central incisor, and lower first molar. The submental lymph nodes drain the lower lip and chin. The submental lymph nodes are located in the submental triangle, which is bounded by the midline, the anterior bellies of the digastric muscles, and the midline of the mandible. The submental lymph nodes drain the lower lip and chin. The submental lymph nodes are located in the submental triangle, which is bounded by the m...
+[... truncated, total length: 4706 chars]
+============================================================
+
+[Parse Error 56] Task: anatomy
+Question: Which of the following statements is true of the temporomandibular joint?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The temporomandibular joint is a synovial joint. The articular surfaces are covered by a thin layer of hyaline cartilage. The articular disc is a fibrocartilaginous disc that divides the joint into an upper and lower compartment. The upper compartment is the synovial cavity, and the lower compartment is the fibrous joint cavity. The articular disc is attached to the articular surfaces of the condyle and the articular surface of the articular eminence. The articular disc is composed of ...
+[... truncated, total length: 5254 chars]
+============================================================
+
+[Parse Error 57] Task: anatomy
+Question: Laryngoscopic examination of the vocal folds after suspected recurrent laryngeal nerve damage usuall...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The vocal cord on the paralyzed side is in an intermediate position between adduction and abduction. This is because the cricothyroid muscle is still functional but the interarytenoid muscles are fully active. The cricothyroid muscle is the only muscle that can abduct the vocal cord. The interarytenoid muscles are the only muscles that can adduct the vocal cord. The paralysis of the recurrent laryngeal nerve results in paralysis of the vocal cord on the paralyzed side. The paralysis of...
+[... truncated, total length: 4967 chars]
+============================================================
+
+[Parse Error 58] Task: anatomy
+Question: Gastrulation is the process of
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Gastrulation is the process of formation of mesoderm and endoderm from ectoderm. It occurs before neurulation. Gastrulation is the process of formation of mesoderm and endoderm from ectoderm. It occurs before neurulation. Gastrulation is the process of formation of mesoderm and endoderm from ectoderm. It occurs before neurulation. Gastrulation is the process of formation of mesoderm and endoderm from ectoderm. It occurs before neurulation. Gastrulation is the process of formation of me...
+[... truncated, total length: 4737 chars]
+============================================================
+
+[Parse Error 59] Task: anatomy
+Question: A pulse may be felt on a patient's face where the
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The facial artery is a branch of the external carotid artery. It supplies the face and nose. It runs in the parotid gland and then crosses the face. It crosses the face in the parotid gland and then crosses the face in the parotid gland and then crosses the face in the parotid gland and then crosses the face in the parotid gland and then crosses the face in the parotid gland and then crosses the face in the parotid gland and then crosses the face in the parotid gland and then crosses t...
+[... truncated, total length: 4382 chars]
+============================================================
+
+[Parse Error 60] Task: anatomy
+Question: Food is prevented from entering the larynx during the pharyngeal phase of swallowing by
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The pharyngeal phase of swallowing is initiated by the voluntary act of swallowing. The food bolus is propelled posteriorly by the tongue and the soft palate. The soft palate elevates to close off the nasopharynx. The larynx is pulled upward and forward by the hyoid bone and the muscles of the pharynx. The laryngeal entrance is closed by the constriction of the cricoarytenoid muscles and the upward movement of the epiglottis. The epiglottis is a leaf-shaped structure that lies at the b...
+[... truncated, total length: 5074 chars]
+============================================================
+
+[Parse Error 61] Task: anatomy
+Question: Complete bilateral cleft palate is due to failure of fusion of the
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The palatine processes fuse with the frontonasal processes to form the hard palate. The secondary nasal processes fuse with the frontonasal processes to form the soft palate. The mandibular processes fuse with the frontonasal processes to form the anterior nasal spine. The failure of fusion of any of these processes results in a cleft palate. The cleft palate is a congenital defect of the palate. It is a common congenital anomaly. It is a failure of fusion of the palatine processes, fr...
+[... truncated, total length: 5437 chars]
+============================================================
+
+[Parse Error 62] Task: anatomy
+Question: Which of the following organs removes bilirubin from the blood, manufactures plasma proteins, and is...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The liver is the largest gland in the body. It is situated in the upper right quadrant of the abdominal cavity, beneath the diaphragm. It is a brownish-red organ, weighing about 1,500 g in the adult. The liver is divided into two lobes, right and left, by the falciform ligament. The right lobe is further divided into anterior and posterior segments by the ligamentum teres. The left lobe is divided into medial and lateral segments by the ligamentum venosum. The liver is supplied by the ...
+[... truncated, total length: 4890 chars]
+============================================================
+
+[Parse Error 63] Task: anatomy
+Question: The bones of the viscerocranium develop initially by
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The bones of the viscerocranium develop initially by endochondral ossification and follow the neural growth pattern. The bones of the viscerocranium are the mandible, maxilla, palatine, vomer, and the nasal conchae. The bones of the viscerocranium develop initially by endochondral ossification and follow the neural growth pattern. The bones of the viscerocranium develop initially by endochondral ossification and follow the neural growth pattern. The bones of the viscerocranium develop ...
+[... truncated, total length: 4937 chars]
+============================================================
+
+[Parse Error 64] Task: anatomy
+Question: The physician directs the medical assistant to complete a request form for an X-ray study of the fib...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The fibula is a long bone in the lower leg. It runs parallel to the tibia along the outer side of the leg. It is the smaller of the two bones in the lower leg, the other being the tibia. The fibula is located on the lateral side of the tibia and is the smaller of the two bones. It is a long, thin bone that runs parallel to the tibia along the outer side of the leg. The fibula is the smaller of the two bones in the lower leg, the other being the tibia. It is located on the lateral side ...
+[... truncated, total length: 4379 chars]
+============================================================
+
+[Parse Error 65] Task: anatomy
+Question: The coronal suture joins the
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The coronal suture is a fibrous joint that joins the frontal bone to the parietal bones. It is also known as the bregmatic suture. It is a type of synchondrosis. It is a type of fibrous joint. It is a type of synchondrosis. It is a type of fibrous joint. It is a type of synchondrosis. It is a type of fibrous joint. It is a type of synchondrosis. It is a type of fibrous joint. It is a type of synchondrosis. It is a type of fibrous joint. It is a type of synchondrosis. It is a type of fi...
+[... truncated, total length: 3766 chars]
+============================================================
+
+[Parse Error 66] Task: anatomy
+Question: If you run your finger down the anterior midline of a patient's extended neck from chin to sternal n...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The hyoid bone is the only bone in the body that does not articulate with any other bone. It is situated at the level of the third cervical vertebra. The cricoid cartilage is the lowest cartilage of the larynx and is situated at the level of the sixth cervical vertebra. The thyroid cartilage is the largest cartilage of the larynx and is situated at the level of the second to the fourth cervical vertebrae. The thyroid cartilage is the largest cartilage of the larynx and is situated at t...
+[... truncated, total length: 5408 chars]
+============================================================
+
+[Parse Error 67] Task: anatomy
+Question: Which sequence describes the systemic circulation?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The systemic circulation is the part of the circulatory system that carries blood away from the heart to the rest of the body, to the exclusion of the lungs. It is the process by which oxygenated blood is supplied to the body and deoxygenated blood is returned to the heart. The systemic circulation is the second major part of the circulatory system, the first being the pulmonary circulation. The systemic circulation is a high-pressure circuit. The systemic circulation begins at the aor...
+[... truncated, total length: 4816 chars]
+============================================================
+
+[Parse Error 68] Task: anatomy
+Question: A malignant tumour is damaging the patient's glossopharyngeal nerve. They will experience
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The glossopharyngeal nerve (IX) supplies the posterior third of the tongue with taste and the anterior two-thirds with somaesthetic sensation. The vagus nerve (X) supplies the posterior third of the tongue with taste and the anterior two-thirds with somaesthetic sensation. The lingual nerve (a branch of the mandibular nerve) supplies the anterior two-thirds of the tongue with taste and somaesthetic sensation. The hypoglossal nerve (XII) supplies the muscles of the tongue. The glossopha...
+[... truncated, total length: 4329 chars]
+============================================================
+
+[Parse Error 69] Task: anatomy
+Question: A possible effect of damage to the third cranial nerve by trauma to the orbit is
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The third cranial nerve (oculomotor nerve) is a motor nerve that supplies most of the muscles of the eye. It also supplies the sphincter pupillae and the ciliary muscle. Damage to the third cranial nerve can result in ptosis, pupillary dilation, and loss of ocular movements. The third cranial nerve is the most commonly injured cranial nerve. The most common cause of third cranial nerve palsy is diabetes mellitus. The second most common cause is trauma. The third cranial nerve is the mo...
+[... truncated, total length: 5398 chars]
+============================================================
+
+[Parse Error 70] Task: anatomy
+Question: A patient cuts a peripheral motor nerve in their wrist when they fall through a plate glass window. ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The answer is B. Flaccid paralysis. The muscles that are normally innervated by a peripheral motor nerve will undergo atrophy and weakness if the nerve does not regenerate. This is because the muscle fibers are no longer receiving the necessary nerve impulses to contract. The muscle fibers will eventually undergo atrophy and the muscle will become flaccid. The muscle will also lose its normal tone and reflexes. The muscle will also lose its normal tone and reflexes. The muscle will als...
+[... truncated, total length: 4818 chars]
+============================================================
+
+[Parse Error 71] Task: anatomy
+Question: The crown of a very carious tooth suddenly fractures while the patient is standing eating at a take-...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The right main bronchus is wider and more vertical than the left. This is because the right main bronchus is a continuation of the trachea, whereas the left main bronchus is a continuation of the left bronchus. The right main bronchus is also more anterior than the left main bronchus. The right main bronchus is also more anterior than the left main bronchus. The right main bronchus is also more anterior than the left main bronchus. The right main bronchus is also more anterior than the...
+[... truncated, total length: 4799 chars]
+============================================================
+
+[Parse Error 72] Task: anatomy
+Question: Which of one of the following statements about the postnatal growth of the maxilla is correct?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The correct answer is option 'D'. The intermaxillary suture closes about eight years postnatally. The zygomaticomaxillary sutures contribute to increase in height and length of the maxilla. The intermaxillary suture closes about eight years postnatally. The intermaxillary suture closes about eight years postnatally. The intermaxillary suture closes about eight years postnatally. The intermaxillary suture closes about eight years postnatally. The intermaxillary suture closes about eight...
+[... truncated, total length: 5025 chars]
+============================================================
+
+[Parse Error 73] Task: anatomy
+Question: Which of the following paranasal sinuses open into the middle meatus?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The anterior ethmoidal sinuses open into the middle meatus. The anterior ethmoidal sinuses are the most anterior of the ethmoidal sinuses. They are located in the anterior part of the superior meatus of the nose. The anterior ethmoidal sinuses are separated from the anterior ethmoidal cells by a thin bony plate. The anterior ethmoidal sinuses are separated from the frontal sinuses by a thin bony plate. The anterior ethmoidal sinuses are separated from the maxillary sinuses by a thin bo...
+[... truncated, total length: 4710 chars]
+============================================================
+
+[Parse Error 74] Task: anatomy
+Question: Which muscle is the most active during a right lateral excursion of the mandible?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The lateral pterygoid muscle is a muscle of the head. It is a muscle of mastication. It is situated in the infratemporal fossa. It is a long, flat muscle, situated in the infratemporal fossa. It is a muscle of mastication. It is situated in the infratemporal fossa. It is a long, flat muscle, situated in the infratemporal fossa. It is a muscle of mastication. It is situated in the infratemporal fossa. It is a long, flat muscle, situated in the infratemporal fossa. It is a muscle of mast...
+[... truncated, total length: 3927 chars]
+============================================================
+
+[Parse Error 75] Task: anatomy
+Question: In a patient with a normal healthy mouth, you would expect the mucosa covering the alveolar process ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The mucosa covering the alveolar process supporting the mandibular teeth is called the gingiva. It is a specialized type of oral mucosa that is firmly attached to the underlying bone. The gingiva is divided into two parts: the free gingiva and the attached gingiva. The free gingiva is the portion of the gingiva that is not attached to the underlying bone. It is the part of the gingiva that is visible when the mouth is open. The attached gingiva is the portion of the gingiva that is att...
+[... truncated, total length: 4856 chars]
+============================================================
+
+[Parse Error 76] Task: anatomy
+Question: You suspect that your patient has an enlarged submandibular salivary gland. You expect the enlarged ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The submandibular salivary gland is the largest of the three major salivary glands. It is located in the floor of the mouth, just anterior to the mylohyoid muscle. The gland is enclosed in a fascial sheath, which is continuous with the deep cervical fascia. The gland is divided into two lobes by the mylohyoid muscle. The gland is palpable intraorally, just anterior to the mylohyoid muscle. The gland is also palpable extraorally, just anterior to the angle of the mandible. The gland is ...
+[... truncated, total length: 4353 chars]
+============================================================
+
+[Parse Error 77] Task: medical_genetics
+Question: If the frequency of males affected with an X-linked recessive condition in a human population is .10...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The frequency of males affected with an X-linked recessive condition in a human population is .10 (one in ten). The frequency of females affected with an X-linked recessive condition is 1/1000. The frequency of females carriers of an X-linked recessive condition is 1/100. The frequency of males carriers of an X-linked recessive condition is 1/10000. The frequency of males with an X-linked recessive condition is 1/10. The frequency of females with an X-linked recessive condition is 1/10...
+[... truncated, total length: 4039 chars]
+============================================================
+
+[Parse Error 78] Task: medical_genetics
+Question: Normal adult haemoglobin (Hb A) consists of:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The normal adult haemoglobin (Hb A) consists of two α (alpha) and two β (beta) chains. The α (alpha) chain is a 141 amino acid polypeptide with a molecular weight of 16,000. The β (beta) chain is a 146 amino acid polypeptide with a molecular weight of 16,000. The α (alpha) and β (beta) chains are encoded by separate genes on chromosome 16. The α (alpha) and β (beta) chains are encoded by separate genes on chromosome 16. The α (alpha) and β (beta) chains are encoded by separate genes on...
+[... truncated, total length: 3791 chars]
+============================================================
+
+[Parse Error 79] Task: medical_genetics
+Question: In a condition such as schizophrenia the recurrence risk will be greatest for which of the following...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The recurrence risk is highest for the brother of an affected individual. The recurrence risk is highest for the brother of an affected individual. The recurrence risk is highest for the brother of an affected individual. The recurrence risk is highest for the brother of an affected individual. The recurrence risk is highest for the brother of an affected individual. The recurrence risk is highest for the brother of an affected individual. The recurrence risk is highest for the brother...
+[... truncated, total length: 5828 chars]
+============================================================
+
+[Parse Error 80] Task: medical_genetics
+Question: Assuming Hardy-Weinberg equilibrium, the genoypte frequency of heterozygotes, if the frequency of th...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The Hardy-Weinberg equilibrium states that the genotype frequencies in a population will remain constant from generation to generation in the absence of evolution, mutation, gene flow, genetic drift, and natural selection. The Hardy-Weinberg equation is p2 + 2pq + q2 = 1, where p is the frequency of the dominant allele and q is the frequency of the recessive allele. The frequency of heterozygotes (q) can be calculated as q = √(p2 + q2 - 1). In this question, the frequency of the two al...
+[... truncated, total length: 2244 chars]
+============================================================
+
+[Parse Error 81] Task: medical_genetics
+Question: ______ explained genetic disorders such as alkaptonuria and albinism.
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The answer is 'B' because dominant genes have. Dominant genes have a greater effect on the phenotype than recessive genes. Dominant genes are expressed in the phenotype even if only one copy of the gene is present. Recessive genes are expressed in the phenotype only if two copies of the gene are present. X chromosomes are the sex chromosomes in humans. Y chromosomes are the sex chromosomes in humans. Recessive inheritance has. X chromosomes are the sex chromosomes in humans. Y chromoso...
+[... truncated, total length: 5287 chars]
+============================================================
+
+[Parse Error 82] Task: medical_genetics
+Question: Which of the following conditions shows anticipation in paternal transmission?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Anticipation is a phenomenon in which the severity of a disease increases with each successive generation. It is seen in X-linked dominant disorders. In X-linked dominant disorders, the mother is affected and the sons are affected with a severity greater than that of their mother. The daughters are unaffected carriers. The sons of affected fathers are unaffected carriers. The daughters of affected fathers are affected. The sons of affected daughters are affected with a severity greater...
+[... truncated, total length: 5921 chars]
+============================================================
+
+[Parse Error 83] Task: medical_genetics
+Question: Severe anaemia at birth is a feature of what?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Beta-thalassaemia is a common cause of severe anaemia at birth. It is a genetic disorder of haemoglobin synthesis. It is caused by a mutation in the beta-globin gene. The severity of the disease depends on the number of mutations present. The most common mutation is a deletion of 3 base pairs in the beta-globin gene. This results in the production of a defective beta-globin chain. The defective beta-globin chain cannot form normal haemoglobin. This results in the formation of unstable ...
+[... truncated, total length: 5044 chars]
+============================================================
+
+[Parse Error 84] Task: medical_genetics
+Question: On average, how many fragments would a restriction enzyme which recognizes a specific 4 base sequenc...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The number of fragments produced by a restriction enzyme is equal to the number of recognition sites in the DNA. The recognition site of a restriction enzyme is a specific sequence of bases in the DNA. The number of recognition sites in a DNA molecule is equal to the number of times the recognition site appears in the DNA. The recognition site of a restriction enzyme is usually 4 to 8 bases long. The number of recognition sites in a DNA molecule is equal to the number of times the reco...
+[... truncated, total length: 4963 chars]
+============================================================
+
+[Parse Error 85] Task: medical_genetics
+Question: Assuming that the level of glucose is low, a mutation in the repressor associated with the lac opero...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The lac operon is a bacterial operon that is responsible for the synthesis of enzymes involved in the metabolism of lactose. The operon consists of three structural genes: lacZ, lacY, and lacA. The lac operon is regulated by a repressor protein that binds to the operator region of the operon. The repressor protein is synthesized from the lacI gene. The repressor protein binds to the operator region of the operon and prevents the transcription of the operon. The repressor protein is ina...
+[... truncated, total length: 4523 chars]
+============================================================
+
+[Parse Error 86] Task: medical_genetics
+Question: Leber's hereditary optic atrophy is caused by a mutation in:
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Leber's hereditary optic atrophy is a rare, maternally inherited disorder that causes a degeneration of the optic nerve. It is caused by a mutation in the mitochondrial DNA. The mutation is inherited from the mother and is present in all the mitochondria of the affected individual. The mutation is a point mutation in the mitochondrial DNA, which results in a change in the amino acid sequence of the protein encoded by the gene. The mutation is located in the gene that encodes the enzyme...
+[... truncated, total length: 5569 chars]
+============================================================
+
+[Parse Error 87] Task: medical_genetics
+Question: Regarding exons, which, if any, of the following statements is correct?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The first exon of a protein-coding gene always contains the translational start site. The last exon of a protein-coding gene always contains the normal termination codon. A coding exon is always translated in just one of the three possible forward reading frames. Some exons in protein-coding genes consist of noncoding DNA. The first exon of a protein-coding gene always contains the translational start site. The last exon of a protein-coding gene always contains the normal termination c...
+[... truncated, total length: 5637 chars]
+============================================================
+
+[Parse Error 88] Task: medical_genetics
+Question: An increase in the inbreeding coefficient, F, is likely to result in:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Inbreeding is the mating of closely related individuals. Inbreeding increases the proportion of homozygous individuals in a population. This is because inbreeding increases the probability that two copies of a gene will be identical by descent. Inbreeding also increases the probability that two alleles will be identical by descent. Inbreeding can result in a number of problems, including reduced fertility, increased mortality, and reduced viability. Inbreeding can also result in the ex...
+[... truncated, total length: 5539 chars]
+============================================================
+
+[Parse Error 89] Task: medical_genetics
+Question: Which of the following findings on prenatal ultrasound examination would not raise suspicion of a ch...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Chromosomal abnormalities are associated with a variety of structural anomalies. The most common chromosomal abnormalities are trisomies, monosomies, and sex chromosome abnormalities. The most common trisomy is trisomy 21 (Down syndrome). The most common monosomy is monosomy X (Turner syndrome). The most common sex chromosome abnormality is Klinefelter syndrome (47, XXY). The most common trisomy is trisomy 21 (Down syndrome). The most common monosomy is monosomy X (Turner syndrome). Th...
+[... truncated, total length: 4518 chars]
+============================================================
+
+[Parse Error 90] Task: medical_genetics
+Question: Which of the following disorders is not suitable for population carrier screening?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Tay-Sachs disease is a lysosomal storage disorder caused by a deficiency of the enzyme hexosaminidase A. It is a recessive disorder, and the carrier frequency is 1/25 in the Ashkenazi Jewish population. The carrier screening test is a simple enzyme assay. The enzyme assay is a simple, rapid, and inexpensive test. It is a good test for carrier screening in the Ashkenazi Jewish population. The enzyme assay is not suitable for carrier screening in other populations because of the low carr...
+[... truncated, total length: 5525 chars]
+============================================================
+
+[Parse Error 91] Task: medical_genetics
+Question: The most common chromosome abnormality in first trimester spontaneous miscarriages is:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Trisomy is the most common chromosome abnormality in first trimester spontaneous miscarriages. It is the presence of an extra chromosome in a cell. It is a type of aneuploidy. It is the most common type of chromosomal abnormality. It is the most common cause of miscarriage. It is the most common cause of birth defects. It is the most common cause of mental retardation. It is the most common cause of infertility. It is the most common cause of stillbirth. It is the most common cause of ...
+[... truncated, total length: 5304 chars]
+============================================================
+
+[Parse Error 92] Task: medical_genetics
+Question: Which of the following karyotypes is not compatible with survival to birth?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The most common trisomy is trisomy 21, which is associated with Down syndrome. Trisomy 18 is associated with Edwards syndrome, and trisomy 13 is associated with Patau syndrome. Trisomy X is associated with the Klinefelter syndrome. The most common sex chromosome abnormality is the Klinefelter syndrome (47,XXY). The most common autosomal trisomy is trisomy 21. The most common autosomal monosomy is trisomy 18. The most common autosomal monosomy is trisomy 13. The most common autosomal mo...
+[... truncated, total length: 3967 chars]
+============================================================
+
+[Parse Error 93] Task: medical_genetics
+Question: Pseudocholinesterase deficiency is associated with increased sensitivity to what?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Pseudocholinesterase deficiency is associated with increased sensitivity to succinylcholine. Succinylcholine is a depolarizing neuromuscular blocking agent. It is a synthetic compound that is structurally similar to acetylcholine. It binds to nicotinic receptors and causes depolarization of the muscle membrane. The depolarization is followed by a refractory period during which the muscle is unable to respond to further stimulation. The duration of the action of succinylcholine is longe...
+[... truncated, total length: 5203 chars]
+============================================================
+
+[Parse Error 94] Task: medical_genetics
+Question: Which of the following conditions is caused by a trinucleotide (triplet) repeat expansion?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Trinucleotide repeat expansion is a mechanism of mutation that is responsible for several genetic disorders. The trinucleotide repeats are usually located in the non-coding regions of the gene. The trinucleotide repeats are usually located in the non-coding regions of the gene. The trinucleotide repeats are usually located in the non-coding regions of the gene. The trinucleotide repeats are usually located in the non-coding regions of the gene. The trinucleotide repeats are usually loc...
+[... truncated, total length: 5140 chars]
+============================================================
+
+[Parse Error 95] Task: medical_genetics
+Question: Most new mutations appear to be
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Most new mutations appear to be deleterious. This is because most new mutations are likely to be harmful, as they are likely to disrupt the function of a gene or protein. This is known as the "mutation load" hypothesis. The mutation load hypothesis states that the average fitness of a population is reduced by the presence of deleterious mutations. The mutation load hypothesis is supported by a number of lines of evidence. For example, studies of mutation rates in humans have shown that...
+[... truncated, total length: 5153 chars]
+============================================================
+
+[Parse Error 96] Task: medical_genetics
+Question: A high blood ammonia level occurs in:
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The enzyme ornithine transcarbamylase (OTC) deficiency is the most common cause of hyperammonaemia. The enzyme OTC is present in the liver and is responsible for the conversion of carbamoyl phosphate to citrulline. The enzyme OTC is also present in the brain and is responsible for the conversion of carbamoyl phosphate to carbamoyl aspartate. The enzyme OTC is also present in the kidney and is responsible for the conversion of carbamoyl phosphate to carbamoyl phosphate. The enzyme OTC i...
+[... truncated, total length: 4879 chars]
+============================================================
+
+[Parse Error 97] Task: medical_genetics
+Question: In genome-wide association studies, known SNPs explain ______ of the variation in body mass index de...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The answer is 'B' because the heritability of BMI is 50% and the known SNPs explain less than 1% of the variation in BMI. The remaining 49% of the variation in BMI is due to unknown genetic and environmental factors. The heritability of BMI is 50% and the known SNPs explain less than 1% of the variation in BMI. The remaining 49% of the variation in BMI is due to unknown genetic and environmental factors. The heritability of BMI is 50% and the known SNPs explain less than 1% of the vari...
+[... truncated, total length: 4146 chars]
+============================================================
+
+[Parse Error 98] Task: college_medicine
+Question: Performance enhancing synthetic steroids are based on the structure of the hormone:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Performance enhancing synthetic steroids are based on the structure of the hormone testosterone. Testosterone is a steroid hormone from the androgen group and is found in mammals, reptiles, birds, and other vertebrates. In mammals, testosterone is primarily secreted by the testicles of male animals and by the ovaries of female animals, although small amounts are also secreted by the adrenal glands. It is the principal male sex hormone and an anabolic steroid. Testosterone is also the p...
+[... truncated, total length: 5163 chars]
+============================================================
+
+[Parse Error 99] Task: college_medicine
+Question: Perchloric acid (HClO4) is considered one of the stronger acids in existence. Which of the following...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Strong acids are those that completely dissociate in water. They have a large Ka value. HClO4 is a strong acid. It has a Ka value of 1.0 x 10^7. It is a strong acid because it has a stable conjugate base. The conjugate base of HClO4 is ClO4-. It is a stable ion because it has a complete octet of electrons. The conjugate base of HClO4 is a good base. It can accept a proton from water. HClO4 is a strong acid because it has a stable conjugate base. HClO4 is a strong acid because it has a ...
+[... truncated, total length: 4038 chars]
+============================================================
+
+[Parse Error 100] Task: college_medicine
+Question: A descript amount of 2-bromobutane is placed into a strong solution of ethanol and allowed to comple...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The major product of the reaction is 2-butene. The minor product is 1-butene. The reaction is a dehydration of 2-bromobutane. The dehydration of 2-bromobutane is a good example of an E1 mechanism. The major product is 2-butene. The minor product is 1-butene. The dehydration of 2-bromobutane is a good example of an E1 mechanism. The major product is 2-butene. The minor product is 1-butene. The dehydration of 2-bromobutane is a good example of an E1 mechanism. The major product is 2-bute...
+[... truncated, total length: 3691 chars]
+============================================================
+
+[Parse Error 101] Task: college_medicine
+Question: A hedonic teenager of wayward morals, in one night, sequentially i) has consensual sexual intercours...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The answer is 'D' because the order of violation of societal norms is from most to least severe. The most severe violation is taboo, followed by the law, then folkways, and the least severe is mores. The order of the options is from most to least severe, so the correct answer is 'D'.
+============================================================
+
+[Parse Error 102] Task: college_medicine
+Question: A new enzyme is found in a transgenic mice that participates in synthesis of an unknown product usin...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The enzyme catalyzes a process that switches a nitrogen group on one reactant to the other reactant. This is a transfer of a nitrogen group. Transferases are enzymes that transfer a group from one molecule to another. They are classified as EC 2.7. Transferases are divided into two main groups: those that transfer a group from a donor molecule to an acceptor molecule (EC 2.7.1) and those that transfer a group from an acceptor molecule to a donor molecule (EC 20.7.2). The enzyme catalyz...
+[... truncated, total length: 4407 chars]
+============================================================
+
+[Parse Error 103] Task: college_medicine
+Question: The genome is:
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The genome is the entire DNA sequence of an organism. It includes all of the organism's genes as well as the non-coding sequences of DNA. The genome is the complete set of genetic instructions encoded in an organism's DNA. The genome is the complete set of genetic instructions encoded in an organism's DNA. The genome is the complete set of genetic instructions encoded in an organism's DNA. The genome is the complete set of genetic instructions encoded in an organism's DNA. The genome i...
+[... truncated, total length: 5421 chars]
+============================================================
+
+[Parse Error 104] Task: college_medicine
+Question: Which of the following are steroid-based molecules?
+I. Testosterone
+II. Triglycerides
+III. Progester...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Steroids are a class of lipids that are characterized by a carbon skeleton of four fused rings. The steroid skeleton is the basis of steroid hormones, cholesterol, and other steroids. Steroids are derived from the triterpene squalene and are found in animals, fungi, and plants. Steroids are classified into five groups: steroids, sterols, sterolins, steroid hormones, and steroid precursors. Steroids are a class of lipids that are characterized by a carbon skeleton of four fused rings. T...
+[... truncated, total length: 4677 chars]
+============================================================
+
+[Parse Error 105] Task: college_medicine
+Question: Most of the free fatty acids are transported in the blood:
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Free fatty acids are transported in the blood as lipoproteins. Lipoproteins are complexes of lipids and proteins. They are synthesized in the liver and intestinal mucosa. Lipoproteins are classified into five types: chylomicrons, very low density lipoproteins (VLDL), low density lipoproteins (LDL), high density lipoproteins (HDL), and lipoprotein a (Lp(a)). Chylomicrons are the largest lipoproteins. They are synthesized in the intestinal mucosa and transported to the liver. They are co...
+[... truncated, total length: 4968 chars]
+============================================================
+
+[Parse Error 106] Task: college_medicine
+Question: An individual is born with a mutation causing her to partially retain a form of fetal hemoglobin int...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Fetal hemoglobin has a higher affinity for oxygen than adult hemoglobin. This means that fetal hemoglobin binds oxygen more tightly than adult hemoglobin. This is advantageous for the fetus, as it allows the fetus to extract oxygen from the maternal bloodstream, which has a lower oxygen concentration than the fetal bloodstream. However, this is disadvantageous for the adult, as it means that adult hemoglobin cannot release oxygen as easily as fetal hemoglobin. This is known as the "oxy...
+[... truncated, total length: 4884 chars]
+============================================================
+
+[Parse Error 107] Task: college_medicine
+Question: A teacher sets up a reward system for her elementary school students. At the end of each day, she gi...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The answer is A. Variable ratio schedules create the strongest responses and behavior that is the least susceptible to extinction. This is because the variable ratio schedule is the most resistant to extinction. The variable ratio schedule is a schedule of reinforcement in which a reinforcer is delivered after an unpredictable number of responses. This schedule is the most resistant to extinction because the organism cannot predict when the reinforcer will be delivered. This unpredicta...
+[... truncated, total length: 6353 chars]
+============================================================
+
+[Parse Error 108] Task: college_medicine
+Question: The net production of ATP via substrate-level phosphorylation in glycolysis is:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Glycolysis is the process by which glucose is broken down to produce ATP. Glycolysis occurs in the cytoplasm of cells. Glycolysis is a series of reactions that occur in the cytoplasm of cells. Glycolysis is the first step in the breakdown of glucose. Glycolysis is the process by which glucose is broken down to produce ATP. Glycolysis occurs in the cytoplasm of cells. Glycolysis is the first step in the breakdown of glucose. Glycolysis is the process by which glucose is broken down to p...
+[... truncated, total length: 4645 chars]
+============================================================
+
+[Parse Error 109] Task: college_medicine
+Question: How many CO2 and ATP molecules are formed during one complete turn of the tricarboxylic acid cycle (...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The tricarboxylic acid cycle (Krebs' cycle) is a series of chemical reactions that takes place in the mitochondria of cells. It is a key step in cellular respiration, the process by which cells generate energy from food. The tricarboxylic acid cycle is a cyclic process, meaning that it starts and ends with the same molecule. The tricarboxylic acid cycle is also known as the citric acid cycle or the Krebs cycle.
+
+The tricarboxylic acid cycle is a series of chemical reactions that takes ...
+[... truncated, total length: 4815 chars]
+============================================================
+
+[Parse Error 110] Task: college_medicine
+Question: In a fit of passion, the spectator of a political debate exclaims that “welfare recipients are all l...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The question is about the thought process of a spectator in a political debate. The spectator's thought process is an example of prejudice. Prejudice is a preconceived opinion or feeling, not based on reason or actual experience. It is a preconceived opinion or feeling that is not based on reason or actual experience. It is a preconceived opinion or feeling that is not based on reason or actual experience. It is a preconceived opinion or feeling that is not based on reason or actual ex...
+[... truncated, total length: 4844 chars]
+============================================================
+
+[Parse Error 111] Task: college_medicine
+Question: Using this formula, if a reaction was provided with 84g of ethane and unlimited oxygen, how many gra...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The balanced equation is C2H6 + 7/2O2 → 2CO2 + 3H2O. The molar mass of C2H6 is 30 g/mol. The molar mass of CO2 is 44 g/mol. The molar mass of H2O is 18 g/mol. The molar mass of O2 is 32 g/mol. The molar mass of CO2 is 44 g/mol. The molar mass of H2O is 18 g/mol. The molar mass of O2 is 32 g/mol. The molar mass of CO2 is 44 g/mol. The molar mass of H2O is 18 g/mol. The molar mass of O2 is 32 g/mol. The molar mass of CO2 is 44 g/mol. The molar mass of H2O is 18 g/mol. The molar mass of O...
+[... truncated, total length: 2651 chars]
+============================================================
+
+[Parse Error 112] Task: college_medicine
+Question: In a double stranded molecule of DNA, the ratio of purines : pyrimidines is:
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The answer is 'A' because the ratio of purines to pyrimidines in DNA is not always 1:1. It is determined by the base sequence in RNA. The base sequence in RNA determines the base sequence in DNA. The base sequence in DNA determines the base sequence in RNA. The base sequence in RNA determines the base sequence in DNA. The base sequence in DNA determines the base sequence in RNA. The base sequence in RNA determines the base sequence in DNA. The base sequence in DNA determines the base s...
+[... truncated, total length: 5236 chars]
+============================================================
+
+[Parse Error 113] Task: college_medicine
+Question: Phophocreatine resynthesis during recovery from exercise is inhibited by:
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Phosphocreatine resynthesis during recovery from exercise is inhibited by an excess of oxygen. This is because the resynthesis of phosphocreatine is an anaerobic process. The resynthesis of phosphocreatine is inhibited by an excess of oxygen because the resynthesis of phosphocreatine is an anaerobic process. The resynthesis of phosphocreatine is inhibited by an excess of oxygen because the resynthesis of phosphocreatine is an anaerobic process. The resynthesis of phosphocreatine is inh...
+[... truncated, total length: 4914 chars]
+============================================================
+
+[Parse Error 114] Task: college_medicine
+Question: After what period of time does maximal dynamic exercise become predominantly aerobic?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The aerobic system is the primary energy system used during prolonged exercise. The aerobic system is the most efficient energy system and is used during low to moderate intensity exercise. The aerobic system is also used during high intensity exercise, but it is not the primary energy system used during high intensity exercise. The aerobic system is the primary energy system used during low to moderate intensity exercise because it is the most efficient energy system. The aerobic syst...
+[... truncated, total length: 5942 chars]
+============================================================
+
+[Parse Error 115] Task: college_medicine
+Question: Mg(OH)2 is slowly dissolved in 500 mL of 25 oC water until the solution becomes fully saturated. Whi...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The solubility product constant (Ksp) of Mg(OH)2 is 1.8 x 10^-11. The solubility of Mg(OH)2 in water is 0.0012 M. The solubility product constant (Ksp) of MgCl2 is 1.8 x 10^-5. The solubility of MgCl2 in water is 0.0012 M. The solubility product constant (Ksp) of Mg(OH)2 is 1.8 x 10^-11. The solubility of Mg(OH)2 in water is 0.0012 M. The solubility product constant (Ksp) of MgCl2 is 1.8 x 10^-5. The solubility of MgCl2 in water is 0.0012 M. The solubility product constant (Ksp) of Mg(...
+[... truncated, total length: 2634 chars]
+============================================================
+
+[Parse Error 116] Task: college_medicine
+Question: Myoclonic epilepsy and ragged-red fiber (MERRF) is an extremely rare disorder that affects neuromusc...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: MERRF is a maternally inherited disorder. The mtDNA is inherited solely from the mother. The mtDNA is not subject to crossing over or recombination. The mtDNA is not subject to the same repair mechanisms as nuclear DNA. The mtDNA is not subject to the same repair mechanisms as nuclear DNA. The mtDNA is not subject to the same repair mechanisms as nuclear DNA. The mtDNA is not subject to the same repair mechanisms as nuclear DNA. The mtDNA is not subject to the same repair mechanisms as...
+[... truncated, total length: 4844 chars]
+============================================================
+
+[Parse Error 117] Task: college_medicine
+Question: Muscle lactate production increases when:
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The production of lactate is a result of anaerobic glycolysis. This occurs when the muscle is unable to meet its energy demands through aerobic metabolism. This is due to a lack of oxygen (hypoxia) or an inability to use oxygen (e.g., in the case of mitochondrial dysfunction). The production of lactate is a result of the inability of the muscle to use oxygen to produce ATP. The production of lactate is a result of the inability of the muscle to use oxygen to produce ATP. The production...
+[... truncated, total length: 5068 chars]
+============================================================
+
+[Parse Error 118] Task: college_medicine
+Question: In nerve cells, microtubule-associated proteins (MAPs), most notably MAP2 and MAP tau, act to stabil...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Microtubules are involved in the formation of the spindle apparatus during mitosis. The spindle apparatus is a structure that forms during cell division and is responsible for separating the chromosomes to opposite poles of the cell. Microtubules are also involved in the formation of the centrioles, which are structures that are involved in the formation of the spindle apparatus. In addition, microtubules are involved in the formation of the cilia and flagella, which are structures tha...
+[... truncated, total length: 5161 chars]
+============================================================
+
+[Parse Error 119] Task: college_biology
+Question: Synthesis of an RNA/DNA hybrid from a single-stranded RNA template requires
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: RNA/DNA hybrid is formed by reverse transcription. Reverse transcriptase is an enzyme that catalyzes the synthesis of DNA from an RNA template. It is a DNA polymerase that can synthesize DNA in the 5' to 3' direction. It is found in retroviruses. It is a single-stranded RNA-dependent DNA polymerase. It is a thermostable enzyme. It is a RNA-dependent DNA polymerase. It is a DNA polymerase that can synthesize DNA in the 5' to 3' direction. It is a DNA polymerase that can synthesize DNA i...
+[... truncated, total length: 3844 chars]
+============================================================
+
+[Parse Error 120] Task: college_biology
+Question: In Sweden, the red fox (Vulpes vulpes) severely limits populations of its prey, including hares. How...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The answer is C. Fox populations will decrease and hare populations will increase. The red fox is a top predator in the Swedish ecosystem. The parasite, Sarcoptes scabiei, is a parasite of the red fox. The mite causes mange, a disease that is fatal to the red fox. The mite is transmitted from one fox to another by direct contact. The mite is also transmitted to hares by the fox. The mite causes mange in hares, but it is not fatal to hares. The mite causes mange in hares, but it is not ...
+[... truncated, total length: 3805 chars]
+============================================================
+
+[Parse Error 121] Task: college_biology
+Question: All of the following might be found in connective tissue EXCEPT
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Collagen is a protein, not a glycosaminoglycan. Fibroblasts are cells that produce collagen. Thrombin is a protein that is produced by platelets and is involved in blood clotting. Glycosaminoglycans are long, unbranched polysaccharides that are found in the extracellular matrix of connective tissue. They are composed of a disaccharide unit of glucosamine and galactosamine, which is linked to a long chain of repeating disaccharide units. Glycosaminoglycans are highly negatively charged ...
+[... truncated, total length: 5228 chars]
+============================================================
+
+[Parse Error 122] Task: college_biology
+Question: The members of a bird species capable of nesting in treetops or on the ledges of nearby cliffs make ...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The realistic niche is the portion of the ecological niche that a species actually occupies. The fundamental niche is the full range of environmental conditions (habitat, food, etc.) under which a species is able to persist. The realistic niche is smaller than the fundamental niche because of the presence of other species that compete with it for resources, eat it, etc. The realistic niche is also known as the effective niche. The ecological niche is the role a species plays in its com...
+[... truncated, total length: 5395 chars]
+============================================================
+
+[Parse Error 123] Task: college_biology
+Question: Which of the following statements concerning a sarcomere of a striated muscle (such as skeletal musc...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The sarcomere is the basic contractile unit of striated muscle. It is the distance between two adjacent Z lines. The sarcomere is composed of two types of filaments: thick filaments and thin filaments. The thick filaments are composed of myosin molecules, while the thin filaments are composed of actin, troponin, and tropomyosin. The thick and thin filaments overlap in the center of the sarcomere, forming a structure called the M line. The sarcomere is the basic contractile unit of stri...
+[... truncated, total length: 4837 chars]
+============================================================
+
+[Parse Error 124] Task: college_biology
+Question: Which of the following is NOT a characteristic of introns?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Introns are noncoding regions of DNA that are interspersed with exons on a region of DNA that codes for a polypeptide chain. They are excised from the primary transcript before it gains a 5' cap and a 3' poly(A)tail. Introns are found in both eukaryotes and prokaryotes. They represent noncoding regions. Introns are not unique to eukaryotes. Introns are found in both eukaryotes and prokaryotes. They represent noncoding regions. Introns are not unique to eukaryotes. Introns are found in ...
+[... truncated, total length: 4589 chars]
+============================================================
+
+[Parse Error 125] Task: college_biology
+Question: In humans, a hereditary disorder called xeroderma pigmentosum (XP) can result in the inability to re...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: XP is a rare autosomal recessive disorder characterized by extreme sensitivity to sunlight, resulting in a high incidence of skin cancer. XP is caused by mutations in any of seven different genes that encode proteins involved in the repair of UV-induced DNA damage. XP is divided into eight complementation groups (XPA to XPG) based on the defective gene. XP is characterized by a defect in the nucleotide excision repair (NER) pathway. NER is a complex process that removes damaged bases f...
+[... truncated, total length: 4929 chars]
+============================================================
+
+[Parse Error 126] Task: college_biology
+Question: Mouse sperm contain receptor proteins that bind to a glycoprotein (ZP3) in the zona pellucida of mou...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The answer is D. ZP2 is a sperm glycoprotein that binds to ZP3. ZP2 is not a sperm glycoprotein that binds to ZP3. ZP2 is a sperm glycoprotein that binds to ZP3. ZP2 is not a sperm glycoprotein that binds to ZP3. ZP2 is a sperm glycoprotein that binds to ZP3. ZP2 is not a sperm glycoprotein that binds to ZP3. ZP2 is a sperm glycoprotein that binds to ZP3. ZP2 is not a sperm glycoprotein that binds to ZP3. ZP2 is a sperm glycoprotein that binds to ZP3. ZP2 is not a sperm glycoprotein th...
+[... truncated, total length: 3459 chars]
+============================================================
+
+[Parse Error 127] Task: college_biology
+Question: In an experiment, the first cleavage plane of an amphibian zygote was manipulated so that the gray c...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The gray crescent is a region of the amphibian zygote that is rich in mRNA. It is the site of the first cleavage plane. The gray crescent is also the site of the first cleavage plane. The gray crescent is also the site of the first cleavage plane. The gray crescent is also the site of the first cleavage plane. The gray crescent is also the site of the first cleavage plane. The gray crescent is also the site of the first cleavage plane. The gray crescent is also the site of the first cl...
+[... truncated, total length: 4666 chars]
+============================================================
+
+[Parse Error 128] Task: college_biology
+Question: Monoclonal antisera are distinguished from polyclonal antisera in which of the following ways?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many different B cell clones. Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many different B cell clones. Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many different B cell clones. Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are ...
+[... truncated, total length: 5243 chars]
+============================================================
+
+[Parse Error 129] Task: college_biology
+Question: Fungi participate in each of the following EXCEPT
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Fungi are heterotrophic organisms that obtain their nutrients from other organisms. They do not have chlorophyll and cannot carry out photosynthesis. They obtain their nutrients by absorbing them from their surroundings. Fungi are saprophytic, parasitic, or symbiotic. Saprophytic fungi obtain their nutrients from dead organic matter. Parasitic fungi obtain their nutrients from living organisms. Symbiotic fungi obtain their nutrients from other organisms in a mutually beneficial relatio...
+[... truncated, total length: 4880 chars]
+============================================================
+
+[Parse Error 130] Task: college_biology
+Question: A species of goose nests on both cliffs and beaches near the ocean. Soon after hatching, all chicks ...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The answer is 'B' because cliff-side nesting confers a higher fitness than does beach nesting. This is because cliff-side nesting is a more dangerous option, but it is also a more successful option. This is because cliff-side nesting is a more dangerous option, but it is also a more successful option. This is because cliff-side nesting is a more dangerous option, but it is also a more successful option. This is because cliff-side nesting is a more dangerous option, but it is also a mor...
+[... truncated, total length: 5065 chars]
+============================================================
+
+[Parse Error 131] Task: college_biology
+Question: A plant that grows along a trellis exhibits
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The plant grows along a trellis, which is a vertical structure. The plant is attracted towards the trellis, which is a vertical structure. This is an example of positive gravitropism. The plant grows upwards, which is the opposite direction of gravity. This is an example of negative gravitropism. The plant grows along the trellis, which is a vertical structure. This is an example of positive gravitropism. The plant grows along the trellis, which is a vertical structure. This is an exam...
+[... truncated, total length: 4559 chars]
+============================================================
+
+[Parse Error 132] Task: college_biology
+Question: Mammals are homeostatic for all of the following EXCEPT
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Homeostasis is the ability of an organism to maintain a stable internal environment. This is achieved by the coordinated action of various physiological systems. The maintenance of homeostasis is essential for the survival of an organism. The maintenance of homeostasis is essential for the survival of an organism. The maintenance of homeostasis is essential for the survival of an organism. The maintenance of homeostasis is essential for the survival of an organism. The maintenance of h...
+[... truncated, total length: 6067 chars]
+============================================================
+
+[Parse Error 133] Task: college_biology
+Question: Hybrids between some related species of plants are sterile because the parent plants had different c...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is D. The answer is ...
+[... truncated, total length: 3488 chars]
+============================================================
+
+[Parse Error 134] Task: college_biology
+Question: Phalloidin is a toxin made by the death cap mushroom. The toxin binds to actin subunits and disrupts...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Phalloidin is a toxin made by the death cap mushroom. The toxin binds to actin subunits and disrupts actin function. Intermediate filaments are made of proteins called keratins. Collagen fibers are made of the protein collagen. Microfilaments are made of the protein actin. Microtubules are made of the protein tubulin. Phalloidin is a toxin made by the death cap mushroom. The toxin binds to actin subunits and disrupts actin function. Intermediate filaments are made of proteins called ke...
+[... truncated, total length: 4762 chars]
+============================================================
+
+[Parse Error 135] Task: college_biology
+Question: Which of the following agents will induce polyploidy in a dividing eukaryote?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Colchicine is a mitotic inhibitor that prevents the formation of the spindle apparatus. It is used to treat acute gouty arthritis and familial Mediterranean fever. It is also used to treat ovarian hyperstimulation syndrome. Colchicine is a mitotic inhibitor that prevents the formation of the spindle apparatus. It is used to treat acute gouty arthritis and familial Mediterranean fever. It is also used to treat ovarian hyperstimulation syndrome. Colchicine is a mitotic inhibitor that pre...
+[... truncated, total length: 5462 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 05:49:04 PM CET

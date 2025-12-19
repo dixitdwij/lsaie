@@ -1,0 +1,106 @@
+Job started on nid006687 at Fri 19 Dec 2025 01:00:22 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_6/checkpoint-72...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 67.00% (67 correct, 33 wrong, 0 parse errors) in 293.4s
+Processing Task: professional_medicine...
+--> professional_medicine: 68.00% (68 correct, 29 wrong, 3 parse errors) in 795.0s
+Processing Task: anatomy...
+--> anatomy: 60.00% (60 correct, 40 wrong, 0 parse errors) in 269.5s
+Processing Task: medical_genetics...
+--> medical_genetics: 72.00% (72 correct, 28 wrong, 0 parse errors) in 393.2s
+Processing Task: college_medicine...
+--> college_medicine: 62.00% (62 correct, 38 wrong, 0 parse errors) in 430.1s
+Processing Task: college_biology...
+--> college_biology: 71.00% (71 correct, 29 wrong, 0 parse errors) in 389.9s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 67.00% (67✓ 33✗ 0⚠️  / 100)
+professional_medicine     : 68.00% (68✓ 29✗ 3⚠️  / 100)
+anatomy                   : 60.00% (60✓ 40✗ 0⚠️  / 100)
+medical_genetics          : 72.00% (72✓ 28✗ 0⚠️  / 100)
+college_medicine          : 62.00% (62✓ 38✗ 0⚠️  / 100)
+college_biology           : 71.00% (71✓ 29✗ 0⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 66.67%
+Total Correct             : 400/600 (66.67%)
+Total Wrong               : 197/600 (32.83%)
+Total Parse Errors        : 3/600 (0.50%)
+------------------------------------------------------------
+Total Evaluation Time     : 2571.2s
+Throughput                : 0.2 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (3 total)
+============================================================
+
+[Parse Error 1] Task: professional_medicine
+Question: A 6-month-old male Hispanic infant is brought to the office by his parents because of intermittent s...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is about the appropriate time for hernia repair in a 6-month-old male Hispanic infant.
+
+Step 2: Analyze the options
+A) Herniorrhaphy can be postponed until age 2 years because many hernias close spontaneously
+B) Herniorrhaphy can be postponed until age 12 years because oligospermia does not develop before age 12
+C) Herniorrhaphy should be scheduled at the earliest convenient time
+D) Herniorrhaphy should be scheduled as an emergency operation
+
+Step 3: ...
+[... truncated, total length: 4735 chars]
+============================================================
+
+[Parse Error 2] Task: professional_medicine
+Question: A 49-year-old man, who is recovering in the hospital 2 days after uncomplicated left femoral-poplite...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Step 1: Identify the key information in the question.
+- The patient has developed increasing pain in his left foot.
+- The surgical incision appears clean and well approximated without abnormal erythema or swelling.
+- The left lower extremity and foot appear pale.
+- Palpation of the left lower extremity discloses a strong femoral pulse, a weak popliteal pulse, and a cool, pulseless foot.
+
+Step 2: Identify the key differential diagnoses.
+- Compartment syndrome
+- Deep vein thrombosis (DVT)
+- Arteri...
+[... truncated, total length: 5073 chars]
+============================================================
+
+[Parse Error 3] Task: professional_medicine
+Question: A 9-year-old boy is brought to the physician because of progressive weakness and a purple-red discol...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Analyze the symptoms
+The boy has progressive weakness and a purple-red discoloration over his cheeks and upper eyelids. This suggests a dermatologic condition.
+
+Step 2: Analyze the physical examination
+The examination shows a purple-red discoloration over the cheeks and eyelids, periorbital edema, erythematous plaques and scales over the elbows and knees, and flat-topped red papules over all knuckles. This suggests a dermatologic condition with a systemic component.
+
+Step 3: Analyze the ...
+[... truncated, total length: 4587 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 01:43:36 PM CET

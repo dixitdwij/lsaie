@@ -1,0 +1,133 @@
+Job started on nid007004 at Fri 19 Dec 2025 03:45:58 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_18/checkpoint-72...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 69.00% (69 correct, 31 wrong, 0 parse errors) in 521.9s
+Processing Task: professional_medicine...
+--> professional_medicine: 69.00% (69 correct, 31 wrong, 0 parse errors) in 783.7s
+Processing Task: anatomy...
+--> anatomy: 54.00% (54 correct, 46 wrong, 0 parse errors) in 561.1s
+Processing Task: medical_genetics...
+--> medical_genetics: 66.00% (66 correct, 33 wrong, 1 parse errors) in 577.3s
+Processing Task: college_medicine...
+--> college_medicine: 67.00% (67 correct, 30 wrong, 3 parse errors) in 656.0s
+Processing Task: college_biology...
+--> college_biology: 72.00% (72 correct, 27 wrong, 1 parse errors) in 592.0s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 69.00% (69✓ 31✗ 0⚠️  / 100)
+professional_medicine     : 69.00% (69✓ 31✗ 0⚠️  / 100)
+anatomy                   : 54.00% (54✓ 46✗ 0⚠️  / 100)
+medical_genetics          : 66.00% (66✓ 33✗ 1⚠️  / 100)
+college_medicine          : 67.00% (67✓ 30✗ 3⚠️  / 100)
+college_biology           : 72.00% (72✓ 27✗ 1⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 66.17%
+Total Correct             : 397/600 (66.17%)
+Total Wrong               : 198/600 (33.00%)
+Total Parse Errors        : 5/600 (0.83%)
+------------------------------------------------------------
+Total Evaluation Time     : 3692.0s
+Throughput                : 0.2 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (5 total)
+============================================================
+
+[Parse Error 1] Task: medical_genetics
+Question: Which of the following diagnostic techniques is of no value for the diagnosis of neural tube defects...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question. The question is asking which diagnostic technique is of no value for the diagnosis of neural tube defects.
+
+Step 2: Analyze each option.
+
+A) Amniocentesis: This is a procedure where a small amount of amniotic fluid is removed from the uterus. It can be used to diagnose chromosomal abnormalities and neural tube defects. It is a valuable diagnostic technique.
+
+B) Chorion villus sampling (CVS): This is a prenatal test where a small sample of cells from the placenta ...
+[... truncated, total length: 1783 chars]
+============================================================
+
+[Parse Error 2] Task: college_medicine
+Question: A segment of DNA from a lab mouse is determined to be 5’ – GGATCCTCATG – 3’. Which of the following ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the original DNA sequence.
+The original DNA sequence is 5’ – GGATCCTCATG – 3’.
+
+Step 2: Understand the effects of a point mutation and a deletion.
+A point mutation changes a single nucleotide, while a deletion removes one or more nucleotides.
+
+Step 3: Analyze the options.
+- Option A: GCATCCTCATG – This is a point mutation where the first G is changed to C. This is a valid result of a point mutation.
+- Option B: TGATCCCAG – This is a point mutation where the first G is changed ...
+[... truncated, total length: 3863 chars]
+============================================================
+
+[Parse Error 3] Task: college_medicine
+Question: The net production of ATP via substrate-level phosphorylation in glycolysis is:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the process of glycolysis.
+Glycolysis is the metabolic pathway that converts glucose into pyruvate, producing a small amount of ATP and NADH in the process.
+
+Step 2: Identify the ATP production in glycolysis.
+In glycolysis, there are two stages of substrate-level phosphorylation. The first stage produces 2 ATP molecules from glucose. The second stage produces 2 more ATP molecules from the products of the first stage.
+
+Step 3: Consider the production from glycogen.
+Glycogen is ...
+[... truncated, total length: 1942 chars]
+============================================================
+
+[Parse Error 4] Task: college_medicine
+Question: All of the following are example of sensory, or neural, adaptation EXCEPT:
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the concept of sensory or neural adaptation.
+Sensory or neural adaptation refers to the process by which the nervous system adjusts to a constant stimulus. This means that over time, the brain becomes less responsive to a stimulus that is constant.
+
+Step 2: Analyze each option.
+A) After putting on a shirt, you eventually no longer feel the sensation of the fabric on your back. This is an example of sensory adaptation. The brain becomes less responsive to the constant sensation...
+[... truncated, total length: 1433 chars]
+============================================================
+
+[Parse Error 5] Task: college_biology
+Question: Which of the following is NOT a characteristic of introns?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question. The question is asking which characteristic of introns is not true.
+
+Step 2: Analyze each option.
+
+A) They occur only in eukaryotes. - This is true. Introns are found in eukaryotic cells but not in prokaryotic cells.
+
+B) They represent noncoding regions. - This is true. Introns are non-coding regions of DNA.
+
+C) They are found interspersed with exons on a region of DNA that codes for a polypeptide chain. - This is true. Introns are interspersed with exons in the ...
+[... truncated, total length: 1014 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 04:47:55 PM CET

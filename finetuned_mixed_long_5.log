@@ -1,0 +1,374 @@
+Job started on nid006627 at Fri 19 Dec 2025 12:58:31 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_5/checkpoint-48...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 65.00% (65 correct, 31 wrong, 4 parse errors) in 496.1s
+Processing Task: professional_medicine...
+--> professional_medicine: 63.00% (63 correct, 26 wrong, 11 parse errors) in 873.5s
+Processing Task: anatomy...
+--> anatomy: 58.00% (58 correct, 37 wrong, 5 parse errors) in 470.9s
+Processing Task: medical_genetics...
+--> medical_genetics: 71.00% (71 correct, 25 wrong, 4 parse errors) in 574.8s
+Processing Task: college_medicine...
+--> college_medicine: 64.00% (64 correct, 31 wrong, 5 parse errors) in 611.6s
+Processing Task: college_biology...
+--> college_biology: 66.00% (66 correct, 30 wrong, 4 parse errors) in 527.8s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 65.00% (65✓ 31✗ 4⚠️  / 100)
+professional_medicine     : 63.00% (63✓ 26✗ 11⚠️  / 100)
+anatomy                   : 58.00% (58✓ 37✗ 5⚠️  / 100)
+medical_genetics          : 71.00% (71✓ 25✗ 4⚠️  / 100)
+college_medicine          : 64.00% (64✓ 31✗ 5⚠️  / 100)
+college_biology           : 66.00% (66✓ 30✗ 4⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 64.50%
+Total Correct             : 387/600 (64.50%)
+Total Wrong               : 180/600 (30.00%)
+Total Parse Errors        : 33/600 (5.50%)
+------------------------------------------------------------
+Total Evaluation Time     : 3554.6s
+Throughput                : 0.2 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (33 total)
+============================================================
+
+[Parse Error 1] Task: clinical_knowledge
+Question: How often should a cannula be flushed?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Cannula flushing is a critical step in preventing infection and ensuring the integrity of the cannula. The frequency of flushing depends on the type of cannula, the patient's condition, and the type of fluid being infused. In general, cannulas should be flushed every 8 hours to prevent clotting and infection. This is because clotting can occur in the cannula lumen, leading to occlusion and infection. Flushing the cannula with saline or heparinized saline can help prevent clotting and m...
+[... truncated, total length: 567 chars]
+============================================================
+
+[Parse Error 2] Task: clinical_knowledge
+Question: Which of the following is true of headache?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Tension headaches are the most common type of headache. They are usually bilateral, non-pulsatile, and mild to moderate in intensity. They are often described as a tight band around the head. They are usually not associated with nausea or vomiting. They are often precipitated by stress, fatigue, or hunger. They are usually relieved by relaxation, sleep, or analgesics. They are not associated with neck stiffness, photophobia, or phonophobia. They are not associated with neurological def...
+[... truncated, total length: 5797 chars]
+============================================================
+
+[Parse Error 3] Task: clinical_knowledge
+Question: Which one of the following manoeuvres is not a central painful stimulus?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Central painful stimuli are those that are not dependent on peripheral nerve endings. They are located in the central nervous system. They are not influenced by local anesthetics. They are not influenced by peripheral nerve blocks. They are not influenced by spinal anesthesia. They are not influenced by general anesthesia. They are not influenced by local anesthetics. They are not influenced by peripheral nerve blocks. They are not influenced by spinal anesthesia. They are not influenc...
+[... truncated, total length: 5752 chars]
+============================================================
+
+[Parse Error 4] Task: clinical_knowledge
+Question: Why can't a patient talk if the cuff is inflated?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The cuff is inflated to measure blood pressure. It is inflated to a pressure that is higher than the systolic pressure. This pressure is high enough to compress the brachial artery and prevent blood flow through it. The cuff is inflated until the radial pulse is no longer palpable. The cuff is then deflated slowly. The pressure at which the radial pulse reappears is the systolic pressure. The pressure at which the radial pulse disappears is the diastolic pressure. The cuff is inflated ...
+[... truncated, total length: 5396 chars]
+============================================================
+
+[Parse Error 5] Task: professional_medicine
+Question: A 72-year-old woman with advanced ovarian cancer metastatic to the liver is brought to the physician...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has advanced ovarian cancer, major depressive disorder, and is on fluoxetine. She has a 10-point pain scale of 1-2, which is not a high priority. She is not suicidal, and her pain is not severe. She is not on a stimulant. She is not on a high dose of oxycodone. She is not on a high dose of any opioid. She is not on a high dose of any medication. She is not on a high dose of any medication. She is not on a high dose of any medication. She is not on a high dose of any medicat...
+[... truncated, total length: 4156 chars]
+============================================================
+
+[Parse Error 6] Task: professional_medicine
+Question: A 23-year-old woman comes to the physician for genetic counseling prior to conception. Her brother a...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Duchenne muscular dystrophy (DMD) is an X-linked recessive disorder. The patient's brother and maternal uncle had DMD and died at the ages of 28 and 17 years, respectively. The patient's mother has a serum muscle creatine kinase concentration of 300 U/L. The patient's serum muscle creatine kinase concentration is 120 U/L. The patient's maternal uncle had DMD, which means that the patient's mother is a carrier of the disease. The patient's maternal uncle had DMD, which means that the pa...
+[... truncated, total length: 4637 chars]
+============================================================
+
+[Parse Error 7] Task: professional_medicine
+Question: A 64-year-old woman comes to the physician because of a 5-month history of increasing shortness of b...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of smoking and a 7-lb weight loss over the past year. She has a large right lower lobe density on chest x-ray and a 7.5-cm mass on CT scan. The lesion abuts the posterior chest wall without clear invasion. There are right lower peritracheal, precarinal, right hilar, and subcarinal lymph nodes. A 1.5-cm mass is in the right adrenal gland. The patient has asthma treated with theophylline and inhaled β-adrenergic agonists and corticosteroids. She drinks one alcoh...
+[... truncated, total length: 4038 chars]
+============================================================
+
+[Parse Error 8] Task: professional_medicine
+Question: A 37-year-old woman with AIDS comes to the physician because of a 1-month history of progressive dia...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: AIDS patients are at high risk for opportunistic infections. Cryptosporidiosis is a common cause of diarrhea in AIDS patients. Cryptosporidium parvum is a protozoan parasite that causes diarrhea in immunocompromised patients. Cryptosporidiosis is a common cause of diarrhea in AIDS patients. Cryptosporidium parvum is a protozoan parasite that causes diarrhea in immunocompromised patients. Cryptosporidium parvum is a protozoan parasite that causes diarrhea in immunocompromised patients. ...
+[... truncated, total length: 5322 chars]
+============================================================
+
+[Parse Error 9] Task: professional_medicine
+Question: A 73-year-old woman comes to the physician because of a 2-month history of diffuse weakness and ting...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a 2-month history of diffuse weakness and tingling of her arms and legs. The neurologic examination shows weakness of the extensor and flexor muscles of the lower extremities. Knee and ankle deep tendon reflexes are exaggerated. Sensation to vibration and position is decreased in all extremities, but the decrease is more prominent in the lower extremities than in the upper extremities. This patient most likely has a deficiency of vitamin B12 (cyanocobalamin). Vitamin B1...
+[... truncated, total length: 5140 chars]
+============================================================
+
+[Parse Error 10] Task: professional_medicine
+Question: A 67-year-old woman comes to the physician because of dizziness for 6 weeks. When she stands up sudd...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has orthostatic hypotension, which is defined as a fall in systolic blood pressure of at least 20 mm Hg or a fall in diastolic blood pressure of at least 10 mm Hg when a person stands up from a sitting or supine position. Orthostatic hypotension is a common cause of falls in the elderly. The patient has a history of hypertension and is taking a β-adrenergic blocking agent, an ACE inhibitor, and a diuretic. The patient has a pulse of 55/min, which is bradycardia. The patient...
+[... truncated, total length: 4545 chars]
+============================================================
+
+[Parse Error 11] Task: professional_medicine
+Question: A 2-year-old boy is brought to the physician for a well-child examination. He was delivered at term ...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a family history of learning difficulties and cognitive disabilities. He has a maternal uncle with cognitive disabilities. He has a history of maternal learning difficulties and cognitive disabilities. He has a history of maternal learning difficulties and cognitive disabilities. He has a history of maternal learning difficulties and cognitive disabilities. He has a history of maternal learning difficulties and cognitive disabilities. He has a history of maternal learni...
+[... truncated, total length: 6722 chars]
+============================================================
+
+[Parse Error 12] Task: professional_medicine
+Question: A 52-year-old man is admitted to the hospital because of severe dyspnea and cough productive of tena...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of sandblasting, which is a risk factor for silicosis. He has a 15-year history of smoking, which is a risk factor for chronic obstructive pulmonary disease (COPD). He has a history of dyspnea and cough productive of tenacious, brownish-yellow sputum for the past 3 weeks. He has a BMI of 21 kg/m2, which is normal. He has clubbed fingers, which is a sign of chronic lung disease. He has an S4, which is a sign of right ventricular failure. He has an increased ant...
+[... truncated, total length: 4231 chars]
+============================================================
+
+[Parse Error 13] Task: professional_medicine
+Question: A previously healthy 37-year-old woman comes to the physician because of a 3-month history of episod...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has symptoms of anxiety, palpitations, shortness of breath, and numbness in her hands and feet. These symptoms are suggestive of panic disorder. Panic disorder is a psychiatric disorder characterized by recurrent panic attacks. The most appropriate pharmacotherapy for panic disorder is a selective serotonin reuptake inhibitor (SSRI). SSRIs are the first-line treatment for panic disorder. SSRIs are effective in reducing the frequency and severity of panic attacks. SSRIs are ...
+[... truncated, total length: 5530 chars]
+============================================================
+
+[Parse Error 14] Task: professional_medicine
+Question: A 9-year-old boy is brought to the physician because of progressive weakness and a purple-red discol...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a purple-red discoloration over the cheeks and eyelids, periorbital edema, erythematous plaques and scales over the elbows and knees, and flat-topped red papules over all knuckles. These findings are consistent with the skin findings of dermatomyositis. The patient also has generalized weakness and atrophy of the proximal muscles, which is consistent with the muscle weakness of dermatomyositis. The patient's symptoms began shortly after a camping trip, and he has no his...
+[... truncated, total length: 4962 chars]
+============================================================
+
+[Parse Error 15] Task: professional_medicine
+Question: A 64-year-old man with non-Hodgkin lymphoma comes to the physician because of a 3-week history of pr...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has numbness in his hands and feet and weakness in his legs when he stands. These symptoms are consistent with peripheral neuropathy. Peripheral neuropathy is a common side effect of chemotherapy. The most common causes of peripheral neuropathy are vincristine, cisplatin, and taxanes. Vincristine is a neurotoxic drug that can cause peripheral neuropathy. It is a vinca alkaloid that binds to tubulin and inhibits microtubule formation. Microtubules are essential for axonal tr...
+[... truncated, total length: 5169 chars]
+============================================================
+
+[Parse Error 16] Task: anatomy
+Question: In relation to the rib, the corresponding intercostal nerve lies
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal sp...
+[... truncated, total length: 5290 chars]
+============================================================
+
+[Parse Error 17] Task: anatomy
+Question: When you examine a patient who has suffered an unfavourable fracture of the body of the mandible, yo...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The digastric muscle is a muscle of the face. It is a compound muscle, having two bellies, the anterior and the posterior. The digastric muscle is innervated by the digastric nerve, a branch of the facial nerve. The digastric muscle is a muscle of mastication. It is a muscle of the floor of the mouth. The digastric muscle is a muscle of the neck. The digastric muscle is a muscle of the face. The digastric muscle is a muscle of the mandible. The digastric muscle is a muscle of the tempo...
+[... truncated, total length: 4352 chars]
+============================================================
+
+[Parse Error 18] Task: anatomy
+Question: Which of one of the following statements about the postnatal growth of the maxilla is correct?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The maxilla is a paired bone that forms the upper jaw. It is a flat bone that forms the roof of the mouth and the floor of the nose. The maxilla is a complex bone that is composed of several different parts. The maxilla is a bone that is constantly changing throughout life. The maxilla is a bone that is constantly growing and changing throughout life. The maxilla is a bone that is constantly being remodeled throughout life. The maxilla is a bone that is constantly being resorbed and re...
+[... truncated, total length: 4944 chars]
+============================================================
+
+[Parse Error 19] Task: anatomy
+Question: In a patient with a normal healthy mouth, you would expect the mucosa covering the alveolar process ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The mucosa covering the alveolar process supporting the mandibular teeth is called the gingiva. It is a specialized type of mucosa that is red in colour due to the presence of a rich blood supply. The gingiva is divided into two parts: the free gingiva and the attached gingiva. The free gingiva is the part of the gingiva that is not attached to the tooth, while the attached gingiva is the part of the gingiva that is attached to the tooth. The mucogingival junction is the point of trans...
+[... truncated, total length: 747 chars]
+============================================================
+
+[Parse Error 20] Task: anatomy
+Question: You suspect that your patient has an enlarged submandibular salivary gland. You expect the enlarged ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The submandibular salivary gland is located in the submandibular triangle. It is palpable intraorally. It is also palpable extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It...
+[... truncated, total length: 4111 chars]
+============================================================
+
+[Parse Error 21] Task: medical_genetics
+Question: What would be the frequency of AABBCC individuals from a mating of two AaBbCc individuals?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The genotype of the parents is AaBbCc. The possible gametes are AB, Ab, aB, ab, AaBb, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBb...
+[... truncated, total length: 1227 chars]
+============================================================
+
+[Parse Error 22] Task: medical_genetics
+Question: Which of the following karyotypes is not compatible with survival to birth?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Karyotypes with extra chromosomes are incompatible with survival to birth. The extra chromosome is usually a sex chromosome. The extra sex chromosome is usually an X. The extra chromosome is usually a sex chromosome. The extra chromosome is usually an X. The extra chromosome is usually a sex chromosome. The extra chromosome is usually an X. The extra chromosome is usually a sex chromosome. The extra chromosome is usually an X. The extra chromosome is usually a sex chromosome. The extra...
+[... truncated, total length: 5312 chars]
+============================================================
+
+[Parse Error 23] Task: medical_genetics
+Question: A baby born with pulmonary hypoplasia secondary to oligohydramnios caused by renal agenesis would be...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Pulmonary hypoplasia is a congenital anomaly of the lung. It is a developmental defect of the lung. It is a sequence of events that occur in the development of the lung. Pulmonary hypoplasia is a part of the sequence of events that occur in the development of the lung. Pulmonary hypoplasia is a part of the sequence of events that occur in the development of the lung. Pulmonary hypoplasia is a part of the sequence of events that occur in the development of the lung. Pulmonary hypoplasia...
+[... truncated, total length: 4654 chars]
+============================================================
+
+[Parse Error 24] Task: medical_genetics
+Question: Differential distribution of substances in the egg most typically results in:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The question is about differential distribution of substances in the egg. This is a process that occurs during oogenesis and is responsible for the establishment of polarity in the egg. The substances that are differentially distributed are proteins and mRNA. The proteins are synthesized in the cytoplasm of the oocyte and are then transported to the egg. The mRNA is synthesized in the nucleus of the oocyte and is then transported to the egg. The substances that are differentially distr...
+[... truncated, total length: 5463 chars]
+============================================================
+
+[Parse Error 25] Task: college_medicine
+Question: While working on a scene for an action movie, a sound technician is given the task of changing the f...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The frequency of a sound wave is affected by the relative motion between the source of the sound and the observer. This phenomenon is known as the Doppler effect. The formula for the Doppler effect is:
+
+f' = f * (v + u) / (v + s)
+
+where:
+
+f' is the frequency of the sound wave as detected by the observer
+f is the frequency of the sound wave as emitted by the source
+v is the speed of sound in the medium
+u is the velocity of the source of the sound relative to the observer
+s is the veloci...
+[... truncated, total length: 3033 chars]
+============================================================
+
+[Parse Error 26] Task: college_medicine
+Question: The net production of ATP via substrate-level phosphorylation in glycolysis is:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Glycolysis produces 2 ATP molecules via substrate-level phosphorylation. Glycogen is broken down into glucose-1-phosphate, which is then converted into glucose-6-phosphate. Glycogen is a polymer of glucose, so it is broken down into glucose-1-phosphate, which is then converted into glucose-6-phosphate. Glycogen is a polymer of glucose, so it is broken down into glucose-1-phosphate, which is then converted into glucose-6-phosphate. Glycogen is a polymer of glucose, so it is broken down ...
+[... truncated, total length: 4493 chars]
+============================================================
+
+[Parse Error 27] Task: college_medicine
+Question: The son of a bricklayer goes to college and i) becomes a teacher at a medical school, ii) gets promo...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The son has experienced upward mobility (i.e., he has moved up the social ladder) and horizontal mobility (i.e., he has moved laterally, from one job to another in the same field). He has not experienced intergenerational mobility (i.e., he has not moved up the social ladder relative to his father). Therefore, the correct answer is B) intragenerational mobility with respect to the son, upward mobility, upward mobility.
+============================================================
+
+[Parse Error 28] Task: college_medicine
+Question: Using this formula, if a reaction was provided with 84g of ethane and unlimited oxygen, how many gra...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: 
+1. Calculate the molar mass of ethane (C2H4): 2*12 + 4*1 = 30g/mol
+2. Calculate the molar mass of carbon dioxide (CO2): 12 + 2*16 = 44g/mol
+3. Calculate the molar mass of water (H2O): 2*1 + 16 = 18g/mol
+4. Calculate the molar mass of oxygen (O2): 2*16 = 32g/mol
+5. Calculate the molar mass of ethane (C2H4): 30g/mol
+6. Calculate the molar mass of carbon dioxide (CO2): 44g/mol
+7. Calculate the molar mass of water (H2O): 18g/mol
+8. Calculate the molar mass of oxygen (O2): 32g/mol
+9. Calcu...
+[... truncated, total length: 2775 chars]
+============================================================
+
+[Parse Error 29] Task: college_medicine
+Question: Sauna use, sometimes referred to as "sauna bathing," is characterized by short-term passive exposure...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The excerpt discusses the health benefits of sauna use, including reduced risk of cardiovascular-related causes, dementia, and psychotic disorders. It also mentions the physiological responses to sauna use, such as increased cardiac output and plasma volume. The paragraph options are as follows:
+
+A) A paragraph on a protein that facilitates intracellular function in response to heat.
+B) A paragraph on increased heart attacks in Eskimo populations.
+C) A recap of Finland’s water polo tea...
+[... truncated, total length: 5343 chars]
+============================================================
+
+[Parse Error 30] Task: college_biology
+Question: The members of a bird species capable of nesting in treetops or on the ledges of nearby cliffs make ...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The treetop-nesting birds are utilizing their ecological niche only. The ecological niche is the set of biotic and abiotic resources that a species can use, and it is determined by the species' fundamental niche and the competitive interactions with other species in the community. In this case, the treetop-nesting birds are avoiding competition with the more aggressive bird species on the cliff ledges by nesting in treetops, which is a part of their ecological niche. However, they are ...
+[... truncated, total length: 865 chars]
+============================================================
+
+[Parse Error 31] Task: college_biology
+Question: Monoclonal antisera are distinguished from polyclonal antisera in which of the following ways?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many different B cells. Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many different B cells. Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many different B cells. Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many d...
+[... truncated, total length: 5207 chars]
+============================================================
+
+[Parse Error 32] Task: college_biology
+Question: The amino acid ornithine is regenerated during each turn of the urea cycle in a similar manner to wh...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Ornithine is regenerated during each turn of the urea cycle in a similar manner to oxaloacetate, which is regenerated during each turn of the citric acid cycle. Oxaloacetate is regenerated from malate in the citric acid cycle. Ornithine is regenerated from citrulline in the urea cycle. Citrulline is formed from ornithine and carbamoyl phosphate. Carbamoyl phosphate is formed from CO2 and ammonia. CO2 is a product of the citric acid cycle. Ammonia is a product of the deamination of amin...
+[... truncated, total length: 3965 chars]
+============================================================
+
+[Parse Error 33] Task: college_biology
+Question: A recent theory concerning an unusual rise in asthma attacks following a thunderstorm proposes that ...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Osmosis is the movement of water molecules across a selectively permeable membrane from a region of high water concentration to a region of low water concentration. The movement of water molecules is from an area of high water potential to an area of low water potential. Water potential is the potential energy of water molecules in a solution relative to pure water. It is a measure of the tendency of water molecules to move into or out of a solution. Water potential is affected by solu...
+[... truncated, total length: 5059 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 01:58:11 PM CET

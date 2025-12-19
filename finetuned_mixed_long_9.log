@@ -1,0 +1,304 @@
+Job started on nid006742 at Fri 19 Dec 2025 01:01:53 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_9/checkpoint-72...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 66.00% (66 correct, 28 wrong, 6 parse errors) in 598.7s
+Processing Task: professional_medicine...
+--> professional_medicine: 68.00% (68 correct, 25 wrong, 7 parse errors) in 795.4s
+Processing Task: anatomy...
+--> anatomy: 59.00% (59 correct, 38 wrong, 3 parse errors) in 382.7s
+Processing Task: medical_genetics...
+--> medical_genetics: 69.00% (69 correct, 27 wrong, 4 parse errors) in 396.9s
+Processing Task: college_medicine...
+--> college_medicine: 62.00% (62 correct, 34 wrong, 4 parse errors) in 575.4s
+Processing Task: college_biology...
+--> college_biology: 70.00% (70 correct, 28 wrong, 2 parse errors) in 298.4s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 66.00% (66✓ 28✗ 6⚠️  / 100)
+professional_medicine     : 68.00% (68✓ 25✗ 7⚠️  / 100)
+anatomy                   : 59.00% (59✓ 38✗ 3⚠️  / 100)
+medical_genetics          : 69.00% (69✓ 27✗ 4⚠️  / 100)
+college_medicine          : 62.00% (62✓ 34✗ 4⚠️  / 100)
+college_biology           : 70.00% (70✓ 28✗ 2⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 65.67%
+Total Correct             : 394/600 (65.67%)
+Total Wrong               : 180/600 (30.00%)
+Total Parse Errors        : 26/600 (4.33%)
+------------------------------------------------------------
+Total Evaluation Time     : 3047.6s
+Throughput                : 0.2 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (26 total)
+============================================================
+
+[Parse Error 1] Task: clinical_knowledge
+Question: Which of the following is true in diplopia?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Diplopia is the perception of two images of a single object. It is a symptom of a variety of conditions, including strabismus, refractive errors, and neurological disorders. Diplopia can be monocular (affecting one eye) or binocular (affecting both eyes). Diplopia can be horizontal, vertical, or oblique. Diplopia can be intermittent or constant. Diplopia can be caused by a variety of conditions, including strabismus, refractive errors, and neurological disorders. Diplopia can be treate...
+[... truncated, total length: 4802 chars]
+============================================================
+
+[Parse Error 2] Task: clinical_knowledge
+Question: Which of the following is true of hepatomegaly?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Hepatomegaly is an enlargement of the liver. It is a sign of liver disease. The liver is usually palpable in the right upper quadrant. The liver is normally not palpable in the left upper quadrant. The liver is usually resonant to percussion. The liver is not palpable in the left upper quadrant. The liver is not palpable in the right upper quadrant. The liver is not palpable in the left upper quadrant. The liver is not palpable in the right upper quadrant. The liver is not palpable in ...
+[... truncated, total length: 5065 chars]
+============================================================
+
+[Parse Error 3] Task: clinical_knowledge
+Question: If the mean rate of oxygen consumption of a male athlete during a training session is 2 l/min, then ...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The rate of energy expenditure is approximately 15 times the rate of oxygen consumption. Therefore, the rate of energy expenditure is approximately 15 x 2 l/min = 30 l/min. The energy expenditure is approximately 30 x 30 kJ/min = 900 kJ/min. Therefore, the rate of energy expenditure is approximately 900 kJ/min / 60 min = 15 kJ/min. However, the question states that the mean rate of oxygen consumption is 2 l/min. Therefore, the rate of energy expenditure is approximately 15 x 2 l/min = ...
+[... truncated, total length: 3563 chars]
+============================================================
+
+[Parse Error 4] Task: clinical_knowledge
+Question: Most of the free fatty acids are transported in the blood:
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Free fatty acids are insoluble in water and are transported in the blood as lipoproteins. Lipoproteins are complexes of lipids and proteins. They are synthesized in the liver and intestines. Lipoproteins are classified into different types based on their density. The most abundant lipoproteins in the blood are chylomicrons, very low-density lipoproteins (VLDL), low-density lipoproteins (LDL), and high-density lipoproteins (HDL). Chylomicrons are synthesized in the intestines and transp...
+[... truncated, total length: 952 chars]
+============================================================
+
+[Parse Error 5] Task: clinical_knowledge
+Question: A fundamental cause of fatigue in high intensity exercise is:
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: ATP is the energy currency of the cell. It is produced by the breakdown of high energy phosphate bonds in ATP. The breakdown of ATP to ADP is a thermodynamically unfavorable reaction. However, this reaction is driven forward by the hydrolysis of ATP to ADP. The hydrolysis of ATP to ADP is a highly exergonic reaction. The energy released from the hydrolysis of ATP is used to drive endergonic reactions in the cell. The hydrolysis of ATP to ADP is a rapid reaction. However, the resynthesi...
+[... truncated, total length: 4737 chars]
+============================================================
+
+[Parse Error 6] Task: clinical_knowledge
+Question: Why can't a patient talk if the cuff is inflated?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The cuff is inflated to measure blood pressure. It is inflated to a pressure that is higher than the systolic pressure. This pressure is high enough to compress the brachial artery and prevent blood flow through it. The cuff is inflated for a few seconds, then slowly deflated. As the cuff is deflated, the pressure on the brachial artery decreases, and blood flow through the artery resumes. The pressure at which blood flow resumes is the systolic pressure. The cuff is inflated to a pres...
+[... truncated, total length: 5037 chars]
+============================================================
+
+[Parse Error 7] Task: professional_medicine
+Question: A 72-year-old woman with advanced ovarian cancer metastatic to the liver is brought to the physician...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has advanced ovarian cancer, major depressive disorder, and is on fluoxetine. She has a history of hypertension and is on hydrochlorothiazide. She is on oxycodone for pain. She has a 10-point pain scale of 1 to 2. She is crying all the time and will not get out of bed. She is not suicidal. She is not on any stimulants. She is not on any other antidepressants. She is not on any other pain medications. She is not on any other medications that could cause depression. She is no...
+[... truncated, total length: 5236 chars]
+============================================================
+
+[Parse Error 8] Task: professional_medicine
+Question: A 3-year-old white girl is brought to the office by her parents for a follow-up visit 48 hours after...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The most appropriate step at this time is to repeat the PPD skin test. This is because the PPD test is not a reliable test for latent tuberculosis infection in children under the age of 5 years. The test is not reliable in children under the age of 5 years because the immune response to the tuberculin protein is not fully developed. The test is also not reliable in children who have had BCG vaccination. The test is also not reliable in children who have had a previous PPD test. The tes...
+[... truncated, total length: 5293 chars]
+============================================================
+
+[Parse Error 9] Task: professional_medicine
+Question: A 64-year-old woman comes to the physician because of a 5-month history of increasing shortness of b...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of smoking and a 7-lb weight loss over the past year. She has a large right lower lobe density on chest x-ray and a 7.5 x 7.5 x 6-cm mass on CT scan. The lesion abuts the posterior chest wall without clear invasion. There are right lower peritracheal, precarinal, right hilar, and subcarinal lymph nodes. A 1.5-cm mass is present in the right adrenal gland. The patient has asthma treated with theophylline and inhaled β-adrenergic agonists and corticosteroids. Sh...
+[... truncated, total length: 4060 chars]
+============================================================
+
+[Parse Error 10] Task: professional_medicine
+Question: A 37-year-old woman with AIDS comes to the physician because of a 1-month history of progressive dia...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: AIDS patients are at high risk for opportunistic infections. Cryptosporidiosis is a common cause of diarrhea in AIDS patients. Cryptosporidium parvum is a protozoan that causes diarrhea in AIDS patients. It is a common cause of diarrhea in AIDS patients. Cryptosporidiosis is a common cause of diarrhea in AIDS patients. Cryptosporidium parvum is a protozoan that causes diarrhea in AIDS patients. It is a common cause of diarrhea in AIDS patients. Cryptosporidium parvum is a protozoan tha...
+[... truncated, total length: 4860 chars]
+============================================================
+
+[Parse Error 11] Task: professional_medicine
+Question: A 2-year-old boy is brought to the physician for a well-child examination. He was delivered at term ...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a family history of learning difficulties and cognitive disabilities. He has a maternal uncle with cognitive disabilities. He has a history of maternal learning difficulties and cognitive disabilities. He has a history of maternal learning difficulties and cognitive disabilities. He has a history of maternal learning difficulties and cognitive disabilities. He has a history of maternal learning difficulties and cognitive disabilities. He has a history of maternal learni...
+[... truncated, total length: 6722 chars]
+============================================================
+
+[Parse Error 12] Task: professional_medicine
+Question: A 52-year-old man is admitted to the hospital because of severe dyspnea and cough productive of tena...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of sandblasting, which is a risk factor for silicosis. He has a 15-year history of smoking, which is a risk factor for chronic obstructive pulmonary disease (COPD). He has a history of dyspnea and cough productive of tenacious, brownish-yellow sputum for the past 3 weeks. He has a BMI of 21 kg/m2, which is normal. He has clubbed fingers, which is a sign of chronic lung disease. He has an S4, which is a sign of right ventricular failure. He has an increased ant...
+[... truncated, total length: 4255 chars]
+============================================================
+
+[Parse Error 13] Task: professional_medicine
+Question: A 47-year-old woman comes to the physician because of persistent nonproductive cough for 6 weeks. Sh...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a nonproductive cough for 6 weeks, no fever or weight loss, and no history of lung disease. She has hypertension treated with enalapril for the past 3 months. Enalapril is an angiotensin-converting enzyme (ACE) inhibitor. ACE inhibitors block the conversion of angiotensin I to angiotensin II. Angiotensin II is a potent vasoconstrictor that increases blood pressure. It also stimulates the release of aldosterone from the adrenal cortex, which increases sodium reabsorption...
+[... truncated, total length: 5515 chars]
+============================================================
+
+[Parse Error 14] Task: anatomy
+Question: You notice that your patient's submandibular lymph nodes are enlarged. You would look for potential ...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The submandibular lymph nodes are located in the submandibular triangle, which is bounded by the mandible, the anterior belly of the digastric muscle, and the mylohyoid muscle. The submandibular lymph nodes drain lymph from the submandibular gland, the floor of the mouth, the lower lip, the chin, and the lower part of the cheek. The submental lymph nodes, which are located in the submental triangle, drain lymph from the lower lip, the chin, and the floor of the mouth. The submental lym...
+[... truncated, total length: 4913 chars]
+============================================================
+
+[Parse Error 15] Task: anatomy
+Question: In relation to the rib, the corresponding intercostal nerve lies
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal spaces. The intercostal nerves are located in the intercostal sp...
+[... truncated, total length: 5290 chars]
+============================================================
+
+[Parse Error 16] Task: anatomy
+Question: The physician directs the medical assistant to complete a request form for an X-ray study of the fib...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The fibula is a bone in the lower leg. It is located between the knee and the ankle. The fibula is not part of the thigh, heel, or toes. Therefore, the correct answer is B) Lower leg.
+============================================================
+
+[Parse Error 17] Task: medical_genetics
+Question: In a condition such as schizophrenia the recurrence risk will be greatest for which of the following...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The recurrence risk is highest for first-degree relatives (parents, children, and siblings) of an affected individual. The risk decreases with each degree of separation. Therefore, the answer is A) Brother.
+============================================================
+
+[Parse Error 18] Task: medical_genetics
+Question: What would be the frequency of AABBCC individuals from a mating of two AaBbCc individuals?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The genotype of the parents is AaBbCc. The possible gametes are AB, Ab, aB, ab, AaBb, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBbCc, AaBb...
+[... truncated, total length: 1227 chars]
+============================================================
+
+[Parse Error 19] Task: medical_genetics
+Question: Which component of transcribed RNA in eukaryotes is present in the initial transcript but is removed...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: In eukaryotes, the initial transcript is called pre-mRNA. This pre-mRNA contains both exons and introns. Exons are the coding regions of the gene, while introns are non-coding regions. Before translation can occur, the introns must be removed. This process is called splicing. The spliced mRNA then has a 5’ cap, a 3’ poly A tail, and a ribosome binding site. Therefore, the answer is D) 5’ cap.
+============================================================
+
+[Parse Error 20] Task: medical_genetics
+Question: A baby born with pulmonary hypoplasia secondary to oligohydramnios caused by renal agenesis would be...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Pulmonary hypoplasia is a congenital anomaly of the lung. It is a developmental defect of the lung. It is a congenital anomaly of the lung. It is a developmental defect of the lung. It is a developmental defect of the lung. It is a developmental defect of the lung. It is a developmental defect of the lung. It is a developmental defect of the lung. It is a developmental defect of the lung. It is a developmental defect of the lung. It is a developmental defect of the lung. It is a develo...
+[... truncated, total length: 4772 chars]
+============================================================
+
+[Parse Error 21] Task: college_medicine
+Question: While working on a scene for an action movie, a sound technician is given the task of changing the f...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The frequency of a sound is affected by the relative motion between the source of the sound and the observer. This is known as the Doppler effect. The formula for the Doppler effect is:
+
+f' = f * (v + u) / (v + u')
+
+where:
+
+f' is the frequency of the sound as detected by the observer
+f is the frequency of the sound as emitted by the source
+v is the speed of sound in the medium
+u is the speed of the source of the sound relative to the observer
+u' is the speed of the observer relative to...
+[... truncated, total length: 2327 chars]
+============================================================
+
+[Parse Error 22] Task: college_medicine
+Question: Which of the following releases most energy when completely oxidised in the body?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The energy content of a food is measured in kilocalories (kcal) or kilojoules (kJ). One kcal is equal to 4.184 kJ. The energy content of a food is determined by the amount of energy released when it is completely oxidized in the body. The energy content of a food is expressed in terms of its caloric value. The caloric value of a food is the amount of energy released when it is completely oxidized in the body. The caloric value of a food is expressed in terms of its caloric value per gr...
+[... truncated, total length: 4378 chars]
+============================================================
+
+[Parse Error 23] Task: college_medicine
+Question: Using this formula, if a reaction was provided with 84g of ethane and unlimited oxygen, how many gra...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: 
+1. Calculate the molar mass of ethane (C2H4): 2*12 + 4*1 = 30g/mol
+2. Calculate the molar mass of carbon dioxide (CO2): 12 + 2*16 = 44g/mol
+3. Calculate the molar mass of water (H2O): 2*1 + 16 = 18g/mol
+4. Calculate the molar mass of oxygen (O2): 2*16 = 32g/mol
+5. Calculate the molar mass of ethane (C2H4): 30g/mol
+6. Calculate the molar mass of carbon dioxide (CO2): 44g/mol
+7. Calculate the molar mass of water (H2O): 18g/mol
+8. Calculate the molar mass of oxygen (O2): 32g/mol
+9. Calcu...
+[... truncated, total length: 2775 chars]
+============================================================
+
+[Parse Error 24] Task: college_medicine
+Question: If the mean rate of oxygen consumption of a male athlete during a training session is 2 l/min, then ...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The rate of energy expenditure is approximately 15 times the rate of oxygen consumption. Therefore, the rate of energy expenditure is approximately 15 x 2 l/min = 30 l/min. The energy expenditure is approximately 30 x 30 kJ/min = 900 kJ/min. Therefore, the rate of energy expenditure is approximately 900 kJ/min / 60 min = 15 kJ/min. However, the question states that the rate of energy expenditure is approximately 15 times the rate of oxygen consumption. Therefore, the rate of energy exp...
+[... truncated, total length: 3801 chars]
+============================================================
+
+[Parse Error 25] Task: college_biology
+Question: The members of a bird species capable of nesting in treetops or on the ledges of nearby cliffs make ...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The treetop-nesting birds are utilizing their ecological niche only. The ecological niche is the set of biotic and abiotic conditions in which a species can survive and persist. It includes both the fundamental niche (the set of biotic and abiotic conditions in which a species can survive and persist, but not necessarily compete) and the realistic niche (the set of biotic and abiotic conditions in which a species can survive and persist, and also compete). In this case, the treetop-nes...
+[... truncated, total length: 995 chars]
+============================================================
+
+[Parse Error 26] Task: college_biology
+Question: Among primates, a high degree of sexual dimorphism in a species usually indicates intense competitio...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Sexual dimorphism is the difference in size, shape, or color between males and females of the same species. In primates, sexual dimorphism is often associated with competition for mates. Males with larger bodies or more prominent physical characteristics may have an advantage in competing for mates. Therefore, the correct answer is B) males in order to obtain mates.
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 01:53:06 PM CET

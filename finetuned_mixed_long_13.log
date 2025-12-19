@@ -1,0 +1,100 @@
+Job started on nid007046 at Fri 19 Dec 2025 03:45:53 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_13/checkpoint-48...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 69.00% (69 correct, 29 wrong, 2 parse errors) in 521.4s
+Processing Task: professional_medicine...
+--> professional_medicine: 68.00% (68 correct, 32 wrong, 0 parse errors) in 794.3s
+Processing Task: anatomy...
+--> anatomy: 55.00% (55 correct, 45 wrong, 0 parse errors) in 583.2s
+Processing Task: medical_genetics...
+--> medical_genetics: 65.00% (65 correct, 34 wrong, 1 parse errors) in 583.0s
+Processing Task: college_medicine...
+--> college_medicine: 60.00% (60 correct, 40 wrong, 0 parse errors) in 695.4s
+Processing Task: college_biology...
+--> college_biology: 73.00% (73 correct, 27 wrong, 0 parse errors) in 607.4s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 69.00% (69✓ 29✗ 2⚠️  / 100)
+professional_medicine     : 68.00% (68✓ 32✗ 0⚠️  / 100)
+anatomy                   : 55.00% (55✓ 45✗ 0⚠️  / 100)
+medical_genetics          : 65.00% (65✓ 34✗ 1⚠️  / 100)
+college_medicine          : 60.00% (60✓ 40✗ 0⚠️  / 100)
+college_biology           : 73.00% (73✓ 27✗ 0⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 65.00%
+Total Correct             : 390/600 (65.00%)
+Total Wrong               : 207/600 (34.50%)
+Total Parse Errors        : 3/600 (0.50%)
+------------------------------------------------------------
+Total Evaluation Time     : 3784.8s
+Throughput                : 0.2 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (3 total)
+============================================================
+
+[Parse Error 1] Task: clinical_knowledge
+Question: Which of the following statements is false?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the options.
+- A) Phosphofructokinase is the rate limiting enzyme in glycolysis.
+- B) Phosphorylase activity is higher in Type II fibres than in Type I fibres.
+- C) Endurance training increases the amount of TCA cycle enzymes in muscle.
+- D) Oxygen is consumed in the TCA cycle.
+
+Step 2: Analyze each option.
+- A) Phosphofructokinase is indeed the rate limiting enzyme in glycolysis. This is a well-known fact in biochemistry.
+- B) Phosphorylase activity is higher in Type II fibre...
+[... truncated, total length: 1928 chars]
+============================================================
+
+[Parse Error 2] Task: clinical_knowledge
+Question: Which of the following is not a true statement?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Step 1: Understanding the options
+- A) Muscle glycogen is broken down enzymatically to glucose-1-phosphate: This is a true statement. Muscle glycogen is broken down by the enzyme glycogen phosphorylase to glucose-1-phosphate.
+- B) Elite endurance runners have a high proportion of Type I fibres in their leg muscles: This is a true statement. Type I fibres are slow-twitch fibres that are more efficient at using oxygen and are more resistant to fatigue. They are commonly found in endurance athletes...
+[... truncated, total length: 1438 chars]
+============================================================
+
+[Parse Error 3] Task: medical_genetics
+Question: Male to male transmission is a key feature of which pattern of inheritance?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Step 1: Understand the question
+The question is asking about the pattern of inheritance where male to male transmission is a key feature.
+
+Step 2: Recall the patterns of inheritance
+There are three main patterns of inheritance: autosomal dominant, autosomal recessive, and X-linked (which includes both dominant and recessive).
+
+Step 3: Analyze the options
+- Autosomal dominant: This pattern affects both males and females equally. It is not specific to male to male transmission.
+- Autosomal recessi...
+[... truncated, total length: 1071 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 04:49:24 PM CET

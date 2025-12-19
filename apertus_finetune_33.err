@@ -1,0 +1,118 @@
+W1219 13:15:16.255000 200675 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] 
+W1219 13:15:16.255000 200675 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] *****************************************
+W1219 13:15:16.255000 200675 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1219 13:15:16.255000 200675 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] *****************************************
+W1219 13:15:16.505000 180453 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] 
+W1219 13:15:16.505000 180453 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] *****************************************
+W1219 13:15:16.505000 180453 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1219 13:15:16.505000 180453 /user-environment/linux-sles15-neoverse_v2/gcc-13.3.0/py-torch-2.6.0-nwzls2brqq2honbm6n2my3y5pljgjthv/lib/python3.13/site-packages/torch/distributed/run.py:792] *****************************************
+[W1219 13:30:16.498156770 socket.cpp:464] [c10d] waitForInput: poll for socket SocketImpl(fd=50, addr=[nid007262-hsn3]:33766, remote=[nid007261]:29500) returned 0, likely a timeout
+[W1219 13:30:16.498834378 socket.cpp:489] [c10d] waitForInput: socket SocketImpl(fd=50, addr=[nid007262-hsn3]:33766, remote=[nid007261]:29500) timed out after 900000ms
+Traceback (most recent call last):
+  File "/iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/accelerate/commands/accelerate_cli.py", line 50, in main
+    args.func(args)
+    ~~~~~~~~~^^^^^^
+  File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/accelerate/commands/launch.py", line 1266, in launch_command
+    deepspeed_launcher(args)
+    ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/accelerate/commands/launch.py", line 952, in deepspeed_launcher
+    distrib_run.run(args)
+    ~~~~~~~~~~~~~~~^^^^^^
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/run.py", line 909, in run
+    elastic_launch(
+    ~~~~~~~~~~~~~~~
+        config=config,
+        ~~~~~~~~~~~~~~
+        entrypoint=cmd,
+        ~~~~~~~~~~~~~~~
+    )(*cmd_args)
+    ~^^^^^^^^^^^
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 138, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 260, in launch_agent
+    result = agent.run()
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/metrics/api.py", line 137, in wrapper
+    result = f(*args, **kwargs)
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/agent/server/api.py", line 711, in run
+    result = self._invoke_run(role)
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/agent/server/api.py", line 864, in _invoke_run
+    self._initialize_workers(self._worker_group)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/metrics/api.py", line 137, in wrapper
+    result = f(*args, **kwargs)
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/agent/server/api.py", line 683, in _initialize_workers
+    self._rendezvous(worker_group)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/metrics/api.py", line 137, in wrapper
+    result = f(*args, **kwargs)
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/agent/server/api.py", line 513, in _rendezvous
+    workers = self._assign_worker_ranks(
+        store, group_rank, group_world_size, spec
+    )
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/metrics/api.py", line 137, in wrapper
+    result = f(*args, **kwargs)
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/agent/server/api.py", line 648, in _assign_worker_ranks
+    ) = json.loads(store.get(f"{ASSIGNED_RANKS_PREFIX}{group_rank}"))
+                   ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.distributed.DistStoreError: wait timeout after 900000ms, keys: /none/torchelastic/assigned_ranks/1
+Traceback (most recent call last):
+  File "/iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/accelerate/commands/accelerate_cli.py", line 50, in main
+    args.func(args)
+    ~~~~~~~~~^^^^^^
+  File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/accelerate/commands/launch.py", line 1266, in launch_command
+    deepspeed_launcher(args)
+    ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/users/ddixit/scratch/apertus-project/.venv/lib/python3.13/site-packages/accelerate/commands/launch.py", line 952, in deepspeed_launcher
+    distrib_run.run(args)
+    ~~~~~~~~~~~~~~~^^^^^^
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/run.py", line 909, in run
+    elastic_launch(
+    ~~~~~~~~~~~~~~~
+        config=config,
+        ~~~~~~~~~~~~~~
+        entrypoint=cmd,
+        ~~~~~~~~~~~~~~~
+    )(*cmd_args)
+    ~^^^^^^^^^^^
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 138, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 260, in launch_agent
+    result = agent.run()
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/metrics/api.py", line 137, in wrapper
+    result = f(*args, **kwargs)
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/agent/server/api.py", line 711, in run
+    result = self._invoke_run(role)
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/agent/server/api.py", line 864, in _invoke_run
+    self._initialize_workers(self._worker_group)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/metrics/api.py", line 137, in wrapper
+    result = f(*args, **kwargs)
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/agent/server/api.py", line 683, in _initialize_workers
+    self._rendezvous(worker_group)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/metrics/api.py", line 137, in wrapper
+    result = f(*args, **kwargs)
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/agent/server/api.py", line 500, in _rendezvous
+    rdzv_info = spec.rdzv_handler.next_rendezvous()
+  File "/user-environment/env/default/lib/python3.13/site-packages/torch/distributed/elastic/rendezvous/static_tcp_rendezvous.py", line 67, in next_rendezvous
+    self._store = TCPStore(  # type: ignore[call-arg]
+                  ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.master_addr,
+        ^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        multi_tenant=True,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+torch.distributed.DistStoreError: Timed out after 901 seconds waiting for clients. 2/3 clients joined.
+srun: error: nid007262: task 1: Exited with exit code 1
+srun: Terminating StepId=1266847.1
+srun: error: nid007265: task 2: Terminated
+srun: error: nid007261: task 0: Exited with exit code 1
+srun: Force Terminated StepId=1266847.1

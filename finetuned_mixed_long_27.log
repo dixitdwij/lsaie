@@ -1,0 +1,634 @@
+Job started on nid007268 at Fri 19 Dec 2025 03:45:59 PM CET
+Working directory: /users/ddixit/scratch/apertus-project
+HF_HOME set to: /users/ddixit/scratch/apertus-project/huggingface_cache
+Python interpreter: /iopsstor/scratch/cscs/ddixit/apertus-project/.venv/bin/python
+Running Python script...
+--- Fast Fine-tuned Model MMLU Evaluation ---
+Settings: 100 examples/task, 1024 max tokens, batch_size=4
+Transformers version: 4.57.3
+CUDA Available: True
+Loading tokenizer from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+Loading base model from /users/ddixit/scratch/apertus-project/huggingface_cache/models--swiss-ai--Apertus-8B-Instruct-2509/snapshots/cdb3e4f4ad41e0cc394bb92c302ac2eed57e9586...
+
+Checking LoRA adapter at /users/ddixit/scratch/apertus-project/output_27/checkpoint-48...
+Loading and Merging LoRA Adapter...
+Merging adapter weights into base model...
+Fine-tuned model ready! Device: cuda:0, Dtype: torch.bfloat16
+
+============================================================
+Processing Task: clinical_knowledge...
+--> clinical_knowledge: 55.00% (55 correct, 36 wrong, 9 parse errors) in 728.9s
+Processing Task: professional_medicine...
+--> professional_medicine: 56.00% (56 correct, 18 wrong, 26 parse errors) in 1347.1s
+Processing Task: anatomy...
+--> anatomy: 55.00% (55 correct, 34 wrong, 11 parse errors) in 952.7s
+Processing Task: medical_genetics...
+--> medical_genetics: 73.00% (73 correct, 20 wrong, 7 parse errors) in 646.5s
+Processing Task: college_medicine...
+--> college_medicine: 61.00% (61 correct, 34 wrong, 5 parse errors) in 597.2s
+Processing Task: college_biology...
+--> college_biology: 65.00% (65 correct, 29 wrong, 6 parse errors) in 629.6s
+
+============================================================
+FINE-TUNED MODEL - MMLU MEDICAL RESULTS
+============================================================
+clinical_knowledge        : 55.00% (55✓ 36✗ 9⚠️  / 100)
+professional_medicine     : 56.00% (56✓ 18✗ 26⚠️  / 100)
+anatomy                   : 55.00% (55✓ 34✗ 11⚠️  / 100)
+medical_genetics          : 73.00% (73✓ 20✗ 7⚠️  / 100)
+college_medicine          : 61.00% (61✓ 34✗ 5⚠️  / 100)
+college_biology           : 65.00% (65✓ 29✗ 6⚠️  / 100)
+------------------------------------------------------------
+AVERAGE ACCURACY          : 60.83%
+Total Correct             : 365/600 (60.83%)
+Total Wrong               : 171/600 (28.50%)
+Total Parse Errors        : 64/600 (10.67%)
+------------------------------------------------------------
+Total Evaluation Time     : 4901.9s
+Throughput                : 0.1 examples/sec
+============================================================
+
+============================================================
+PARSE ERRORS DETAILS (64 total)
+============================================================
+
+[Parse Error 1] Task: clinical_knowledge
+Question: The key attribute in successful marathon running is:
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Marathon running is a long distance running event with an official distance of 42.195 kilometres (26.219 mi) which is usually run as a road race. The key attribute in successful marathon running is stamina. Stamina is the ability of a muscle or a group of muscles to sustain repeated contractions against a submaximal resistance for an extended period of time. It is the ability of the body to sustain prolonged physical activity. It is the ability of the body to sustain prolonged physical...
+[... truncated, total length: 5435 chars]
+============================================================
+
+[Parse Error 2] Task: clinical_knowledge
+Question: Sodium bicarbonate ingestion improves middle distance running performance by:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The bicarbonate ion (HCO3-) is a weak base. It reacts with the strong acid, hydrogen ion (H+), to form carbonic acid (H2CO3), which then decomposes into water (H2O) and carbon dioxide (CO2). This reaction is reversible and is known as the bicarbonate buffer system. The bicarbonate buffer system is important in maintaining the pH of the blood. The reaction can be written as:
+
+HCO3- + H+ ⇌ H2CO3 ⇌ H2O + CO2
+
+The bicarbonate buffer system is effective in neutralizing small amounts of acid...
+[... truncated, total length: 5809 chars]
+============================================================
+
+[Parse Error 3] Task: clinical_knowledge
+Question: Which of the following is true of a lower motor neurone lesion in the arm?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Lower motor neurone lesions are characterized by flaccidity, fasciculations, areflexia and muscle wasting. The reflexes are absent. The tone is reduced. The fasciculations are seen in the muscles supplied by the affected nerve. The fasciculations are involuntary twitches of muscle fibres. They are seen in the muscles supplied by the affected nerve. The fasciculations are not seen in the muscles supplied by the unaffected nerves. The fasciculations are not seen in the muscles supplied b...
+[... truncated, total length: 5217 chars]
+============================================================
+
+[Parse Error 4] Task: clinical_knowledge
+Question: Which one of the following represents a IIIrd cranial nerve palsy and is a neurosurgical emergency?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The third cranial nerve (oculomotor nerve) is a motor nerve that supplies the levator palpebrae superioris, superior rectus, medial rectus, inferior rectus, and inferior oblique muscles of the eye. It also supplies the sphincter pupillae and the ciliary muscle. The third nerve is the most commonly affected cranial nerve. The most common cause of oculomotor nerve palsy is diabetes mellitus. The most common cause of oculomotor nerve palsy in children is brain tumor. The most common cause...
+[... truncated, total length: 4823 chars]
+============================================================
+
+[Parse Error 5] Task: clinical_knowledge
+Question: Which of the following is true of facial nerve palsy?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Bell's palsy is a lower motor neurone lesion of the facial nerve. It is a mononeuritis multiplex of the facial nerve. It is a common cause of facial paralysis. It is a self-limiting condition and usually resolves within 3 months. Ramsay Hunt Syndrome is an upper motor neurone lesion secondary to a Herpes Zoster infection. It is a rare cause of facial paralysis. It is associated with vesicles in the external auditory canal. It is a serious condition and may be associated with deafness. ...
+[... truncated, total length: 5118 chars]
+============================================================
+
+[Parse Error 6] Task: clinical_knowledge
+Question: Which of these features suggest that a crackling sound is more likely due to a pleural friction rub ...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Crackles are more likely to be due to fluid in the alveoli, whereas a pleural friction rub is more likely to be due to inflammation of the pleura. Crackles are more likely to be due to fluid in the alveoli, whereas a pleural friction rub is more likely to be due to inflammation of the pleura. Crackles are more likely to be due to fluid in the alveoli, whereas a pleural friction rub is more likely to be due to inflammation of the pleura. Crackles are more likely to be due to fluid in th...
+[... truncated, total length: 4425 chars]
+============================================================
+
+[Parse Error 7] Task: clinical_knowledge
+Question: If the mean rate of oxygen consumption of a male athlete during a training session is 2 l/min, then ...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The rate of energy expenditure is approximately 15 times the rate of oxygen consumption. Therefore, the rate of energy expenditure is approximately 15 x 2 = 30 l/min. Since 1 l = 36 kJ, the rate of energy expenditure is approximately 30 x 36 = 1080 kJ/min. Since 1 kJ = 0.24 kcal, the rate of energy expenditure is approximately 1080 x 0.24 = 260 kcal/min. Since 1 kcal = 4.184 kJ, the rate of energy expenditure is approximately 260 x 4.184 = 1088 kJ/min. Since 1 kJ = 0.24 kcal, the rate ...
+[... truncated, total length: 2610 chars]
+============================================================
+
+[Parse Error 8] Task: clinical_knowledge
+Question: During CPR chest compressions and ventilations should be delivered in a ratio of:
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The correct answer is D) 30:02:00. This is the ratio for CPR during cardiac arrest. 30 chest compressions are given followed by 2 ventilations. This is the ratio for adults. For children and infants, the ratio is 15:2. For newborns, the ratio is 3:1.
+============================================================
+
+[Parse Error 9] Task: clinical_knowledge
+Question: In hypovolaemic shock, what percentage of blood can be lost before it is reflected in changes in hea...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Hypovolaemic shock is a state of inadequate perfusion of tissues due to a decrease in blood volume. It is a life-threatening condition that requires immediate medical attention. The body's compensatory mechanisms in response to hypovolaemic shock include increased heart rate, increased cardiac output, and increased systemic vascular resistance. However, these compensatory mechanisms are not effective in maintaining adequate perfusion of tissues when the blood volume is severely decreas...
+[... truncated, total length: 5278 chars]
+============================================================
+
+[Parse Error 10] Task: professional_medicine
+Question: A 72-year-old woman with advanced ovarian cancer metastatic to the liver is brought to the physician...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of major depressive disorder and is currently depressed. She has a low pain score, but she is crying easily. She is not suicidal. She is not on any psychostimulants. She is not on any antidepressants. She is on fluoxetine, but it is not at a high enough dose to be effective. She is not on any other antidepressants. She is not on any other psychotropics. She is not on any other medications that could cause depression. She is not on any medications that could in...
+[... truncated, total length: 4921 chars]
+============================================================
+
+[Parse Error 11] Task: professional_medicine
+Question: While you are on rounds at a local nursing facility, the nurse mentions that your patient, a 79-year...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of congestive heart failure, and she is taking digoxin. The most common cause of anorexia in patients with congestive heart failure is hyperkalemia. The most common cause of hyperkalemia in patients with congestive heart failure is renal failure. The most common cause of renal failure in patients with congestive heart failure is hypovolemia. The most common cause of hypovolemia in patients with congestive heart failure is inadequate fluid intake. The most comm...
+[... truncated, total length: 5199 chars]
+============================================================
+
+[Parse Error 12] Task: professional_medicine
+Question: A 32-year-old male presents to the office with the complaint of pain in his right shoulder for the p...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The supraspinatus muscle is a common site of injury in the shoulder. The supraspinatus muscle is a small muscle that originates from the supraspinous fossa of the scapula and inserts into the greater tubercle of the humerus. The supraspinatus muscle is responsible for abduction of the shoulder. Injury to the supraspinatus muscle can cause pain and weakness in the shoulder. The supraspinatus muscle is innervated by the suprascapular nerve, which is a branch of the dorsal scapular nerve....
+[... truncated, total length: 4764 chars]
+============================================================
+
+[Parse Error 13] Task: professional_medicine
+Question: A 5-year-old boy is admitted to the hospital because of a 1-week history of fever and increasingly s...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of recurrent infections, including osteomyelitis and pneumonia. He has an intrahepatic abscess due to S. aureus. The failure of neutrophils to undergo an oxidative burst when exposed to S. aureus indicates a defect in the oxidative burst. The oxidative burst is a critical step in the killing of intracellular microorganisms by neutrophils. The oxidative burst is triggered by the binding of opsonins to the surface of the microorganism. The opsonins include C3b, ...
+[... truncated, total length: 4299 chars]
+============================================================
+
+[Parse Error 14] Task: professional_medicine
+Question: A 2-year-old boy is brought to the emergency department by his babysitter because of a 30-minute his...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The child has a history of respiratory distress, inspiratory stridor, and tachypnea. The child is tachypneic and stridorous at rest. Oxygen saturation is 93%. The child has a profuse nasal discharge. The child has a history of a runny nose since the babysitter started babysitting yesterday. The child has a history of a barking sound and breathing heavy. The child has a history of a runny nose since the babysitter started babysitting yesterday. The child has a history of a runny nose si...
+[... truncated, total length: 4463 chars]
+============================================================
+
+[Parse Error 15] Task: professional_medicine
+Question: A 13-year-old girl is brought to the office for a health maintenance visit. She was diagnosed with T...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Turner syndrome is a chromosomal disorder characterized by short stature, gonadal dysgenesis, and cardiovascular anomalies. The most common chromosomal abnormality is monosomy X (45,X). Turner syndrome is associated with gonadal dysgenesis, which results in ovarian failure. The ovaries are small and fibrous, and they do not contain follicles. As a result, the ovaries do not produce estrogen or progesterone, and the patient is amenorrheic. The uterus is small and the vagina is short. Th...
+[... truncated, total length: 4695 chars]
+============================================================
+
+[Parse Error 16] Task: professional_medicine
+Question: A previously healthy 17-year-old girl comes to the physician because of a 2-month history of exercis...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a 2-month history of exercise-induced cough and nasal congestion. Spirometry shows an FEV1:FVC ratio of 90% and an FEV1 of 90% of predicted. These findings are consistent with asthma. The patient's sister has asthma, which is a positive family history for asthma. The patient's symptoms are relieved with rest, which is consistent with asthma. The patient does not have chest pain or palpitations, which are not typical of asthma. The patient's x-ray of the chest is normal,...
+[... truncated, total length: 3679 chars]
+============================================================
+
+[Parse Error 17] Task: professional_medicine
+Question: A 23-year-old woman comes to the physician for genetic counseling prior to conception. Her brother a...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Duchenne muscular dystrophy (DMD) is an X-linked recessive disorder. The patient's brother and maternal uncle had DMD and died at the ages of 28 and 17 years, respectively. The patient's mother has a serum muscle creatine kinase concentration of 300 U/L. The patient's serum muscle creatine kinase concentration is 120 U/L. The patient's maternal uncle had DMD, and the patient's brother had DMD. The patient's mother has a serum muscle creatine kinase concentration of 300 U/L. The patient...
+[... truncated, total length: 4161 chars]
+============================================================
+
+[Parse Error 18] Task: professional_medicine
+Question: A 3-year-old white girl is brought to the office by her parents for a follow-up visit 48 hours after...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The most appropriate step at this time is to repeat the PPD skin test. This is because the PPD test is not a reliable test for latent tuberculosis infection in children. The test is more reliable in adults. The test is also not reliable in children who have been exposed to the bacillus in the past. The test is also not reliable in children who have been vaccinated with BCG. The test is also not reliable in children who have been exposed to the bacillus in the past. The test is also not...
+[... truncated, total length: 4839 chars]
+============================================================
+
+[Parse Error 19] Task: professional_medicine
+Question: A 35-year-old man comes to the office for follow-up of sarcoidosis. His only new complaint is pain i...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has been on glucocorticoid therapy for 6 months. Glucocorticoids can cause avascular necrosis of the femoral head. The patient has pain in his legs that increases with weight-bearing. The patient has a normal neurologic examination. The patient has a normal dorsalis pedis pulse. The patient has a normal active and passive range of motion of the left hip. The patient has bilateral basilar crackles on auscultation of the chest. The patient has a normal vital signs. The patien...
+[... truncated, total length: 5000 chars]
+============================================================
+
+[Parse Error 20] Task: professional_medicine
+Question: A 67-year-old man with Parkinson disease is admitted to the hospital for treatment of pneumonia. The...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has pneumonia and Parkinson disease. Parkinson disease is associated with autonomic dysfunction, which can lead to orthostatic hypotension. Orthostatic hypotension can cause falls and fractures, which are common in elderly patients. Orthostatic hypotension can also cause syncope, which can lead to head injuries. Orthostatic hypotension can be treated with fludrocortisone, which increases blood volume and improves orthostatic tolerance. Fludrocortisone is a mineralocorticoid...
+[... truncated, total length: 4411 chars]
+============================================================
+
+[Parse Error 21] Task: professional_medicine
+Question: A 37-year-old woman with AIDS comes to the physician because of a 1-month history of progressive dia...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: AIDS patients are at high risk for opportunistic infections. Cryptosporidiosis is a common cause of diarrhea in AIDS patients. Cryptosporidium parvum is a protozoan that causes diarrhea in AIDS patients. It is a common cause of diarrhea in AIDS patients. Cryptosporidiosis is a common cause of diarrhea in AIDS patients. Cryptosporidium parvum is a protozoan that causes diarrhea in AIDS patients. It is a common cause of diarrhea in AIDS patients. Cryptosporidium parvum is a protozoan tha...
+[... truncated, total length: 4860 chars]
+============================================================
+
+[Parse Error 22] Task: professional_medicine
+Question: A 35-year-old man comes to the office because of 1-week history of mid low back pain that radiates d...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a 1-week history of low back pain that radiates down his right leg. The pain began after lifting a heavy box. The pain is worse with sitting and is relieved by standing. The pain is worse at night and is relieved by lying on his back. The pain is worse with coughing and sneezing. The pain is worse with flexion of the spine. The pain is worse with extension of the spine. The pain is worse with rotation of the spine. The pain is worse with lateral bending of the spine. Th...
+[... truncated, total length: 4745 chars]
+============================================================
+
+[Parse Error 23] Task: professional_medicine
+Question: A 73-year-old woman comes to the physician because of a 2-month history of diffuse weakness and ting...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a 2-month history of diffuse weakness and tingling of her arms and legs. The neurologic examination shows weakness of the extensor and flexor muscles of the lower extremities. Knee and ankle deep tendon reflexes are exaggerated. Sensation to vibration and position is decreased in all extremities, but the decrease is more prominent in the lower extremities than in the upper extremities. This patient most likely has a deficiency of vitamin B12 (cyanocobalamin). Vitamin B1...
+[... truncated, total length: 4936 chars]
+============================================================
+
+[Parse Error 24] Task: professional_medicine
+Question: A 22-year-old man comes to the physician for a routine health maintenance examination. He feels well...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The mass is a hydrocele, which is a collection of fluid within the tunica vaginalis. The fluid is usually serous, but it may be hemorrhagic. Hydroceles are common in infants and young children, but they may occur at any age. Hydroceles are usually unilateral, but they may be bilateral. The mass is soft and nontender, and it transilluminates. There are no bowel sounds in the mass. The testis is normal. The mass is not tender, and it does not cause pain. The mass is not associated with a...
+[... truncated, total length: 5296 chars]
+============================================================
+
+[Parse Error 25] Task: professional_medicine
+Question: A 3-year-old boy with chronic granulomatous disease is brought to the physician because of a 3-week ...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of chronic granulomatous disease, which is a defect in the NADPH oxidase system. This defect results in a deficiency of myeloperoxidase, which is an enzyme that is normally present in neutrophils and macrophages. Myeloperoxidase is responsible for the production of hypochlorous acid, which is a potent antimicrobial agent. As a result of the deficiency of myeloperoxidase, patients with chronic granulomatous disease are susceptible to infections with catalase-po...
+[... truncated, total length: 5175 chars]
+============================================================
+
+[Parse Error 26] Task: professional_medicine
+Question: A 6-month-old male Hispanic infant is brought to the office by his parents because of intermittent s...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The most common cause of scrotal swelling in infants is an inguinal hernia. The swelling is usually intermittent and is more pronounced when the infant cries. The swelling is not red or "stuck" and is not tender. The diagnosis is confirmed by physical examination. The hernia is usually reducible and the bowel is not incarcerated. The hernia is usually unilateral, but it can be bilateral. The hernia is more common in premature infants and in infants with Down syndrome. The hernia is mor...
+[... truncated, total length: 5233 chars]
+============================================================
+
+[Parse Error 27] Task: professional_medicine
+Question: A 17-year-old girl is brought to the physician by her mother because she has not had a menstrual per...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Amenorrhea in a young woman is often due to a hypothalamic-pituitary disorder. The most common cause is hyperprolactinemia, which is often associated with a pituitary adenoma. Other causes include hypothalamic dysfunction, hyperthyroidism, and hypopituitarism. The patient's history of irregular menses suggests hypothalamic dysfunction. The patient's emaciation, low blood pressure, and low pulse rate suggest hypothalamic dysfunction. The patient's low BMI suggests hypothalamic dysfuncti...
+[... truncated, total length: 5524 chars]
+============================================================
+
+[Parse Error 28] Task: professional_medicine
+Question: A 2-year-old boy is brought to the physician for a well-child examination. He was delivered at term ...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a family history of learning difficulties and cognitive disabilities. He has a maternal uncle with cognitive disabilities. He has a history of maternal learning difficulties and cognitive disabilities. He has a history of maternal learning difficulties and cognitive disabilities. He has a history of maternal learning difficulties and cognitive disabilities. He has a history of maternal learning difficulties and cognitive disabilities. He has a history of maternal learni...
+[... truncated, total length: 6722 chars]
+============================================================
+
+[Parse Error 29] Task: professional_medicine
+Question: A 32-year-old woman, gravida 2, para 1, at 8 weeks' gestation comes to the physician for her first p...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient is at increased risk for preterm labor and delivery because of the presence of a twin pregnancy. The risk of preterm labor and delivery is increased in twin pregnancies, and the risk is higher in dichorionic-diamniotic twins than in monochorionic twins. The risk of preterm labor and delivery is also increased in twin pregnancies complicated by placental abruption, which is more common in dichorionic-diamniotic twins than in monochorionic twins. The risk of preterm labor and...
+[... truncated, total length: 5042 chars]
+============================================================
+
+[Parse Error 30] Task: professional_medicine
+Question: A sexually active 23-year-old man with multiple sex partners has dysuria and a yellow urethral exuda...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The organism is Neisseria gonorrhoeae, which is a diplococcus. It is a facultative intracellular pathogen. It has a capsule that is antigenic and is a major virulence factor. The organism is inhibited by penicillin and is susceptible to tetracycline and spectinomycin. It is a common cause of sexually transmitted disease. It is a common cause of gonococcal urethritis. It is a common cause of gonococcal cervicitis. It is a common cause of gonococcal proctitis. It is a common cause of gon...
+[... truncated, total length: 4779 chars]
+============================================================
+
+[Parse Error 31] Task: professional_medicine
+Question: A healthy 4-year-old girl is brought for a well-child examination. A grade 2/6 systolic ejection mur...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The most common cause of a grade 2/6 systolic ejection murmur in a child is a patent ductus arteriosus. The widely split S2 and the soft mid-diastolic murmur are consistent with a patent ductus arteriosus. The murmur is best heard along the upper left sternal border, and the murmur is transmitted to the back. The murmur is continuous and is best heard in the second interspace to the left of the sternum. The murmur is associated with a palpable thrill and a bounding pulse. The diagnosis...
+[... truncated, total length: 5607 chars]
+============================================================
+
+[Parse Error 32] Task: professional_medicine
+Question: A 62-year-old man comes to the physician because of a 2-month history of progressive fatigue and ank...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of myocardial infarction, shortness of breath, and ankle swelling. He has a new S3 gallop and bilateral pulmonary crackles. The most likely cause of these findings is left ventricular failure. The most likely cause of left ventricular failure is impaired contractility of the left ventricle. The most likely cause of impaired contractility of the left ventricle is a previous myocardial infarction. The most likely cause of a previous myocardial infarction is coro...
+[... truncated, total length: 5956 chars]
+============================================================
+
+[Parse Error 33] Task: professional_medicine
+Question: A 47-year-old woman comes to the physician because of persistent nonproductive cough for 6 weeks. Sh...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a nonproductive cough for 6 weeks. She has hypertension treated with enalapril for the past 3 months. Enalapril is an angiotensin-converting enzyme (ACE) inhibitor. ACE inhibitors block the conversion of angiotensin I to angiotensin II. Angiotensin II is a potent vasoconstrictor that increases blood pressure. Angiotensin II also stimulates the release of aldosterone from the adrenal cortex, which increases sodium reabsorption in the renal tubules and increases blood pre...
+[... truncated, total length: 5385 chars]
+============================================================
+
+[Parse Error 34] Task: professional_medicine
+Question: A 49-year-old man, who is recovering in the hospital 2 days after uncomplicated left femoral-poplite...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has developed increasing pain in his left foot, which is pale, cool, and pulseless. The most likely cause of this is a deep vein thrombosis (DVT) that has embolized to the left iliac vein, causing a proximal DVT. This in turn has led to a post-thrombotic syndrome, which is characterized by pain, swelling, and discoloration of the lower extremity. The most appropriate management is to perform an intra-arterial tPA therapy to dissolve the clot and restore blood flow to the fo...
+[... truncated, total length: 4506 chars]
+============================================================
+
+[Parse Error 35] Task: professional_medicine
+Question: A 64-year-old man with non-Hodgkin lymphoma comes to the physician because of a 3-week history of pr...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The patient has a history of chemotherapy for non-Hodgkin lymphoma. The most common cause of peripheral neuropathy in patients receiving chemotherapy is vincristine. Vincristine is a neurotoxic drug that can cause peripheral neuropathy. The neuropathy is dose-related and may be irreversible. The neuropathy is usually sensory, but motor involvement may occur. The neuropathy is usually reversible if the drug is stopped early. The neuropathy may be exacerbated by other neurotoxic drugs, s...
+[... truncated, total length: 4608 chars]
+============================================================
+
+[Parse Error 36] Task: anatomy
+Question: A lesion causing compression of the facial nerve at the stylomastoid foramen will cause ipsilateral
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The facial nerve is a mixed nerve, carrying motor fibers to the muscles of facial expression and sensory fibers to the anterior two-thirds of the tongue. The facial nerve emerges from the brainstem at the pontomedullary junction and exits the skull through the stylomastoid foramen. The facial nerve then enters the parotid gland and divides into five main branches: temporal, zygomatic, buccal, marginal mandibular, and cervical. The facial nerve is the only cranial nerve that is entirely...
+[... truncated, total length: 5217 chars]
+============================================================
+
+[Parse Error 37] Task: anatomy
+Question: You notice that your patient's submandibular lymph nodes are enlarged. You would look for potential ...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: The submandibular lymph nodes drain the floor of the mouth, including the hard palate, upper lip, upper central incisor, and lower first molar. The submental lymph nodes drain the floor of the mouth, including the lower lip, chin, and lower central incisor. The submental lymph nodes are located just below the chin. The submental lymph nodes are located just below the chin. The submental lymph nodes are located just below the chin. The submental lymph nodes are located just below the ch...
+[... truncated, total length: 5017 chars]
+============================================================
+
+[Parse Error 38] Task: anatomy
+Question: In relation to the rib, the corresponding intercostal nerve lies
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The intercostal nerves are the sensory nerves of the thoracic wall. They are derived from the ventral rami of the thoracic spinal nerves. The intercostal nerves are distributed in the intercostal spaces. The intercostal nerves are distributed in the intercostal spaces. The intercostal nerves are distributed in the intercostal spaces. The intercostal nerves are distributed in the intercostal spaces. The intercostal nerves are distributed in the intercostal spaces. The intercostal nerves...
+[... truncated, total length: 5624 chars]
+============================================================
+
+[Parse Error 39] Task: anatomy
+Question: Complete bilateral cleft palate is due to failure of fusion of the
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The palatine processes, frontonasal processes, secondary nasal processes and mandibular processes all fuse to form the palate. Failure of fusion of any of these processes can result in cleft palate. The most common cause of cleft palate is failure of fusion of the palatine processes. However, failure of fusion of any of these processes can result in cleft palate. The most common cause of cleft palate is failure of fusion of the palatine processes. However, failure of fusion of any of t...
+[... truncated, total length: 5194 chars]
+============================================================
+
+[Parse Error 40] Task: anatomy
+Question: A possible effect of damage to the third cranial nerve by trauma to the orbit is
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The third cranial nerve (oculomotor nerve) supplies the levator palpebrae superioris, the superior rectus, the medial rectus, the inferior rectus, the inferior oblique, and the sphincter pupillae. Damage to the third cranial nerve by trauma to the orbit can cause ptosis, a convergent strabismus, and pupillary dilatation. The third cranial nerve is the most commonly injured cranial nerve in the orbit. The most common cause of third cranial nerve palsy is trauma. The most common site of ...
+[... truncated, total length: 5229 chars]
+============================================================
+
+[Parse Error 41] Task: anatomy
+Question: Which of the following muscles are derived from the first brachial arch?
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The first brachial arch gives rise to the muscles of mastication, the anterior belly of the digastric, the mylohyoid, the anterior belly of the digastric, the stylohyoid, the stapedius, the tensor tympani, the tensor veli palatini, the levator veli palatini, the palatoglossus, the palatopharyngeus, the pharyngeal constrictors, the cricothyroid, the thyrohyoid, the stylohyoid, the stapedius, the tensor tympani, the tensor veli palatini, the levator veli palatini, the palatoglossus, the ...
+[... truncated, total length: 3126 chars]
+============================================================
+
+[Parse Error 42] Task: anatomy
+Question: Which of the following is a substance that aids the transmission of nerve impulses to the muscles?
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Acetylcholine is a neurotransmitter that is released by the endings of motor nerve fibers of the somatic nervous system and by the endings of preganglionic fibers of the autonomic nervous system. It is the transmitter at the neuromuscular junction and at many autonomic ganglia. It is also the transmitter at many synapses in the central nervous system. It is a choline ester of acetic acid. It is a quaternary ammonium compound. It is a water-soluble compound. It is a small molecule. It i...
+[... truncated, total length: 5615 chars]
+============================================================
+
+[Parse Error 43] Task: anatomy
+Question: In the spinal cord, motor neuron cell bodies are located in
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Motor neuron cell bodies are located in the ventral horn of the spinal cord. The ventral horn is composed of laminae II, V, VII, VIII, IX, X, and XI. Therefore, the correct option is B) Lamina II.
+============================================================
+
+[Parse Error 44] Task: anatomy
+Question: The crown of a very carious tooth suddenly fractures while the patient is standing eating at a take-...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The right main bronchus is wider and more vertical than the left. This is a factor that predisposes a foreign body to enter the right lung. The left main bronchus is narrower and more horizontal than the right. This is a factor that predisposes a foreign body to enter the left lung. The two main bronchi are of equal size and at the same angulation. This is a factor that predisposes a foreign body to enter either the right or the left lung. There are no factors predisposing a foreign bo...
+[... truncated, total length: 4836 chars]
+============================================================
+
+[Parse Error 45] Task: anatomy
+Question: Which of one of the following statements about the postnatal growth of the maxilla is correct?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The maxilla is a paired bone that forms the upper jaw. It is a flat bone that forms the anterior part of the face. The maxilla is a complex bone that is made up of several different parts. The maxilla is a bone that is constantly changing throughout life. The maxilla is a bone that is constantly growing and changing throughout life. The maxilla is a bone that is constantly being remodeled throughout life. The maxilla is a bone that is constantly being resorbed and replaced throughout l...
+[... truncated, total length: 4949 chars]
+============================================================
+
+[Parse Error 46] Task: anatomy
+Question: You suspect that your patient has an enlarged submandibular salivary gland. You expect the enlarged ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The submandibular salivary gland is located in the submandibular triangle. It is palpable intraorally. It is also palpable extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It is palpable both intra- and extraorally. It...
+[... truncated, total length: 4111 chars]
+============================================================
+
+[Parse Error 47] Task: medical_genetics
+Question: If the frequency of males affected with an X-linked recessive condition in a human population is .10...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The frequency of males affected with an X-linked recessive condition is .10. The frequency of females affected is 1/2 of the frequency of males affected. Therefore, the frequency of females affected is .05. The frequency of females carriers is 2 times the frequency of females affected. Therefore, the frequency of females carriers is .10. The frequency of females carriers is 1/2 of the frequency of males affected. Therefore, the frequency of males carriers is .20. The frequency of males...
+[... truncated, total length: 4582 chars]
+============================================================
+
+[Parse Error 48] Task: medical_genetics
+Question: X-chromosome inactivation
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: X-chromosome inactivation is a process in which one of the two X chromosomes in female mammals is genetically turned off. This process is also known as Lyonization. In humans, the same X chromosome is inactive in all of the cells of a female. This means that the inactivated X chromosome is not expressed in any of the cells of a female. The inactivated X chromosome is marked by a heterochromatin structure called the Barr body. The Barr body is visible under a light microscope as a dark ...
+[... truncated, total length: 5658 chars]
+============================================================
+
+[Parse Error 49] Task: medical_genetics
+Question: The mutational mechanism in δβ-thalassaemia consists of:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: δβ-thalassaemia is a common form of thalassaemia. It is caused by a deletion of the δ-globin gene. The deletion is located in the 3' untranslated region of the gene. The deletion is a 100 bp deletion. The deletion is a 100 bp deletion. The deletion is a 100 bp deletion. The deletion is a 100 bp deletion. The deletion is a 100 bp deletion. The deletion is a 100 bp deletion. The deletion is a 100 bp deletion. The deletion is a 100 bp deletion. The deletion is a 100 bp deletion. The delet...
+[... truncated, total length: 3280 chars]
+============================================================
+
+[Parse Error 50] Task: medical_genetics
+Question: Which of the following karyotypes is not compatible with survival to birth?
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Karyotypes with extra autosomes are incompatible with survival to birth. The extra autosomes are too large to be included in the haploid set of chromosomes. The extra autosomes are also too large to be included in the haploid set of chromosomes. The extra autosomes are also too large to be included in the haploid set of chromosomes. The extra autosomes are also too large to be included in the haploid set of chromosomes. The extra autosomes are also too large to be included in the haplo...
+[... truncated, total length: 4804 chars]
+============================================================
+
+[Parse Error 51] Task: medical_genetics
+Question: A baby born with pulmonary hypoplasia secondary to oligohydramnios caused by renal agenesis would be...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Pulmonary hypoplasia is a congenital anomaly of the lung. It is a rare condition and is usually associated with oligohydramnios. Oligohydramnios is a condition in which there is a deficiency of amniotic fluid. Renal agenesis is a condition in which one or both kidneys are absent. It is a rare condition and is usually associated with oligohydramnios. The association of pulmonary hypoplasia with oligohydramnios and renal agenesis is known as Potter sequence. Potter sequence is a rare con...
+[... truncated, total length: 4512 chars]
+============================================================
+
+[Parse Error 52] Task: medical_genetics
+Question: Mutations that cause achondroplasia exert an effect which can be classified as:
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: Achondroplasia is a type of dwarfism caused by a mutation in the FGFR3 gene. This mutation results in a dominant negative effect, meaning that the mutant protein interferes with the function of the normal protein. This is different from a gain-of-function mutation, which would result in an increased activity of the protein. Haploinsufficiency refers to a situation where a single copy of a gene is insufficient to produce a normal phenotype. Loss-of-function mutations result in a complet...
+[... truncated, total length: 589 chars]
+============================================================
+
+[Parse Error 53] Task: medical_genetics
+Question: In genome-wide association studies, known SNPs explain ______ of the variation in body mass index de...
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Genome-wide association studies have identified many SNPs associated with body mass index (BMI). However, the heritability of BMI is greater than 50% from twin and family studies. This suggests that there are many more genetic variants associated with BMI that have not yet been identified. The answer is B) less than 1%.
+============================================================
+
+[Parse Error 54] Task: college_medicine
+Question: Performance enhancing synthetic steroids are based on the structure of the hormone:
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Performance enhancing synthetic steroids are based on the structure of the hormone testosterone. Testosterone is a steroid hormone from the androgen group and is found in mammals, reptiles, birds, and other vertebrates. In mammals, testosterone is primarily secreted by the testicles of male animals. It is also produced by the ovaries of female animals. The primary androgenic hormone is testosterone. It is the most potent androgenic hormone. It is the most potent androgenic hormone. It ...
+[... truncated, total length: 4837 chars]
+============================================================
+
+[Parse Error 55] Task: college_medicine
+Question: Perchloric acid (HClO4) is considered one of the stronger acids in existence. Which of the following...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Strong acids are those that completely dissociate in water. They have a high tendency to donate protons (H+ ions). The strength of an acid is determined by its acid dissociation constant (Ka). Strong acids have a Ka value greater than 1. They have stable conjugate bases. They remain bound in the presence of water. They have an open electron spot on their outer valence rings. They have a high tendency to donate protons (H+ ions). They have a high tendency to donate protons (H+ ions). Th...
+[... truncated, total length: 4393 chars]
+============================================================
+
+[Parse Error 56] Task: college_medicine
+Question: Using this formula, if a reaction was provided with 84g of ethane and unlimited oxygen, how many gra...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: The balanced equation is C2H6 + 7/2O2 → 2CO2 + 3H2O. The molar mass of ethane is 30g/mol. The molar mass of carbon dioxide is 44g/mol. The molar mass of water is 18g/mol. The molar mass of oxygen is 32g/mol. The molar mass of hydrogen is 1g/mol. The molar mass of carbon is 12g/mol.
+
+The balanced equation is C2H6 + 7/2O2 → 2CO2 + 3H2O. The molar mass of ethane is 30g/mol. The molar mass of carbon dioxide is 44g/mol. The molar mass of water is 18g/mol. The molar mass of oxygen is 32g/mol...
+[... truncated, total length: 3188 chars]
+============================================================
+
+[Parse Error 57] Task: college_medicine
+Question: The key attribute in successful marathon running is:
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Marathon running is a long distance running event with an official distance of 42.195 kilometres (26.219 mi) which is usually run as a road race. The key attribute in successful marathon running is stamina. Stamina is the ability of a muscle or a group of muscles to sustain repeated contractions against a submaximal resistance for an extended period of time. It is the ability of the body to sustain prolonged physical activity. It is the ability of the body to sustain prolonged physical...
+[... truncated, total length: 5435 chars]
+============================================================
+
+[Parse Error 58] Task: college_medicine
+Question: Myoclonic epilepsy and ragged-red fiber (MERRF) is an extremely rare disorder that affects neuromusc...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: MERRF is a maternally inherited disorder. The mtDNA is inherited only from the mother. The mtDNA is not subject to crossing over. The mtDNA is not subject to segregation. The mtDNA is not subject to independent assortment. The mtDNA is not subject to independent assortment. The mtDNA is not subject to independent assortment. The mtDNA is not subject to independent assortment. The mtDNA is not subject to independent assortment. The mtDNA is not subject to independent assortment. The mtD...
+[... truncated, total length: 4821 chars]
+============================================================
+
+[Parse Error 59] Task: college_biology
+Question: Brood parasites such as the cuckoo successfully trick other species of birds into rearing their youn...
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: The question is about the evolution of brood parasitism. The answer is not about the cuckoo's fitness but about the host bird's fitness. The answer is not about the cuckoo's fitness but about the host bird's fitness. The answer is not about the cuckoo's fitness but about the host bird's fitness. The answer is not about the cuckoo's fitness but about the host bird's fitness. The answer is not about the cuckoo's fitness but about the host bird's fitness. The answer is not about the cucko...
+[... truncated, total length: 4320 chars]
+============================================================
+
+[Parse Error 60] Task: college_biology
+Question: In an experiment, the first cleavage plane of an amphibian zygote was manipulated so that the gray c...
+Expected Answer: B
+Model Response:
+------------------------------------------------------------
+Analysis: The gray crescent is a region of the amphibian zygote that is rich in mRNA. It is the site of the first cleavage plane. The gray crescent is also the site of the first cleavage plane. The first cleavage plane is the plane of cell division that divides the zygote into two blastomeres. The blastomeres are the cells that result from the first cleavage. The blastomeres are the precursors of the cells of the embryo. The gray crescent is the site of the first cleavage plane. The first cleava...
+[... truncated, total length: 4773 chars]
+============================================================
+
+[Parse Error 61] Task: college_biology
+Question: Nerve outgrowth from a developing neuron begins at the growth cone, located at the tip of the axon. ...
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Cytochalasin B is a drug that binds to actin and causes depolymerization of microfilaments. Microfilaments are the main component of microspikes of the growth cone. Microspikes are the main component of the growth cone. Microspikes are the main component of the growth cone. Microspikes are the main component of the growth cone. Microspikes are the main component of the growth cone. Microspikes are the main component of the growth cone. Microspikes are the main component of the growth c...
+[... truncated, total length: 4683 chars]
+============================================================
+
+[Parse Error 62] Task: college_biology
+Question: Monoclonal antisera are distinguished from polyclonal antisera in which of the following ways?
+Expected Answer: C
+Model Response:
+------------------------------------------------------------
+Analysis: Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many different B cells. Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many different B cells. Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many different B cells. Monoclonal antibodies are produced by a single clone of B cells. Polyclonal antibodies are produced by many d...
+[... truncated, total length: 5207 chars]
+============================================================
+
+[Parse Error 63] Task: college_biology
+Question: Fungi participate in each of the following EXCEPT
+Expected Answer: A
+Model Response:
+------------------------------------------------------------
+Analysis: Fungi are heterotrophic organisms that obtain their nutrients from other organisms. They do not have chlorophyll and cannot carry out photosynthesis. They are saprophytic, parasitic, or symbiotic. They do not produce glucose through photosynthesis. They obtain their nutrients by secreting enzymes that break down complex organic compounds into simpler ones. They then absorb these simpler compounds through their cell walls. Some fungi are parasitic and cause diseases in plants and animal...
+[... truncated, total length: 4694 chars]
+============================================================
+
+[Parse Error 64] Task: college_biology
+Question: Mammals are homeostatic for all of the following EXCEPT
+Expected Answer: D
+Model Response:
+------------------------------------------------------------
+Analysis: Homeostasis is the ability of an organism to maintain a stable internal environment. This is achieved through negative feedback mechanisms. For example, if body temperature rises, the hypothalamus sends signals to the sweat glands to produce sweat, which cools the body. If body temperature falls, the hypothalamus sends signals to the muscles to shiver, which generates heat. Similarly, if blood glucose concentration rises, the pancreas releases insulin, which promotes the uptake of gluc...
+[... truncated, total length: 1139 chars]
+============================================================
+Python script finished.
+Job ended at Fri 19 Dec 2025 05:08:06 PM CET
